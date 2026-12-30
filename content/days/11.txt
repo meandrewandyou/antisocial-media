@@ -1,0 +1,182 @@
+# 11-01
+b|1880|Alfred Wegener|scientist who claimed that the continents move|Альфред Вегенер|учёный, утверждавший, что материки движутся
+b|1636|Nicolas Boileau|French poet and critic|Никола Буало|французский поэт и критик
+b|1973|Aishwarya Rai|star of Indian cinema|Айшвария Рай|звезда индийского кино
+e|1512|Michelangelo's ceiling in the Sistine Chapel was shown to the public.|Публике показали потолок Сикстинской капеллы, расписанный Микеланджело.
+e|1963|The radio telescope at Arecibo opened, a dish 305 metres wide in a natural hollow.|В Аресибо открылся радиотелескоп — чаша шириной 305 метров в природной котловине.
+# 11-02
+b|1815|George Boole|mathematician whose logic is used in every computer|Джордж Буль|математик, чья логика работает в каждом компьютере
+b|1906|Luchino Visconti|Italian director of The Leopard|Лукино Висконти|итальянский режиссёр «Леопарда»
+b|1911|Odysseas Elytis|Greek poet, winner of the Nobel Prize|Одисеас Элитис|греческий поэт, нобелевский лауреат
+e|1936|The BBC began a regular television service from Alexandra Palace in London.|Би-би-си начала регулярные телепередачи из лондонского Александра-палас.
+e|1947|Howard Hughes flew his giant wooden flying boat. It rose about 20 metres and never flew again.|Говард Хьюз поднял в воздух свою огромную деревянную летающую лодку — метров на двадцать. Больше она не летала.
+# 11-03
+b|1901|André Malraux|French writer|Андре Мальро|французский писатель
+b|1921|Charles Bronson|American actor, star of Once Upon a Time in the West|Чарльз Бронсон|американский актёр, звезда «Однажды на Диком Западе»
+b|1933|Amartya Sen|Indian economist, winner of the Nobel Prize|Амартия Сен|индийский экономист, нобелевский лауреат
+e|1957|The dog Laika became the first animal to orbit the Earth. There was no way to bring her back.|Собака Лайка первой из животных вышла на орбиту Земли. Вернуть её тогда было невозможно.
+e|1973|Mariner 10 set off for Mercury. It used the gravity of Venus to change its path.|К Меркурию отправился «Маринер-10». Путь он изменил с помощью притяжения Венеры.
+# 11-04
+b|1933|Charles K. Kao|physicist who made glass fibre communication possible|Чарльз Као|физик, открывший путь оптоволоконной связи
+b|1969|Matthew McConaughey|American actor, star of Interstellar|Мэттью Макконахи|американский актёр, звезда «Интерстеллара»
+b|1972|Luís Figo|Portuguese footballer|Луиш Фигу|португальский футболист
+e|1922|A step cut in the rock was found in the Valley of the Kings. It led to the tomb of Tutankhamun.|В Долине царей нашли ступеньку, вырубленную в скале. Она вела в гробницу Тутанхамона.
+e|1960|Jane Goodall saw a chimpanzee strip a twig to fish for termites. Until then only people were thought to make tools.|Джейн Гудолл увидела, как шимпанзе очищает веточку, чтобы удить термитов. Прежде считалось, что орудия делает только человек.
+# 11-05
+b|1854|Paul Sabatier|French chemist, Nobel laureate|Поль Сабатье|французский химик, нобелевский лауреат
+b|1913|Vivien Leigh|English actress, star of Gone with the Wind|Вивьен Ли|английская актриса, звезда «Унесённых ветром»
+b|1960|Tilda Swinton|British actress|Тильда Суинтон|британская актриса
+e|1935|The board game Monopoly went on sale from Parker Brothers.|Фирма Parker Brothers начала продавать «Монополию».
+e|2007|Google announced Android, a system for mobile phones.|Google объявила об Android — системе для мобильных телефонов.
+# 11-06
+b|1814|Adolphe Sax|Belgian inventor of the saxophone|Адольф Сакс|бельгийский изобретатель саксофона
+b|1861|James Naismith|teacher who invented basketball|Джеймс Нейсмит|учитель, придумавший баскетбол
+b|1946|Sally Field|American actress, winner of two Oscars|Салли Филд|американская актриса, два «Оскара»
+e|1869|Rutgers and Princeton played the first American football match between colleges. It looked more like soccer.|Ратгерс и Принстон сыграли первый матч колледжей по американскому футболу. Он больше походил на обычный футбол.
+e|1947|The American programme Meet the Press began. It is still shown, longer than any other on television.|В Америке начала выходить передача Meet the Press. Она идёт до сих пор — дольше всех на телевидении.
+# 11-07
+b|1728|James Cook|English navigator who mapped the Pacific|Джеймс Кук|английский мореплаватель, нанёсший на карту Тихий океан
+b|1867|Marie Curie|physicist and chemist with two Nobel Prizes|Мария Кюри|физик и химик, две Нобелевские премии
+b|1913|Albert Camus|French author of The Stranger, Nobel laureate|Альбер Камю|французский писатель, автор «Постороннего», нобелевский лауреат
+e|1492|A meteorite of 127 kilograms fell near Ensisheim in Alsace. Part of it is still kept there.|Близ Энсисхайма в Эльзасе упал метеорит весом 127 килограммов. Часть его хранится там до сих пор.
+e|1940|The new Tacoma Narrows Bridge twisted in the wind and fell. No people were killed, and engineers learned a lesson.|Новый мост Такома-Нэрроуз раскачался на ветру и рухнул. Люди не погибли, а инженеры получили урок.
+# 11-08
+b|1656|Edmond Halley|astronomer who foretold the return of a comet|Эдмунд Галлей|астроном, предсказавший возвращение кометы
+b|1847|Bram Stoker|Irish author of Dracula|Брэм Стокер|ирландский писатель, автор «Дракулы»
+b|1900|Margaret Mitchell|American author of Gone with the Wind|Маргарет Митчелл|американская писательница, автор «Унесённых ветром»
+e|1895|Wilhelm Röntgen noticed a strange glow in his dark laboratory. He had found X-rays.|Вильгельм Рентген заметил в тёмной лаборатории странное свечение. Он открыл рентгеновские лучи.
+e|1602|The Bodleian Library in Oxford opened to scholars.|В Оксфорде для учёных открылась Бодлианская библиотека.
+# 11-09
+b|1818|Ivan Turgenev|Russian author of Fathers and Sons|Иван Тургенев|писатель, автор «Отцов и детей»
+b|1914|Hedy Lamarr|film star and inventor|Хеди Ламарр|кинозвезда и изобретательница
+b|1934|Carl Sagan|astronomer, author of Cosmos|Карл Саган|астроном, автор «Космоса»
+e|1967|The Saturn V rocket flew for the first time. The sound shook buildings five kilometres away.|Впервые взлетела ракета «Сатурн-5». От её грохота дрожали здания за пять километров.
+e|1985|Garry Kasparov, 22, became the youngest undisputed world chess champion of his time.|Гарри Каспаров в 22 года стал самым молодым на то время чемпионом мира по шахматам.
+# 11-10
+b|1697|William Hogarth|English painter who told stories in pictures|Уильям Хогарт|английский художник, рассказывавший истории в картинках
+b|1759|Friedrich Schiller|German poet of the Ode to Joy|Фридрих Шиллер|немецкий поэт, автор «Оды к радости»
+b|1928|Ennio Morricone|Italian composer of film music|Эннио Морриконе|итальянский композитор музыки к фильмам
+e|1871|Henry Stanley found David Livingstone in Africa. By his own account he asked: Dr Livingstone, I presume?|Генри Стэнли нашёл в Африке Дэвида Ливингстона. По его словам, он спросил: «Доктор Ливингстон, я полагаю?»
+e|1969|The first episode of Sesame Street was shown.|Показали первый выпуск «Улицы Сезам».
+e|1970|Luna 17 set off for the Moon with Lunokhod 1, the first rover on another world.|К Луне отправилась «Луна-17» с «Луноходом-1» — первым вездеходом на другом небесном теле.
+# 11-11
+b|1821|Fyodor Dostoevsky|Russian author of Crime and Punishment|Фёдор Достоевский|писатель, автор «Преступления и наказания»
+b|1922|Kurt Vonnegut|American author of Slaughterhouse-Five|Курт Воннегут|американский писатель, автор «Бойни номер пять»
+b|1974|Leonardo DiCaprio|American actor, star of Titanic|Леонардо Ди Каприо|американский актёр, звезда «Титаника»
+e|1572|Tycho Brahe noticed a new star, a supernova. It showed that the heavens can change.|Тихо Браге заметил новую звезду — сверхновую. Она показала, что небо может меняться.
+e|1675|Leibniz used integral calculus in his notes to find the area under a curve.|Лейбниц в своих записях применил интегральное исчисление, чтобы найти площадь под кривой.
+e|1930|Albert Einstein and Leo Szilard received a patent for a refrigerator without moving parts.|Альберт Эйнштейн и Лео Силард получили патент на холодильник без движущихся частей.
+# 11-12
+b|1833|Alexander Borodin|chemist and composer of Prince Igor|Александр Бородин|химик и композитор, автор «Князя Игоря»
+b|1840|Auguste Rodin|French sculptor of The Thinker|Огюст Роден|французский скульптор, автор «Мыслителя»
+b|1961|Nadia Comăneci|Romanian gymnast of the perfect ten|Надя Команечи|румынская гимнастка, получившая идеальную десятку
+e|1980|Voyager 1 flew past Saturn and showed that its rings consist of hundreds of narrow ones.|«Вояджер-1» пролетел мимо Сатурна и показал, что его кольца состоят из сотен узких колечек.
+e|2014|The lander Philae touched down on a comet, bounced and came to rest in the shade.|Модуль «Филы» коснулся кометы, подпрыгнул и остановился в тени.
+# 11-13
+b|1850|Robert Louis Stevenson|Scottish author of Treasure Island|Роберт Льюис Стивенсон|шотландский писатель, автор «Острова сокровищ»
+b|1955|Whoopi Goldberg|American actress, star of Sister Act|Вупи Голдберг|американская актриса, звезда «Действуй, сестра!»
+b|1969|Gerard Butler|Scottish actor|Джерард Батлер|шотландский актёр
+e|1833|Tens of thousands of meteors an hour fell over America. After that night scientists took up meteor showers in earnest.|Над Америкой падали десятки тысяч метеоров в час. После той ночи учёные всерьёз занялись звёздными дождями.
+e|1940|Disney's Fantasia had its premiere in New York.|В Нью-Йорке прошла премьера диснеевской «Фантазии».
+# 11-14
+b|1840|Claude Monet|French Impressionist who painted water lilies|Клод Моне|французский импрессионист, писавший кувшинки
+b|1891|Frederick Banting|doctor, one of the discoverers of insulin|Фредерик Бантинг|врач, один из открывателей инсулина
+b|1907|Astrid Lindgren|Swedish author of Pippi Longstocking and Karlsson|Астрид Линдгрен|шведская писательница, автор «Пеппи» и «Карлсона»
+e|1889|The reporter Nellie Bly set out to go round the world in less than 80 days. She did it in 72.|Журналистка Нелли Блай отправилась вокруг света, чтобы уложиться в 80 дней. Она справилась за 72.
+e|1971|Mariner 9 became the first craft to orbit another planet. Mars was hidden by a dust storm when it arrived.|«Маринер-9» первым стал спутником другой планеты. Когда он прилетел, Марс скрывала пылевая буря.
+# 11-15
+b|1738|William Herschel|musician and astronomer who discovered Uranus|Уильям Гершель|музыкант и астроном, открывший Уран
+b|1862|Gerhart Hauptmann|German playwright, winner of the Nobel Prize|Герхарт Гауптман|немецкий драматург, нобелевский лауреат
+b|1887|Georgia O'Keeffe|American painter of huge flowers|Джорджия О’Кифф|американская художница огромных цветов
+e|1971|An advertisement presented the Intel 4004, the first microprocessor on sale.|Реклама представила Intel 4004 — первый микропроцессор в продаже.
+e|1988|The Soviet space shuttle Buran flew round the Earth twice without a crew and landed by itself.|Советский челнок «Буран» без экипажа дважды облетел Землю и сам приземлился.
+# 11-16
+b|1717|Jean le Rond d'Alembert|French mathematician of the Encyclopédie|Жан Лерон Д’Аламбер|французский математик, один из авторов «Энциклопедии»
+b|1922|José Saramago|Portuguese author of Blindness, Nobel laureate|Жозе Сарамаго|португальский писатель, автор «Слепоты», нобелевский лауреат
+b|1974|Paul Scholes|English footballer|Пол Скоулз|английский футболист
+e|1974|A radio message was sent from Arecibo to a star cluster 25,000 light years away.|Из Аресибо отправили радиопослание к звёздному скоплению за 25 000 световых лет.
+e|1992|Eric Lawes was looking for a friend's hammer with a metal detector and found a great Roman treasure.|Эрик Лоус искал металлоискателем молоток приятеля, а нашёл огромный римский клад.
+# 11-17
+b|1749|Nicolas Appert|French cook who invented preserved food in jars|Николя Аппер|французский повар, придумавший консервы
+b|1896|Lev Vygotsky|psychologist who studied how children learn|Лев Выготский|психолог, изучавший, как учатся дети
+b|1942|Martin Scorsese|American director of Taxi Driver|Мартин Скорсезе|американский режиссёр «Таксиста»
+e|1970|Douglas Engelbart received a patent for the computer mouse.|Дуглас Энгельбарт получил патент на компьютерную мышь.
+e|1970|Lunokhod 1 rolled onto the Moon. It worked there for about ten months.|«Луноход-1» съехал на поверхность Луны. Он проработал там около десяти месяцев.
+# 11-18
+b|1786|Carl Maria von Weber|German composer of Der Freischütz|Карл Мария фон Вебер|немецкий композитор, автор «Вольного стрелка»
+b|1787|Louis Daguerre|French pioneer of photography|Луи Дагер|французский создатель дагеротипа
+b|1939|Margaret Atwood|Canadian author of The Handmaid's Tale|Маргарет Этвуд|канадская писательница, автор «Рассказа служанки»
+e|1928|Steamboat Willie with Mickey Mouse was shown in New York. It is counted as Mickey's birthday.|В Нью-Йорке показали «Пароходик Вилли» с Микки-Маусом. Этот день считают днём рождения Микки.
+e|1963|Telephones with buttons instead of a dial went into service in America.|В Америке появились телефоны с кнопками вместо диска.
+# 11-19
+b|1711|Mikhail Lomonosov|scientist and poet, son of a fisherman|Михаил Ломоносов|учёный и поэт, сын рыбака
+b|1888|José Raúl Capablanca|Cuban world chess champion|Хосе Рауль Капабланка|кубинец, чемпион мира по шахматам
+b|1962|Jodie Foster|American actress, star of The Silence of the Lambs|Джоди Фостер|американская актриса, звезда «Молчания ягнят»
+e|1969|Pelé scored what was counted as his thousandth goal, from a penalty. The match was stopped for minutes.|Пеле забил, как считалось, свой тысячный гол — с пенальти. Матч остановили на несколько минут.
+e|1969|Apollo 12 landed within walking distance of a probe that had stood on the Moon for two and a half years.|«Аполлон-12» сел в двух шагах от зонда, простоявшего на Луне два с половиной года.
+# 11-20
+b|1858|Selma Lagerlöf|Swedish author of The Wonderful Adventures of Nils, Nobel laureate|Сельма Лагерлёф|шведская писательница, автор книги о Нильсе и диких гусях, нобелевский лауреат
+b|1889|Edwin Hubble|astronomer who measured the distance to other galaxies|Эдвин Хаббл|астроном, измеривший расстояние до других галактик
+b|1924|Benoit Mandelbrot|mathematician of fractals|Бенуа Мандельброт|математик, создатель фрактальной геометрии
+e|1985|Microsoft released Windows 1.0.|Microsoft выпустила Windows 1.0.
+e|1998|Zarya, the first part of the International Space Station, was launched.|Запустили «Зарю» — первую часть Международной космической станции.
+# 11-21
+b|1694|Voltaire|French author of Candide|Вольтер|французский писатель, автор «Кандида»
+b|1898|René Magritte|Belgian painter of a pipe that is not a pipe|Рене Магритт|бельгийский художник, автор «Это не трубка»
+b|1965|Björk|Icelandic singer|Бьорк|исландская певица
+e|1676|Ole Rømer told the Paris academy that light needs time to travel. He had watched a moon of Jupiter.|Оле Рёмер сообщил Парижской академии, что свету нужно время в пути. Он наблюдал за спутником Юпитера.
+e|1783|Two Frenchmen flew over Paris for about 25 minutes in a balloon, the first free flight of people.|Двое французов около 25 минут летели над Парижем на воздушном шаре. Это первый свободный полёт людей.
+# 11-22
+b|1819|George Eliot|English author of Middlemarch|Джордж Элиот|английская писательница, автор «Мидлмарча»
+b|1869|André Gide|French writer, winner of the Nobel Prize|Андре Жид|французский писатель, нобелевский лауреат
+b|1984|Scarlett Johansson|American actress, star of Lost in Translation|Скарлетт Йоханссон|американская актриса, звезда «Трудностей перевода»
+e|1869|The clipper Cutty Sark was launched in Scotland. She can be visited in London.|В Шотландии спустили на воду клипер «Катти Сарк». Его можно посетить в Лондоне.
+e|1995|Toy Story, the first full-length film made entirely by computer, came to the cinemas.|На экраны вышла «История игрушек» — первый полнометражный фильм, целиком сделанный на компьютере.
+# 11-23
+b|1837|Johannes van der Waals|Dutch physicist, Nobel laureate|Ян Ван-дер-Ваальс|голландский физик, нобелевский лауреат
+b|1908|Nikolay Nosov|author of the Dunno stories|Николай Носов|писатель, создатель Незнайки
+b|1992|Miley Cyrus|American singer|Майли Сайрус|американская певица
+e|1924|A newspaper told its readers of Edwin Hubble's finding that Andromeda is a galaxy far outside our own.|Газета рассказала читателям об открытии Хаббла: Андромеда — галактика далеко за пределами нашей.
+e|1963|The first episode of Doctor Who was shown in Britain.|В Британии показали первую серию «Доктора Кто».
+# 11-24
+b|1632|Baruch Spinoza|philosopher who earned his living by grinding lenses|Бенедикт Спиноза|философ, зарабатывавший шлифовкой линз
+b|1826|Carlo Collodi|Italian author of Pinocchio|Карло Коллоди|итальянский писатель, автор «Пиноккио»
+b|1864|Henri de Toulouse-Lautrec|French painter of the Moulin Rouge|Анри де Тулуз-Лотрек|французский художник «Мулен Руж»
+e|1859|Charles Darwin's On the Origin of Species was published.|Вышла книга Чарльза Дарвина «Происхождение видов».
+e|1974|Donald Johanson found the skeleton of Lucy in Ethiopia. It is 3.2 million years old.|Дональд Джохансон нашёл в Эфиопии скелет Люси. Ему 3,2 миллиона лет.
+# 11-25
+b|1562|Lope de Vega|Spanish playwright of hundreds of plays|Лопе де Вега|испанский драматург, автор сотен пьес
+b|1844|Karl Benz|German engineer who built the first practical car|Карл Бенц|немецкий инженер, создатель первого практичного автомобиля
+b|1981|Xabi Alonso|Spanish footballer and coach|Хаби Алонсо|испанский футболист и тренер
+e|1915|Albert Einstein presented the final equations of general relativity in Berlin.|Альберт Эйнштейн представил в Берлине окончательные уравнения общей теории относительности.
+e|1952|Agatha Christie's The Mousetrap opened in London. It has been running for more than 70 years.|В Лондоне состоялась премьера «Мышеловки» Агаты Кристи. Пьеса идёт уже больше 70 лет.
+# 11-26
+b|1894|Norbert Wiener|mathematician, founder of cybernetics|Норберт Винер|математик, основатель кибернетики
+b|1909|Eugène Ionesco|playwright of the theatre of the absurd|Эжен Ионеско|драматург театра абсурда
+b|1939|Tina Turner|American-born singer|Тина Тёрнер|певица родом из Америки
+e|1922|Howard Carter looked through a hole into the tomb of Tutankhamun and saw wonderful things.|Говард Картер заглянул через отверстие в гробницу Тутанхамона и увидел «чудесные вещи».
+e|2011|The rover Curiosity set off for Mars.|К Марсу отправился марсоход «Кьюриосити».
+# 11-27
+b|1701|Anders Celsius|Swedish astronomer of the temperature scale|Андерс Цельсий|шведский астроном, создатель температурной шкалы
+b|1940|Bruce Lee|actor and master of martial arts|Брюс Ли|актёр и мастер боевых искусств
+b|1942|Jimi Hendrix|American guitarist|Джими Хендрикс|американский гитарист
+e|1895|Alfred Nobel signed the will that founded his prizes.|Альфред Нобель подписал завещание, по которому учредили его премии.
+e|1971|The Soviet probe Mars 2 became the first object made by people to reach the surface of Mars. It crashed.|Модуль станции «Марс-2» первым из созданных людьми предметов достиг поверхности Марса. Он разбился.
+# 11-28
+b|1757|William Blake|English poet and artist|Уильям Блейк|английский поэт и художник
+b|1880|Alexander Blok|Russian poet|Александр Блок|русский поэт
+b|1908|Claude Lévi-Strauss|French anthropologist|Клод Леви-Стросс|французский антрополог
+e|1660|Twelve scholars in London decided to found a society for experiments. It became the Royal Society.|Двенадцать учёных в Лондоне решили основать общество для опытов. Оно стало Королевским обществом.
+e|1967|Jocelyn Bell noticed that a radio signal from the sky came regularly, every 1.3 seconds. It was the first pulsar.|Джоселин Белл заметила, что радиосигнал с неба повторяется ровно каждые 1,3 секунды. Это был первый пульсар.
+# 11-29
+b|1797|Gaetano Donizetti|Italian composer of L'elisir d'amore|Гаэтано Доницетти|итальянский композитор, автор «Любовного напитка»
+b|1832|Louisa May Alcott|American author of Little Women|Луиза Мэй Олкотт|американская писательница, автор «Маленьких женщин»
+b|1898|C. S. Lewis|author of The Chronicles of Narnia|Клайв Льюис|автор «Хроник Нарнии»
+e|1877|Thomas Edison showed his phonograph for the first time.|Томас Эдисон впервые показал свой фонограф.
+e|1972|Atari presented Pong, the first video game to become a great commercial success.|Atari представила Pong — первую видеоигру с большим коммерческим успехом.
+# 11-30
+b|1667|Jonathan Swift|Irish author of Gulliver's Travels|Джонатан Свифт|ирландский писатель, автор «Путешествий Гулливера»
+b|1835|Mark Twain|American author of Tom Sawyer|Марк Твен|американский писатель, автор «Тома Сойера»
+b|1874|L. M. Montgomery|Canadian author of Anne of Green Gables|Люси Мод Монтгомери|канадская писательница, автор «Энн из Зелёных Мезонинов»
+e|1954|A meteorite came through a roof in Alabama and hit Ann Hodges on the sofa. She was only bruised.|В Алабаме метеорит пробил крышу и попал в Энн Ходжес, лежавшую на диване. Она отделалась синяком.
+e|1982|Michael Jackson's Thriller, the best-selling album in the world, was released.|Вышел Thriller Майкла Джексона — самый продаваемый альбом в мире.

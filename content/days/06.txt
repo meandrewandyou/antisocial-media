@@ -1,0 +1,181 @@
+# 06-01
+b|1804|Mikhail Glinka|composer called the father of Russian music|Михаил Глинка|композитор, основоположник русской классики
+b|1926|Marilyn Monroe|American actress, star of Some Like It Hot|Мэрилин Монро|американская актриса, звезда «В джазе только девушки»
+b|1937|Morgan Freeman|American actor, star of The Shawshank Redemption|Морган Фримен|американский актёр, звезда «Побега из Шоушенка»
+e|1831|James Clark Ross reached the north magnetic pole. His compass needle pointed almost straight down.|Джеймс Кларк Росс дошёл до Северного магнитного полюса. Стрелка его прибора смотрела почти прямо вниз.
+e|1890|America began to count its census with Herman Hollerith's machines, which read holes punched in cards.|Америка начала подсчитывать перепись на машинах Германа Холлерита, которые читали отверстия в карточках.
+# 06-02
+b|1840|Thomas Hardy|English author of Tess of the d'Urbervilles|Томас Харди|английский писатель, автор «Тэсс из рода д’Эрбервиллей»
+b|1857|Edward Elgar|English composer of Pomp and Circumstance|Эдуард Элгар|английский композитор, автор марша «Пышность и церемонность»
+b|1899|Lotte Reiniger|German director of cut-out silhouette films|Лотте Райнигер|немецкий режиссёр фильмов из вырезанных силуэтов
+e|1896|Guglielmo Marconi applied in London for a patent for telegraphy without wires.|Гульельмо Маркони подал в Лондоне заявку на патент телеграфа без проводов.
+e|2003|Mars Express was launched, Europe's first journey to another planet.|Стартовал «Марс-экспресс» — первая европейская экспедиция к другой планете.
+# 06-03
+b|1906|Josephine Baker|American-born star of the Paris stage|Жозефина Бейкер|звезда парижской сцены родом из Америки
+b|1925|Tony Curtis|American actor, star of Some Like It Hot|Тони Кёртис|американский актёр, звезда «В джазе только девушки»
+b|1986|Rafael Nadal|Spanish tennis player, 14 times champion of Roland Garros|Рафаэль Надаль|испанский теннисист, 14-кратный чемпион «Ролан Гаррос»
+e|1950|Maurice Herzog and Louis Lachenal climbed Annapurna, the first peak above 8,000 metres to be conquered.|Морис Эрцог и Луи Лашеналь поднялись на Аннапурну — первый покорённый восьмитысячник.
+e|1965|Ed White became the first American to walk in space. He called coming back the saddest moment of his life.|Эд Уайт первым из американцев вышел в открытый космос. Возвращение он назвал самым грустным мигом в жизни.
+# 06-04
+b|1877|Heinrich Wieland|German chemist, Nobel laureate|Генрих Виланд|немецкий химик, нобелевский лауреат
+b|1910|Christopher Cockerell|inventor of the hovercraft|Кристофер Кокерелл|изобретатель судна на воздушной подушке
+b|1975|Angelina Jolie|American actress and director|Анджелина Джоли|американская актриса и режиссёр
+e|1783|The Montgolfier brothers let their hot air balloon rise in public for the first time. It was of cloth lined with paper.|Братья Монгольфье впервые при всех запустили воздушный шар. Он был из ткани, оклеенной бумагой.
+e|1896|Henry Ford tried out his first car at night. It was wider than the workshop door, so he had to break the wall.|Генри Форд ночью испытал свой первый автомобиль. Тот оказался шире дверей мастерской, и пришлось ломать стену.
+# 06-05
+b|1883|John Maynard Keynes|English economist who loved ballet|Джон Мейнард Кейнс|английский экономист, любитель балета
+b|1898|Federico García Lorca|Spanish poet and playwright|Федерико Гарсиа Лорка|испанский поэт и драматург
+b|1900|Dennis Gabor|physicist who invented holography|Деннис Габор|физик, изобретатель голографии
+e|1883|The first regular Orient Express left Paris.|Из Парижа отправился первый регулярный «Восточный экспресс».
+e|1995|Physicists cooled atoms until about 2,000 of them behaved like one. Einstein had predicted this state in the 1920s.|Физики охладили атомы так, что около 2000 из них повели себя как один. Это состояние Эйнштейн предсказал ещё в 1920-х.
+# 06-06
+b|1799|Alexander Pushkin|Russian poet, author of Eugene Onegin|Александр Пушкин|поэт, автор «Евгения Онегина»
+b|1599|Diego Velázquez|baptised on this day; Spanish painter of Las Meninas|Диего Веласкес|крещён в этот день; испанский художник, автор «Менин»
+b|1875|Thomas Mann|German author of The Magic Mountain|Томас Манн|немецкий писатель, автор «Волшебной горы»
+e|1933|The first drive-in cinema opened in New Jersey.|В Нью-Джерси открылся первый кинотеатр для зрителей в машинах.
+e|1984|Alexey Pajitnov finished the first playable version of Tetris in Moscow. The game's birthday is celebrated on this day.|Алексей Пажитнов сделал в Москве первую рабочую версию «Тетриса». В этот день отмечают день рождения игры.
+# 06-07
+b|1848|Paul Gauguin|French painter who went to Tahiti|Поль Гоген|французский художник, уехавший на Таити
+b|1868|Charles Rennie Mackintosh|Scottish architect and designer|Чарльз Ренни Макинтош|шотландский архитектор и дизайнер
+b|1952|Orhan Pamuk|Turkish writer, winner of the Nobel Prize|Орхан Памук|турецкий писатель, нобелевский лауреат
+e|1742|Christian Goldbach wrote to Euler that whole numbers can be put together from primes. His guess is still not proved.|Кристиан Гольдбах написал Эйлеру, что числа можно сложить из простых. Его догадку не доказали до сих пор.
+e|1975|The first Cricket World Cup for men began in England.|В Англии начался первый мужской чемпионат мира по крикету.
+# 06-08
+b|1810|Robert Schumann|German composer of Scenes from Childhood|Роберт Шуман|немецкий композитор, автор «Детских сцен»
+b|1867|Frank Lloyd Wright|American architect of Fallingwater|Фрэнк Ллойд Райт|американский архитектор, автор «Дома над водопадом»
+b|1916|Francis Crick|one of the discoverers of the DNA double helix|Фрэнсис Крик|один из открывателей двойной спирали ДНК
+b|1955|Tim Berners-Lee|inventor of the World Wide Web|Тим Бернерс-Ли|изобретатель Всемирной паутины
+e|1949|George Orwell's Nineteen Eighty-Four was published.|Вышел роман Джорджа Оруэлла «1984».
+e|2004|Venus crossed the face of the Sun. Nobody then alive had seen it before: the last time was in 1882.|Венера прошла по диску Солнца. Никто из живших этого ещё не видел: прошлый раз был в 1882 году.
+# 06-09
+b|1843|Bertha von Suttner|Austrian writer, the first woman to win the Nobel Peace Prize|Берта фон Зутнер|австрийская писательница, первая женщина с Нобелевской премией мира
+b|1961|Michael J. Fox|actor, star of Back to the Future|Майкл Джей Фокс|актёр, звезда «Назад в будущее»
+b|1963|Johnny Depp|American actor, Captain Jack Sparrow|Джонни Депп|американский актёр, капитан Джек Воробей
+e|1928|Charles Kingsford Smith and his crew completed the first flight across the Pacific, from America to Australia.|Чарльз Кингсфорд Смит с экипажем завершил первый перелёт через Тихий океан — из Америки в Австралию.
+e|1934|Donald Duck appeared for the first time, in a cartoon about a wise little hen.|В мультфильме о мудрой курочке впервые появился Дональд Дак.
+# 06-10
+b|1819|Gustave Courbet|French realist painter|Гюстав Курбе|французский художник-реалист
+b|1922|Judy Garland|American actress, Dorothy in The Wizard of Oz|Джуди Гарленд|американская актриса, Дороти в «Волшебнике страны Оз»
+b|1929|Edward O. Wilson|biologist who knew all about ants|Эдвард Уилсон|биолог, знавший о муравьях всё
+e|1596|Willem Barents and Jacob van Heemskerk discovered Bear Island. It is named after a polar bear they met there.|Виллем Баренц и Якоб ван Хемскерк открыли остров Медвежий. Назвали его в честь встреченного там белого медведя.
+e|2003|The rover Spirit set off for Mars. It was built for 90 days and worked for six years.|К Марсу отправился марсоход «Спирит». Он был рассчитан на 90 дней, а проработал шесть лет.
+# 06-11
+b|1864|Richard Strauss|German composer of Also sprach Zarathustra|Рихард Штраус|немецкий композитор, автор «Так говорил Заратустра»
+b|1899|Yasunari Kawabata|Japanese writer, winner of the Nobel Prize|Ясунари Кавабата|японский писатель, нобелевский лауреат
+b|1910|Jacques Cousteau|French explorer of the sea and film-maker|Жак-Ив Кусто|французский исследователь моря и режиссёр
+e|1770|James Cook's ship struck the Great Barrier Reef. The crew threw cannons overboard to float it off.|Корабль Джеймса Кука сел на Большой Барьерный риф. Чтобы сняться, команда выбросила за борт пушки.
+e|1982|Steven Spielberg's E.T. the Extra-Terrestrial reached American cinemas.|В американских кинотеатрах вышел «Инопланетянин» Стивена Спилберга.
+# 06-12
+b|1827|Johanna Spyri|Swiss author of Heidi|Йоханна Спири|швейцарская писательница, автор «Хайди»
+b|1890|Egon Schiele|Austrian painter|Эгон Шиле|австрийский художник
+b|1929|Anne Frank|girl whose diary the whole world has read|Анна Франк|девочка, чей дневник прочёл весь мир
+e|1979|Bryan Allen pedalled across the English Channel in a light aircraft. The flight took almost three hours.|Брайан Аллен перелетел Ла-Манш на лёгком самолёте, крутя педали. Полёт занял почти три часа.
+e|1981|Raiders of the Lost Ark, the first film about Indiana Jones, was released.|Вышел первый фильм об Индиане Джонсе — «В поисках утраченного ковчега».
+# 06-13
+b|1831|James Clerk Maxwell|physicist who showed that light is an electromagnetic wave|Джеймс Клерк Максвелл|физик, показавший, что свет — электромагнитная волна
+b|1865|W. B. Yeats|Irish poet, winner of the Nobel Prize|Уильям Йейтс|ирландский поэт, нобелевский лауреат
+b|1888|Fernando Pessoa|Portuguese poet who wrote under dozens of invented names|Фернандо Пессоа|португальский поэт, писавший под десятками выдуманных имён
+e|1983|Pioneer 10 became the first craft to pass beyond the orbit of Neptune.|«Пионер-10» первым из аппаратов вышел за орбиту Нептуна.
+e|2010|The Japanese probe Hayabusa brought grains of an asteroid to Earth for the first time.|Японский зонд «Хаябуса» впервые доставил на Землю крупицы астероида.
+# 06-14
+b|1811|Harriet Beecher Stowe|American author of Uncle Tom's Cabin|Гарриет Бичер-Стоу|американская писательница, автор «Хижины дяди Тома»
+b|1868|Karl Landsteiner|doctor who discovered blood groups|Карл Ландштейнер|врач, открывший группы крови
+b|1969|Steffi Graf|German tennis player with 22 Grand Slam titles|Штеффи Граф|немецкая теннисистка, 22 титула «Большого шлема»
+e|1919|John Alcock and Arthur Brown took off for the first non-stop flight across the Atlantic. They landed in an Irish bog.|Джон Алкок и Артур Браун отправились в первый беспосадочный перелёт через Атлантику. Сели они в ирландское болото.
+e|1951|UNIVAC I, one of the first computers made for sale, was dedicated in America.|В Америке представили UNIVAC I — один из первых компьютеров, сделанных на продажу.
+# 06-15
+b|1843|Edvard Grieg|Norwegian composer of Peer Gynt|Эдвард Григ|норвежский композитор, автор «Пер Гюнта»
+b|1964|Courteney Cox|American actress, Monica in Friends|Кортни Кокс|американская актриса, Моника в «Друзьях»
+b|1969|Oliver Kahn|German goalkeeper|Оливер Кан|немецкий вратарь
+e|1667|Jean-Baptiste Denys gave a boy sheep's blood, the first recorded blood transfusion to a person. The boy survived.|Жан-Батист Дени перелил мальчику кровь овцы — первое описанное переливание крови человеку. Мальчик выжил.
+e|1844|Charles Goodyear received a patent for vulcanised rubber, which neither melts nor cracks.|Чарльз Гудьир получил патент на вулканизированную резину, которая не плавится и не трескается.
+# 06-16
+b|1902|Barbara McClintock|geneticist who discovered jumping genes in maize|Барбара Мак-Клинток|генетик, открывшая у кукурузы прыгающие гены
+b|1967|Jürgen Klopp|German football coach|Юрген Клопп|немецкий футбольный тренер
+b|1971|Tupac Shakur|American rapper|Тупак Шакур|американский рэпер
+e|1884|LaMarcus Thompson's roller coaster opened on Coney Island. A ride cost five cents.|На Кони-Айленде открылись американские горки Ламаркуса Томпсона. Поездка стоила пять центов.
+e|1963|Valentina Tereshkova became the first woman in space.|Валентина Терешкова первой из женщин полетела в космос.
+# 06-17
+b|1818|Charles Gounod|French composer of the opera Faust|Шарль Гуно|французский композитор, автор оперы «Фауст»
+b|1882|Igor Stravinsky|composer of The Rite of Spring|Игорь Стравинский|композитор, автор «Весны священной»
+b|1898|M. C. Escher|Dutch artist of impossible staircases|Мауриц Эшер|голландский художник невозможных лестниц
+e|1885|The Statue of Liberty arrived in New York in more than 200 crates.|В Нью-Йорк прибыла статуя Свободы — больше чем в 200 ящиках.
+e|1767|Samuel Wallis sighted Tahiti, as far as is known the first European to do so.|Сэмюэл Уоллис увидел Таити — насколько известно, первым из европейцев.
+# 06-18
+b|1812|Ivan Goncharov|Russian author of Oblomov|Иван Гончаров|писатель, автор «Обломова»
+b|1942|Paul McCartney|English musician of the Beatles|Пол Маккартни|английский музыкант, участник «Битлз»
+b|1952|Isabella Rossellini|Italian actress|Изабелла Росселлини|итальянская актриса
+e|1858|Charles Darwin received a letter from Alfred Russel Wallace with the same idea he had been working on for twenty years.|Чарльз Дарвин получил от Альфреда Уоллеса письмо с той же идеей, над которой сам работал двадцать лет.
+e|1928|Amelia Earhart became the first woman to fly across the Atlantic, as a passenger. Four years later she flew it alone.|Амелия Эрхарт первой из женщин перелетела Атлантику — пассажиркой. Через четыре года она сделала это в одиночку.
+# 06-19
+b|1623|Blaise Pascal|French thinker who built a calculating machine|Блез Паскаль|французский мыслитель, построивший счётную машину
+b|1861|José Rizal|Filipino writer and eye doctor|Хосе Рисаль|филиппинский писатель и глазной врач
+b|1978|Zoe Saldaña|American actress, star of Avatar|Зои Салдана|американская актриса, звезда «Аватара»
+e|1846|One of the first recorded baseball games under modern rules was played in Hoboken.|В Хобокене сыграли один из первых описанных матчей в бейсбол по современным правилам.
+e|1978|The comic strip about the cat Garfield began to appear in newspapers.|В газетах начал выходить комикс о коте Гарфилде.
+# 06-20
+b|1819|Jacques Offenbach|composer of the famous can-can|Жак Оффенбах|композитор, автор знаменитого канкана
+b|1909|Errol Flynn|Australian star of Robin Hood|Эррол Флинн|австралийский актёр, Робин Гуд в кино
+b|1967|Nicole Kidman|Australian actress, winner of an Oscar|Николь Кидман|австралийская актриса, лауреат «Оскара»
+e|1840|Samuel Morse received a patent for the telegraph.|Сэмюэл Морзе получил патент на телеграф.
+e|1975|Jaws was released. After it, summer became the season of big films.|Вышли «Челюсти». После них лето стало временем больших премьер.
+# 06-21
+b|1905|Jean-Paul Sartre|French philosopher who refused the Nobel Prize|Жан-Поль Сартр|французский философ, отказавшийся от Нобелевской премии
+b|1955|Michel Platini|French footballer, three times winner of the Ballon d'Or|Мишель Платини|французский футболист, трижды обладатель «Золотого мяча»
+b|1985|Lana Del Rey|American singer|Лана Дель Рей|американская певица
+e|1948|The Manchester Baby ran a program kept in its own memory. It was the first computer to do so.|«Манчестерский малыш» выполнил программу из собственной памяти — первым среди компьютеров.
+e|2004|SpaceShipOne became the first privately built crewed craft to reach space.|«СпейсШипУан» стал первым частным кораблём с человеком на борту, достигшим космоса.
+# 06-22
+b|1898|Erich Maria Remarque|German author of Three Comrades|Эрих Мария Ремарк|немецкий писатель, автор «Трёх товарищей»
+b|1906|Billy Wilder|director of Some Like It Hot|Билли Уайлдер|режиссёр «В джазе только девушки»
+b|1949|Meryl Streep|American actress with three Oscars|Мерил Стрип|американская актриса, три «Оскара»
+e|1675|The Royal Greenwich Observatory was founded.|Основана Гринвичская королевская обсерватория.
+e|1986|Diego Maradona scored twice against England: once with his hand and once after passing half the team.|Диего Марадона забил Англии два мяча: один рукой, другой — обыграв полкоманды.
+# 06-23
+b|1889|Anna Akhmatova|Russian poet|Анна Ахматова|поэтесса
+b|1912|Alan Turing|mathematician, one of the fathers of the computer|Алан Тьюринг|математик, один из отцов компьютера
+b|1972|Zinedine Zidane|French footballer and coach|Зинедин Зидан|французский футболист и тренер
+e|1868|Christopher Sholes received a patent for a typewriter.|Кристофер Шоулз получил патент на пишущую машинку.
+e|1894|The International Olympic Committee was founded in Paris on the initiative of Pierre de Coubertin.|В Париже по замыслу Пьера де Кубертена основан Международный олимпийский комитет.
+# 06-24
+b|1883|Victor Hess|physicist who found cosmic rays from a balloon|Виктор Гесс|физик, открывший космические лучи с воздушного шара
+b|1911|Juan Manuel Fangio|Argentine racing driver, five times champion|Хуан Мануэль Фанхио|аргентинский гонщик, пятикратный чемпион
+b|1987|Lionel Messi|Argentine footballer, world champion of 2022|Лионель Месси|аргентинский футболист, чемпион мира 2022 года
+e|1947|The pilot Kenneth Arnold saw nine strange objects over the mountains. The newspapers called them flying saucers.|Лётчик Кеннет Арнольд увидел над горами девять странных объектов. Газеты назвали их летающими тарелками.
+e|1981|The Humber Bridge in England opened to traffic with the longest span in the world at that time.|В Англии открыли для машин мост Хамбер — тогда с самым длинным пролётом в мире.
+# 06-25
+b|1852|Antoni Gaudí|architect of the Sagrada Família|Антонио Гауди|архитектор храма Саграда Фамилия
+b|1903|George Orwell|English author of Animal Farm|Джордж Оруэлл|английский писатель, автор «Скотного двора»
+b|1963|George Michael|English singer|Джордж Майкл|английский певец
+e|1900|The monk Wang Yuanlu found a walled-up cave at Dunhuang with tens of thousands of old manuscripts.|Монах Ван Юаньлу нашёл в Дуньхуане замурованную пещеру с десятками тысяч старинных рукописей.
+e|1910|Stravinsky's ballet The Firebird had its premiere in Paris.|В Париже прошла премьера балета Стравинского «Жар-птица».
+# 06-26
+b|1730|Charles Messier|French astronomer who listed nebulae and star clusters|Шарль Мессье|французский астроном, составивший каталог туманностей
+b|1824|Lord Kelvin|physicist; the scale of absolute temperature is named after him|Лорд Кельвин|физик, чьим именем названа шкала абсолютной температуры
+b|1892|Pearl S. Buck|American writer, winner of the Nobel Prize|Перл Бак|американская писательница, нобелевский лауреат
+e|1974|A barcode was read at a shop till for the first time. The goods were a packet of chewing gum.|На кассе магазина впервые считали штрихкод. Товаром была пачка жевательной резинки.
+e|1997|The first Harry Potter book came out in Britain. The first edition had 500 copies in hard covers.|В Британии вышла первая книга о Гарри Поттере. В твёрдой обложке напечатали 500 экземпляров.
+# 06-27
+b|1880|Helen Keller|American writer who was deaf and blind|Хелен Келлер|американская писательница, слепая и глухая
+b|1941|Krzysztof Kieślowski|Polish director of Three Colours|Кшиштоф Кесьлёвский|польский режиссёр «Трёх цветов»
+b|1955|Isabelle Adjani|French actress|Изабель Аджани|французская актриса
+e|1898|Joshua Slocum returned after sailing alone round the world. He had never learned to swim.|Джошуа Слокам вернулся, в одиночку обойдя мир под парусом. Плавать он так и не научился.
+e|1954|The first nuclear power station connected to a public grid started work in Obninsk.|В Обнинске заработала первая атомная электростанция, дававшая ток в общую сеть.
+# 06-28
+b|1577|Peter Paul Rubens|Flemish painter|Питер Пауль Рубенс|фламандский художник
+b|1712|Jean-Jacques Rousseau|philosopher and composer from Geneva|Жан-Жак Руссо|философ и композитор из Женевы
+b|1906|Maria Goeppert Mayer|physicist who explained the atomic nucleus|Мария Гёпперт-Майер|физик, объяснившая строение атомного ядра
+e|1841|The ballet Giselle was danced for the first time in Paris.|В Париже впервые станцевали «Жизель».
+e|1911|A stone from the sky fell near Nakhla in Egypt. Much later it was found to have come from Mars.|Близ Нахлы в Египте с неба упал камень. Много позже выяснилось, что он прилетел с Марса.
+# 06-29
+b|1798|Giacomo Leopardi|Italian poet|Джакомо Леопарди|итальянский поэт
+b|1900|Antoine de Saint-Exupéry|French pilot and author of The Little Prince|Антуан де Сент-Экзюпери|французский лётчик, автор «Маленького принца»
+b|1920|Ray Harryhausen|master of film monsters moved by hand|Рэй Харрихаузен|мастер кукольных чудовищ в кино
+e|1613|The Globe Theatre burned down during a play: a stage cannon had set fire to the roof.|Во время спектакля сгорел театр «Глобус»: сценическая пушка подожгла крышу.
+e|2007|The first iPhone went on sale.|Поступил в продажу первый айфон.
+# 06-30
+b|1911|Czesław Miłosz|Polish poet, winner of the Nobel Prize|Чеслав Милош|польский поэт, нобелевский лауреат
+b|1966|Mike Tyson|American boxer, the youngest heavyweight champion|Майк Тайсон|американский боксёр, самый молодой чемпион в тяжёлом весе
+b|1985|Michael Phelps|American swimmer with 23 Olympic gold medals|Майкл Фелпс|американский пловец, 23 олимпийских золота
+e|1905|Einstein's paper on special relativity reached the journal. It has no list of references.|В журнал поступила статья Эйнштейна о специальной теории относительности. В ней нет списка литературы.
+e|1972|A second was added to the world's clocks for the first time.|К мировому времени впервые добавили лишнюю секунду.

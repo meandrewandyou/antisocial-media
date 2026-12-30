@@ -1,0 +1,87 @@
+// Validates content/*.txt and content/days/*.txt and builds assets/db/facts.db. Usage: node scripts/build-facts.mjs [--complete]
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { DatabaseSync } from 'node:sqlite';
+
+const root = new URL('..', import.meta.url).pathname;
+const complete = process.argv.includes('--complete');
+const cats = [...readFileSync(root + 'src/data/categories.ts', 'utf8').matchAll(/^\s+c\('(\w+)'/gm)].map((m) => m[1]);
+const errors = [];
+const rows = [];
+const titles = new Map();
+const cyr = /[а-яё]/i;
+
+for (const cat of cats) {
+  const file = `${root}content/${cat}.txt`;
+  if (!existsSync(file)) { errors.push(`${cat}: file missing`); continue; }
+  const nums = new Set();
+  const blocks = readFileSync(file, 'utf8').split(/^# /m).slice(1);
+  for (const block of blocks) {
+    const [num, ...lines] = block.split('\n').map((l) => l.trim()).filter(Boolean);
+    const at = `${cat} #${num}`;
+    if (!/^\d+$/.test(num)) { errors.push(`${at}: bad number`); continue; }
+    if (nums.has(num)) errors.push(`${at}: duplicate number`);
+    nums.add(num);
+    if (lines.length !== 6) { errors.push(`${at}: ${lines.length} lines, expected 6`); continue; }
+    const [te, e1, e2, tr, r1, r2] = lines;
+    for (const s of [te, e1, e2]) if (cyr.test(s) && cat !== 'language') errors.push(`${at}: Cyrillic in English text`);
+    for (const s of [tr, r1, r2]) if (!cyr.test(s)) errors.push(`${at}: Russian text without Cyrillic`);
+    if (te.length > 80 || tr.length > 95) errors.push(`${at}: title too long (${te.length}/${tr.length})`);
+    if (e1.length + e2.length < 220) errors.push(`${at}: English body too short`);
+    if (r1.length + r2.length < 220) errors.push(`${at}: Russian body too short`);
+    for (const t of [te, tr]) {
+      const key = t.toLowerCase();
+      if (titles.has(key)) errors.push(`${at}: same title as ${titles.get(key)}`);
+      titles.set(key, at);
+    }
+    rows.push([`${cat}-${num}`, cat, te, `${e1}\n\n${e2}`, tr, `${r1}\n\n${r2}`]);
+  }
+  if (complete && nums.size !== 100) errors.push(`${cat}: ${nums.size} facts, expected 100`);
+}
+// content/days/<month>.txt: '# MM-DD', then 'b|year|name|who|имя|кто' (births) and 'e|year|text|текст' (events).
+const days = [];
+const cap = (s) => s[0].toUpperCase() + s.slice(1);
+const dayKeys = new Set();
+for (let m = 1; m <= 12; m++) {
+  const file = `${root}content/days/${String(m).padStart(2, '0')}.txt`;
+  if (!existsSync(file)) { if (complete) errors.push(`days: ${file} missing`); continue; }
+  for (const block of readFileSync(file, 'utf8').split(/^# /m).slice(1)) {
+    const [day, ...lines] = block.split('\n').map((l) => l.trim()).filter(Boolean);
+    if (dayKeys.has(day)) errors.push(`day ${day}: twice`);
+    dayKeys.add(day);
+    const count = { b: 0, e: 0 };
+    lines.forEach((line, i) => {
+      const [kind, year, ...f] = line.split('|');
+      const at = `day ${day} line ${i + 1}`;
+      if (!(kind in count) || !/^\d{1,4}$/.test(year) || f.length !== (kind === 'b' ? 4 : 2) || f.some((x) => !x)) { errors.push(`${at}: bad format`); return; }
+      count[kind]++;
+      const [en, ru] = kind === 'b' ? [f.slice(0, 2), f.slice(2)] : [[f[0]], [f[1]]];
+      if (en.some((x) => cyr.test(x)) || !ru.some((x) => cyr.test(x))) errors.push(`${at}: wrong language`);
+      if (kind === 'e' && (f[0].length > 260 || f[1].length > 290)) errors.push(`${at}: too long`);
+      days.push([day, kind, Number(year), kind === 'b' ? en[0] : '', cap(en.at(-1)), kind === 'b' ? ru[0] : '', cap(ru.at(-1))]);
+    });
+    if (count.b < 2 || count.e < 2) errors.push(`day ${day}: needs at least 2 births and 2 events`);
+  }
+}
+if (complete) {
+  for (let d = new Date(Date.UTC(2024, 0, 1)); d.getUTCFullYear() === 2024; d.setUTCDate(d.getUTCDate() + 1)) {
+    const key = d.toISOString().slice(5, 10);
+    if (!dayKeys.has(key)) errors.push(`day ${key}: missing`);
+  }
+}
+if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+
+const out = root + 'assets/db/facts.db';
+rmSync(out, { force: true });
+const db = new DatabaseSync(out);
+db.exec('CREATE TABLE facts (id TEXT PRIMARY KEY NOT NULL, cat TEXT NOT NULL, title_en TEXT NOT NULL, body_en TEXT NOT NULL, title_ru TEXT NOT NULL, body_ru TEXT NOT NULL); BEGIN');
+const ins = db.prepare('INSERT INTO facts VALUES (?,?,?,?,?,?)');
+rows.forEach((r) => ins.run(...r));
+db.exec('CREATE TABLE days (day TEXT NOT NULL, kind TEXT NOT NULL, year INTEGER NOT NULL, name_en TEXT NOT NULL, text_en TEXT NOT NULL, name_ru TEXT NOT NULL, text_ru TEXT NOT NULL)');
+const insDay = db.prepare('INSERT INTO days VALUES (?,?,?,?,?,?,?)');
+days.forEach((r) => insDay.run(...r));
+db.exec('CREATE INDEX days_day ON days (day); COMMIT; VACUUM');
+db.close();
+const version = createHash('sha256').update(JSON.stringify([rows, days])).digest('hex').slice(0, 10);
+writeFileSync(root + 'src/data/factsVersion.ts', `// Generated by scripts/build-facts.mjs\nexport const FACTS_VERSION = '${version}';\n`);
+console.log(`${rows.length} facts in ${cats.length} categories, ${dayKeys.size} days, version ${version}`);

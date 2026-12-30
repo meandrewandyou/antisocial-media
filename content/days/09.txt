@@ -1,0 +1,185 @@
+# 09-01
+b|1875|Edgar Rice Burroughs|American author of Tarzan|Эдгар Райс Берроуз|американский писатель, создатель Тарзана
+b|1940|Annie Ernaux|French writer, winner of the Nobel Prize|Анни Эрно|французская писательница, нобелевский лауреат
+b|1996|Zendaya|American actress, star of Dune|Зендея|американская актриса, звезда «Дюны»
+e|1804|Karl Harding discovered Juno, one of the first asteroids to be found.|Карл Хардинг открыл Юнону — один из первых найденных астероидов.
+e|1902|Georges Méliès showed A Trip to the Moon in Paris. In it a rocket hits the Moon in the eye.|Жорж Мельес показал в Париже «Путешествие на Луну». Ракета там попадает Луне в глаз.
+e|1985|The wreck of the Titanic was found almost four kilometres down.|На глубине почти четырёх километров нашли «Титаник».
+# 09-02
+b|1853|Wilhelm Ostwald|chemist, winner of the Nobel Prize|Вильгельм Оствальд|химик, нобелевский лауреат
+b|1877|Frederick Soddy|chemist who explained isotopes|Фредерик Содди|химик, объяснивший, что такое изотопы
+b|1964|Keanu Reeves|Canadian actor, star of The Matrix|Киану Ривз|канадский актёр, звезда «Матрицы»
+e|1859|A storm on the Sun lit up the sky as far as the tropics. Telegraphs worked with their batteries switched off.|Из-за бури на Солнце полярное сияние видели даже в тропиках. Телеграфы работали с отключёнными батареями.
+e|2008|Google released the first version of its Chrome browser.|Google выпустила первую версию браузера Chrome.
+# 09-03
+b|1856|Louis Sullivan|American architect of early skyscrapers|Луис Салливен|американский архитектор первых небоскрёбов
+b|1905|Carl Anderson|physicist who discovered the positron|Карл Андерсон|физик, открывший позитрон
+b|1940|Eduardo Galeano|writer from Uruguay who loved football|Эдуардо Галеано|уругвайский писатель, влюблённый в футбол
+e|1950|Giuseppe Farina became the first Formula One world champion.|Джузеппе Фарина стал первым чемпионом мира «Формулы-1».
+e|1976|Viking 2 landed on Mars. In winter it photographed frost there.|«Викинг-2» сел на Марс. Зимой он сфотографировал там иней.
+# 09-04
+b|1768|François-René de Chateaubriand|French writer|Франсуа Рене де Шатобриан|французский писатель
+b|1824|Anton Bruckner|Austrian composer of long symphonies|Антон Брукнер|австрийский композитор, автор огромных симфоний
+b|1981|Beyoncé|American singer|Бейонсе|американская певица
+e|1882|Edison's Pearl Street power station in New York began to supply paying customers with electric light.|Электростанция Эдисона на Перл-стрит в Нью-Йорке начала давать свет платным клиентам.
+e|1888|George Eastman patented a camera with roll film and registered the name Kodak.|Джордж Истман запатентовал фотоаппарат с рулонной плёнкой и зарегистрировал имя Kodak.
+e|1998|Larry Page and Sergey Brin founded Google in a garage.|Ларри Пейдж и Сергей Брин основали в гараже Google.
+# 09-05
+b|1774|Caspar David Friedrich|German Romantic painter|Каспар Давид Фридрих|немецкий художник-романтик
+b|1912|John Cage|American composer of a piece made of silence|Джон Кейдж|американский композитор, автор пьесы из тишины
+b|1946|Freddie Mercury|singer of Queen|Фредди Меркьюри|солист Queen
+e|1977|Voyager 1 was launched. It is now the most distant object made by people.|Стартовал «Вояджер-1». Сейчас это самый далёкий предмет, сделанный людьми.
+e|1980|The Gotthard road tunnel, almost 17 kilometres long, opened in Switzerland.|В Швейцарии открылся автомобильный тоннель Сен-Готард длиной почти 17 километров.
+# 09-06
+b|1766|John Dalton|chemist who brought back the idea of atoms|Джон Дальтон|химик, вернувший в науку атомы
+b|1943|Roger Waters|English musician of Pink Floyd|Роджер Уотерс|английский музыкант Pink Floyd
+b|1972|Idris Elba|English actor, star of Luther|Идрис Эльба|английский актёр, звезда «Лютера»
+e|1522|The Victoria came back to Spain with 18 Europeans on board, the first ship to sail round the world.|В Испанию с 18 европейцами на борту вернулась «Виктория» — первый корабль, обогнувший мир.
+e|1803|John Dalton wrote down symbols for the atoms of different elements: circles with dots and lines.|Джон Дальтон записал значки для атомов разных элементов: кружки с точками и чёрточками.
+# 09-07
+b|1829|August Kekulé|chemist who said he saw the ring of benzene in a dream|Август Кекуле|химик, по его словам, увидевший кольцо бензола во сне
+b|1870|Alexander Kuprin|Russian author of The Garnet Bracelet|Александр Куприн|писатель, автор «Гранатового браслета»
+b|1936|Buddy Holly|American rock and roll singer|Бадди Холли|американский певец рок-н-ролла
+e|1927|Philo Farnsworth sent a picture by fully electronic television: one straight line. He was 21.|Фило Фарнсворт передал изображение полностью электронным телевидением: одну прямую линию. Ему был 21 год.
+e|1936|The last known thylacine, the Tasmanian tiger, died in a zoo in Hobart.|В зоопарке Хобарта умер последний известный сумчатый волк — «тасманийский тигр».
+# 09-08
+b|1830|Frédéric Mistral|Provençal poet, winner of the Nobel Prize|Фредерик Мистраль|провансальский поэт, нобелевский лауреат
+b|1841|Antonín Dvořák|Czech composer of the New World Symphony|Антонин Дворжак|чешский композитор, автор симфонии «Из Нового Света»
+b|1925|Peter Sellers|English actor, Inspector Clouseau|Питер Селлерс|английский актёр, инспектор Клузо
+e|1504|Michelangelo's David was unveiled in Florence.|Во Флоренции открыли «Давида» Микеланджело.
+e|1966|The first episode of Star Trek was shown on American television.|По американскому телевидению показали первую серию «Звёздного пути».
+# 09-09
+b|1828|Leo Tolstoy|Russian author of War and Peace|Лев Толстой|писатель, автор «Войны и мира»
+b|1941|Dennis Ritchie|creator of the programming language C|Деннис Ритчи|создатель языка программирования Си
+b|1960|Hugh Grant|English actor, star of Notting Hill|Хью Грант|английский актёр, звезда «Ноттинг-Хилла»
+e|1839|John Herschel made a photograph on glass, one of the first.|Джон Гершель сделал одну из первых фотографий на стекле.
+e|1892|Edward Barnard discovered Amalthea, a moon of Jupiter, with his own eyes at a telescope.|Эдвард Барнард собственными глазами увидел в телескоп Амальтею — спутник Юпитера.
+e|1947|Engineers at Harvard found a moth in a relay of a computer and stuck it in the logbook as the first real bug.|Инженеры Гарварда нашли в реле компьютера мотылька и вклеили его в журнал как «первого настоящего жучка».
+# 09-10
+b|1892|Arthur Compton|physicist who showed that light behaves like particles|Артур Комптон|физик, показавший, что свет ведёт себя как частицы
+b|1933|Karl Lagerfeld|German fashion designer|Карл Лагерфельд|немецкий модельер
+b|1960|Colin Firth|English actor, star of The King's Speech|Колин Ферт|английский актёр, звезда фильма «Король говорит!»
+e|1960|Abebe Bikila of Ethiopia won the Olympic marathon in Rome barefoot.|Эфиоп Абебе Бикила выиграл олимпийский марафон в Риме — босиком.
+e|2008|The Large Hadron Collider sent its first beam of particles all the way round.|В Большом адронном коллайдере первый пучок частиц прошёл полный круг.
+# 09-11
+b|1862|O. Henry|American author of short stories with surprise endings|О. Генри|американский мастер рассказа с неожиданным концом
+b|1885|D. H. Lawrence|English author of Sons and Lovers|Дэвид Герберт Лоуренс|английский писатель, автор «Сыновей и любовников»
+b|1935|Arvo Pärt|Estonian composer|Арво Пярт|эстонский композитор
+e|1977|Atari released its home video game console, later called the Atari 2600.|Atari выпустила домашнюю игровую приставку, позже названную Atari 2600.
+e|1997|Mars Global Surveyor reached Mars. It worked there for nine years.|«Марс Глобал Сервейор» добрался до Марса. Проработал он там девять лет.
+# 09-12
+b|1897|Irène Joliot-Curie|French chemist, Nobel laureate like her parents|Ирен Жолио-Кюри|французский химик, нобелевский лауреат, как и её родители
+b|1913|Jesse Owens|American athlete with four gold medals at one Olympics|Джесси Оуэнс|американский легкоатлет, четыре золота на одной Олимпиаде
+b|1957|Hans Zimmer|composer of the music for Interstellar|Ханс Циммер|композитор, автор музыки к «Интерстеллару»
+e|1940|Teenagers in France found the painted cave of Lascaux.|Подростки во Франции нашли расписанную пещеру Ласко.
+e|1958|Jack Kilby showed the first working integrated circuit.|Джек Килби показал первую работающую интегральную схему.
+# 09-13
+b|1819|Clara Schumann|German pianist and composer|Клара Шуман|немецкая пианистка и композитор
+b|1874|Arnold Schoenberg|composer who invented twelve-tone music|Арнольд Шёнберг|композитор, придумавший двенадцатитоновую музыку
+b|1916|Roald Dahl|British author of Charlie and the Chocolate Factory|Роальд Даль|британский писатель, автор «Чарли и шоколадной фабрики»
+e|1956|IBM presented the first computer with a hard disk. It weighed about a tonne and held some four megabytes.|IBM представила первый компьютер с жёстким диском. Весил он около тонны и вмещал примерно четыре мегабайта.
+e|1985|Super Mario Bros. went on sale in Japan.|В Японии вышла игра Super Mario Bros.
+# 09-14
+b|1769|Alexander von Humboldt|naturalist and traveller in South America|Александр фон Гумбольдт|натуралист, путешественник по Южной Америке
+b|1947|Sam Neill|actor, star of Jurassic Park|Сэм Нилл|актёр, звезда «Парка юрского периода»
+b|1983|Amy Winehouse|English singer|Эми Уайнхаус|английская певица
+e|1752|People in Britain went to bed on 2 September and woke up on the 14th: the country had changed its calendar.|Британцы легли спать 2 сентября, а проснулись 14-го: страна сменила календарь.
+e|1959|Luna 2 became the first craft to reach the Moon. It crashed there as planned.|«Луна-2» первой из аппаратов достигла Луны. Она врезалась в неё, как и было задумано.
+e|2015|The LIGO detectors felt gravitational waves for the first time. Two black holes had merged.|Детекторы LIGO впервые почувствовали гравитационные волны: слились две чёрные дыры.
+# 09-15
+b|1789|James Fenimore Cooper|American author of The Last of the Mohicans|Джеймс Фенимор Купер|американский писатель, автор «Последнего из могикан»
+b|1890|Agatha Christie|English author who created Hercule Poirot|Агата Кристи|английская писательница, создательница Эркюля Пуаро
+b|1929|Murray Gell-Mann|physicist who gave quarks their name|Марри Гелл-Манн|физик, давший имя кваркам
+e|1835|The Beagle, with Charles Darwin on board, reached the Galápagos Islands.|«Бигль» с Чарльзом Дарвином на борту подошёл к Галапагосским островам.
+e|1968|Zond 5 was launched. It carried tortoises round the Moon and brought them back alive.|Стартовал «Зонд-5». Он облетел Луну с черепахами на борту и вернул их живыми.
+# 09-16
+b|1893|Albert Szent-Györgyi|scientist who discovered vitamin C|Альберт Сент-Дьёрдьи|учёный, открывший витамин C
+b|1924|Lauren Bacall|American film actress|Лорен Бэколл|американская киноактриса
+b|1956|David Copperfield|American magician|Дэвид Копперфильд|американский фокусник
+e|1959|The Xerox 914, the first really successful photocopier, was shown on television.|По телевидению показали Xerox 914 — первый по-настоящему удачный копировальный аппарат.
+e|1979|Two families flew from East to West Germany in a balloon they had sewn themselves.|Две семьи перелетели из Восточной Германии в Западную на воздушном шаре, который сшили сами.
+# 09-17
+b|1826|Bernhard Riemann|mathematician whose hypothesis is still unproved|Бернхард Риман|математик, чья гипотеза до сих пор не доказана
+b|1857|Konstantin Tsiolkovsky|teacher who worked out the theory of space rockets|Константин Циолковский|учитель, создавший теорию космических ракет
+b|1931|Anne Bancroft|American actress, star of The Graduate|Энн Бэнкрофт|американская актриса, звезда «Выпускника»
+e|1683|Antonie van Leeuwenhoek described tiny animals in the plaque from his teeth. They were bacteria.|Антони ван Левенгук описал крошечных зверьков в налёте со своих зубов. Это были бактерии.
+e|1991|The first version of the Linux kernel was put on the internet.|В интернете выложили первую версию ядра Linux.
+# 09-18
+b|1709|Samuel Johnson|author of a famous English dictionary|Сэмюэл Джонсон|автор знаменитого словаря английского языка
+b|1905|Greta Garbo|Swedish film star|Грета Гарбо|шведская кинозвезда
+b|1971|Anna Netrebko|Russian soprano|Анна Нетребко|оперная певица
+e|1870|Travellers in Yellowstone gave a geyser the name Old Faithful because it erupted so regularly.|Путешественники в Йеллоустоне назвали гейзер «Старым служакой»: так исправно он извергался.
+e|1928|Juan de la Cierva flew his autogyro across the English Channel.|Хуан де ла Сьерва перелетел Ла-Манш на автожире.
+# 09-19
+b|1911|William Golding|English author of Lord of the Flies, Nobel laureate|Уильям Голдинг|английский писатель, автор «Повелителя мух», нобелевский лауреат
+b|1926|Masatoshi Koshiba|physicist who caught neutrinos from a supernova|Масатоси Косиба|физик, поймавший нейтрино от сверхновой
+b|1948|Jeremy Irons|English actor, the voice of Scar in The Lion King|Джереми Айронс|английский актёр, голос Шрама в «Короле Льве»
+e|1783|The Montgolfier brothers sent up a sheep, a duck and a cockerel in a balloon. All three landed safely.|Братья Монгольфье подняли на воздушном шаре овцу, утку и петуха. Все трое приземлились благополучно.
+e|1991|Hikers in the Alps found Ötzi, a man who had lain in the ice for more than 5,000 years.|Туристы в Альпах нашли Эци — человека, пролежавшего во льду больше 5000 лет.
+# 09-20
+b|1878|Upton Sinclair|American author of The Jungle|Эптон Синклер|американский писатель, автор «Джунглей»
+b|1934|Sophia Loren|Italian film star, winner of an Oscar|Софи Лорен|итальянская кинозвезда, лауреат «Оскара»
+b|1948|George R. R. Martin|American author of A Game of Thrones|Джордж Р. Р. Мартин|американский писатель, автор «Игры престолов»
+e|1519|Magellan sailed from Spain with about 270 people. Only a few would return from round the world.|Магеллан вышел из Испании, взяв около 270 человек. Мир обогнут и вернутся лишь немногие.
+e|1946|The first Cannes Film Festival opened.|Открылся первый Каннский кинофестиваль.
+# 09-21
+b|1853|Heike Kamerlingh Onnes|physicist who first made helium liquid|Хейке Камерлинг-Оннес|физик, первым получивший жидкий гелий
+b|1866|H. G. Wells|English author of The Time Machine|Герберт Уэллс|английский писатель, автор «Машины времени»
+b|1947|Stephen King|American master of horror|Стивен Кинг|американский мастер ужасов
+e|1937|J. R. R. Tolkien's The Hobbit was published.|Вышла книга Толкина «Хоббит».
+e|2003|The Galileo probe was steered into Jupiter, so as not to carry earthly germs to its moon Europa.|Зонд «Галилео» направили в Юпитер, чтобы он не занёс земных микробов на спутник Европу.
+# 09-22
+b|1791|Michael Faraday|bookbinder who became a great physicist|Майкл Фарадей|переплётчик, ставший великим физиком
+b|1958|Andrea Bocelli|Italian tenor|Андреа Бочелли|итальянский тенор
+b|1959|Saul Perlmutter|astronomer who found that the universe expands faster and faster|Сол Перлмуттер|астроном, открывший, что Вселенная расширяется всё быстрее
+e|1888|The first issue of National Geographic came out. It had hardly any pictures.|Вышел первый номер National Geographic. Картинок в нём почти не было.
+e|1991|A library in California opened its photographs of the Dead Sea Scrolls to all scholars.|Калифорнийская библиотека открыла всем учёным снимки Свитков Мёртвого моря.
+# 09-23
+b|1901|Jaroslav Seifert|Czech poet, winner of the Nobel Prize|Ярослав Сейферт|чешский поэт, нобелевский лауреат
+b|1930|Ray Charles|American singer and pianist, blind from childhood|Рэй Чарльз|американский певец и пианист, слепой с детства
+b|1949|Bruce Springsteen|American rock singer|Брюс Спрингстин|американский рок-певец
+e|1846|Johann Galle found Neptune in the first hour of searching, almost exactly where Le Verrier had calculated.|Иоганн Галле нашёл Нептун в первый же час поисков — почти точно там, где вычислил Леверье.
+e|1889|Fusajiro Yamauchi founded Nintendo in Kyoto. It made playing cards.|Фусадзиро Ямаути основал в Киото Nintendo. Она делала игральные карты.
+# 09-24
+b|1896|F. Scott Fitzgerald|American author of The Great Gatsby|Фрэнсис Скотт Фицджеральд|американский писатель, автор «Великого Гэтсби»
+b|1898|Howard Florey|scientist who turned penicillin into a medicine|Говард Флори|учёный, превративший пенициллин в лекарство
+b|1936|Jim Henson|American creator of the Muppets|Джим Хенсон|американский создатель «Маппет-шоу»
+e|1852|Henri Giffard flew 27 kilometres from Paris in an airship with a steam engine.|Анри Жиффар пролетел от Парижа 27 километров на дирижабле с паровой машиной.
+e|2014|India's first Mars probe went into orbit there. It had cost less than many films.|Первый индийский зонд вышел на орбиту Марса. Стоил он дешевле многих фильмов.
+# 09-25
+b|1897|William Faulkner|American author of The Sound and the Fury, Nobel laureate|Уильям Фолкнер|американский писатель, автор «Шума и ярости», нобелевский лауреат
+b|1906|Dmitri Shostakovich|composer of the Leningrad Symphony|Дмитрий Шостакович|композитор, автор «Ленинградской» симфонии
+b|1949|Pedro Almodóvar|Spanish film director|Педро Альмодовар|испанский кинорежиссёр
+e|1906|Leonardo Torres Quevedo steered a boat in Bilbao by radio from the shore.|Леонардо Торрес Кеведо управлял в Бильбао лодкой с берега — по радио.
+e|1956|The first telephone cable under the Atlantic was opened. It could carry about 36 calls at once.|Открыли первый телефонный кабель через Атлантику. По нему могли идти около 36 разговоров сразу.
+# 09-26
+b|1849|Ivan Pavlov|physiologist, famous for his experiments with dogs|Иван Павлов|физиолог, прославленный опытами с собаками
+b|1888|T. S. Eliot|poet of The Waste Land, Nobel laureate|Томас Элиот|поэт, автор «Бесплодной земли», нобелевский лауреат
+b|1898|George Gershwin|American composer of Rhapsody in Blue|Джордж Гершвин|американский композитор, автор «Рапсодии в стиле блюз»
+e|1969|The Beatles' album Abbey Road was released.|Вышел альбом «Битлз» Abbey Road.
+e|1991|Eight people shut themselves in Biosphere 2, a glass world in the desert, for two years.|Восемь человек на два года закрылись в «Биосфере-2» — стеклянном мире посреди пустыни.
+# 09-27
+b|1871|Grazia Deledda|Italian writer, winner of the Nobel Prize|Грация Деледда|итальянская писательница, нобелевский лауреат
+b|1918|Martin Ryle|astronomer who joined radio telescopes together|Мартин Райл|астроном, соединивший радиотелескопы в один
+b|1972|Gwyneth Paltrow|American actress, star of Shakespeare in Love|Гвинет Пэлтроу|американская актриса, звезда «Влюблённого Шекспира»
+e|1822|Jean-François Champollion announced in Paris how to read Egyptian hieroglyphs.|Жан-Франсуа Шампольон объявил в Париже, как читать египетские иероглифы.
+e|1825|The Stockton and Darlington Railway opened. A steam locomotive pulled hundreds of people.|Открылась железная дорога Стоктон — Дарлингтон. Паровоз вёз сотни людей.
+# 09-28
+b|1803|Prosper Mérimée|French author of Carmen|Проспер Мериме|французский писатель, автор «Кармен»
+b|1924|Marcello Mastroianni|Italian film star of La Dolce Vita|Марчелло Мастроянни|итальянская кинозвезда, «Сладкая жизнь»
+b|1934|Brigitte Bardot|French film star|Брижит Бардо|французская кинозвезда
+e|1928|Alexander Fleming noticed that a mould had killed the bacteria in a dish. By his own account it was this day.|Александр Флеминг заметил, что плесень убила бактерии в чашке. По его словам, было это именно в этот день.
+e|2008|Falcon 1 became the first privately built rocket with liquid fuel to reach orbit.|«Фалькон-1» стал первой частной ракетой на жидком топливе, вышедшей на орбиту.
+# 09-29
+b|1547|Miguel de Cervantes|probably born on this day; author of Don Quixote|Мигель де Сервантес|вероятно, родился в этот день; автор «Дон Кихота»
+b|1571|Caravaggio|Italian painter of light and shadow|Караваджо|итальянский художник света и тени
+b|1901|Enrico Fermi|physicist who built the first nuclear reactor|Энрико Ферми|физик, построивший первый ядерный реактор
+e|1954|CERN was founded by twelve countries of Europe.|Двенадцать стран Европы основали ЦЕРН.
+e|1885|An electric tramway for passengers opened along the sea front at Blackpool. Trams still run there.|В Блэкпуле вдоль моря пустили электрический трамвай. Трамваи ходят там до сих пор.
+# 09-30
+b|1870|Jean Perrin|physicist who proved that atoms exist|Жан Перрен|физик, доказавший существование атомов
+b|1207|Rumi|Persian poet|Руми|персидский поэт
+b|1882|Hans Geiger|physicist who made the counter of radiation|Ханс Гейгер|физик, создавший счётчик радиации
+b|1924|Truman Capote|American author of Breakfast at Tiffany's|Трумен Капоте|американский писатель, автор «Завтрака у Тиффани»
+e|1882|The Vulcan Street Plant, a water power station in America, began to light a few buildings.|В Америке заработала гидроэлектростанция на Вулкан-стрит. Она освещала всего несколько зданий.
+e|1791|Mozart's The Magic Flute had its premiere in Vienna.|В Вене прошла премьера «Волшебной флейты» Моцарта.

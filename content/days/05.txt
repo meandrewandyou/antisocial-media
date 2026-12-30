@@ -1,0 +1,190 @@
+# 05-01
+b|1852|Santiago Ramón y Cajal|Spanish scientist who drew the nerve cells of the brain|Сантьяго Рамон-и-Кахаль|испанский учёный, зарисовавший нервные клетки мозга
+b|1923|Joseph Heller|American author of Catch-22|Джозеф Хеллер|американский писатель, автор «Уловки-22»
+b|1969|Wes Anderson|American director of The Grand Budapest Hotel|Уэс Андерсон|американский режиссёр «Отеля „Гранд Будапешт“»
+e|1840|The Penny Black, the first postage stamp in the world, was issued in Britain.|В Британии выпустили «Чёрный пенни» — первую в мире почтовую марку.
+e|1851|The Great Exhibition opened in London in a palace of glass and iron.|В Лондоне, во дворце из стекла и железа, открылась Всемирная выставка.
+e|1931|The Empire State Building opened in New York. It was the tallest building in the world for almost 40 years.|В Нью-Йорке открылся Эмпайр-стейт-билдинг. Почти 40 лет он был самым высоким зданием мира.
+# 05-02
+b|1859|Jerome K. Jerome|English author of Three Men in a Boat|Джером К. Джером|английский писатель, автор «Троих в лодке»
+b|1921|Satyajit Ray|Indian film director of Pather Panchali|Сатьяджит Рай|индийский режиссёр «Песни дороги»
+b|1975|David Beckham|English footballer, famous for his free kicks|Дэвид Бекхэм|английский футболист, мастер штрафных ударов
+e|1952|The de Havilland Comet began the first jet airline service, from London to Johannesburg.|«Де Хэвилленд Комета» открыла первую пассажирскую линию на реактивном самолёте — из Лондона в Йоханнесбург.
+e|1964|Chinese climbers were the first to reach the top of Shishapangma, the last unclimbed eight-thousander.|Китайские альпинисты первыми поднялись на Шишабангму — последний непокорённый восьмитысячник.
+# 05-03
+b|1469|Niccolò Machiavelli|Italian writer, author of The Prince|Никколо Макиавелли|итальянский мыслитель, автор «Государя»
+b|1933|James Brown|American singer, the godfather of soul|Джеймс Браун|американский певец, «крёстный отец» соула
+b|1933|Steven Weinberg|physicist who united two forces of nature|Стивен Вайнберг|физик, объединивший две силы природы
+e|1715|A total eclipse of the Sun passed over England. Edmond Halley had predicted it to within four minutes.|Над Англией прошло полное солнечное затмение. Эдмунд Галлей предсказал его с точностью до четырёх минут.
+e|1978|The first mass advertising e-mail was sent, to a few hundred people. Such letters were later called spam.|Нескольким сотням людей отправили первую массовую рекламу по электронной почте. Потом такие письма назвали спамом.
+# 05-04
+b|1825|Thomas Henry Huxley|biologist, known as Darwin's bulldog|Томас Гексли|биолог по прозвищу «бульдог Дарвина»
+b|1929|Audrey Hepburn|British actress, star of Breakfast at Tiffany's|Одри Хепбёрн|британская актриса, звезда «Завтрака у Тиффани»
+b|1958|Keith Haring|American artist of dancing figures|Кит Харинг|американский художник танцующих человечков
+e|1738|The first ballet school in Russia was founded in Saint Petersburg. It is now the Vaganova Academy.|В Петербурге основали первую в России балетную школу. Теперь это Академия имени Вагановой.
+e|1989|The Magellan probe set off for Venus. It mapped almost the whole planet through the clouds by radar.|К Венере отправился «Магеллан». Радаром сквозь облака он снял карту почти всей планеты.
+# 05-05
+b|1813|Søren Kierkegaard|Danish philosopher|Сёрен Кьеркегор|датский философ
+b|1846|Henryk Sienkiewicz|Polish author of Quo Vadis, Nobel laureate|Генрик Сенкевич|польский писатель, автор «Камо грядеши», нобелевский лауреат
+b|1988|Adele|English singer|Адель|английская певица
+e|1835|The first railway on the mainland of Europe for steam trains with passengers opened between Brussels and Mechelen.|Между Брюсселем и Мехеленом открыли железную дорогу — первую на материке Европы, где пассажиров возили паровозы.
+e|1891|Carnegie Hall opened in New York. Tchaikovsky conducted at the first concert.|В Нью-Йорке открылся Карнеги-холл. На первом концерте дирижировал Чайковский.
+e|1961|Alan Shepard became the first American in space. The flight lasted 15 minutes.|Алан Шепард стал первым американцем в космосе. Полёт длился 15 минут.
+# 05-06
+b|1856|Sigmund Freud|founder of psychoanalysis|Зигмунд Фрейд|основатель психоанализа
+b|1915|Orson Welles|American director of Citizen Kane|Орсон Уэллс|американский режиссёр «Гражданина Кейна»
+b|1961|George Clooney|American actor, star of Ocean's Eleven|Джордж Клуни|американский актёр, звезда «Одиннадцати друзей Оушена»
+e|1889|The Paris World's Fair opened. The Eiffel Tower was its main attraction.|Открылась Всемирная выставка в Париже. Её главным чудом была Эйфелева башня.
+e|1949|EDSAC in Cambridge ran its first program and printed a table of square numbers.|Компьютер EDSAC в Кембридже выполнил первую программу и напечатал таблицу квадратов чисел.
+e|1954|Roger Bannister, a medical student, ran a mile in under four minutes for the first time.|Роджер Баннистер, студент-медик, первым пробежал милю быстрее четырёх минут.
+# 05-07
+b|1833|Johannes Brahms|German composer of the Hungarian Dances|Иоганнес Брамс|немецкий композитор, автор «Венгерских танцев»
+b|1840|Pyotr Tchaikovsky|Russian composer of Swan Lake and The Nutcracker|Пётр Чайковский|композитор, автор «Лебединого озера» и «Щелкунчика»
+b|1861|Rabindranath Tagore|Indian poet, winner of the Nobel Prize|Рабиндранат Тагор|индийский поэт, нобелевский лауреат
+e|1824|Beethoven's Ninth Symphony was first performed in Vienna. The deaf composer had to be turned round to see the applause.|В Вене впервые исполнили Девятую симфонию. Глухого Бетховена пришлось повернуть к залу, чтобы он увидел овацию.
+e|1895|Alexander Popov showed a receiver of radio waves in Saint Petersburg. It could detect distant lightning.|Александр Попов показал в Петербурге приёмник радиоволн. Он улавливал далёкие молнии.
+# 05-08
+b|1903|Fernandel|French comic actor with a famous smile|Фернандель|французский комик со знаменитой улыбкой
+b|1926|David Attenborough|English naturalist and presenter of nature films|Дэвид Аттенборо|английский натуралист, ведущий фильмов о природе
+b|1937|Thomas Pynchon|American novelist who avoids cameras|Томас Пинчон|американский писатель, избегающий фотокамер
+e|1886|The pharmacist John Pemberton sold the first Coca-Cola in Atlanta, five cents a glass.|Аптекарь Джон Пембертон продал в Атланте первую кока-колу — по пять центов за стакан.
+e|1978|Reinhold Messner and Peter Habeler climbed Everest without bottled oxygen, which many doctors had thought impossible.|Райнхольд Месснер и Петер Хабелер поднялись на Эверест без кислородных баллонов. Многие врачи считали это невозможным.
+# 05-09
+b|1860|J. M. Barrie|Scottish author of Peter Pan|Джеймс Барри|шотландский писатель, автор «Питера Пэна»
+b|1874|Howard Carter|archaeologist who found the tomb of Tutankhamun|Говард Картер|археолог, нашедший гробницу Тутанхамона
+b|1924|Bulat Okudzhava|poet and singer|Булат Окуджава|поэт и певец
+e|1662|Samuel Pepys saw an Italian puppet show in London and wrote about it. It was the first known mention of Mr Punch in England.|Сэмюэл Пипс посмотрел в Лондоне итальянский кукольный театр и записал это. Так в Англии впервые упомянут мистер Панч.
+e|1671|Thomas Blood, dressed as a clergyman, tried to steal the English crown jewels from the Tower. The king pardoned him.|Томас Блад, переодетый священником, попытался украсть из Тауэра английские королевские регалии. Король его простил.
+# 05-10
+b|1788|Augustin-Jean Fresnel|physicist whose lenses light up lighthouses|Огюстен Френель|физик, чьи линзы светят на маяках
+b|1899|Fred Astaire|American dancer and film star|Фред Астер|американский танцор и кинозвезда
+b|1960|Bono|Irish singer of U2|Боно|ирландский певец, солист U2
+e|1824|The National Gallery in London opened in a private house with 38 paintings.|В Лондоне, в частном доме, открылась Национальная галерея. В ней было 38 картин.
+e|1869|The rails from the east and the west of America met in Utah, and the last spike was a golden one.|В Юте сошлись рельсы с востока и запада Америки. Последний костыль был золотым.
+# 05-11
+b|1888|Irving Berlin|composer of White Christmas who could not read music|Ирвинг Берлин|автор песни White Christmas, не знавший нот
+b|1904|Salvador Dalí|Spanish painter of melting clocks|Сальвадор Дали|испанский художник, писавший тающие часы
+b|1918|Richard Feynman|American physicist, Nobel laureate and bongo player|Ричард Фейнман|американский физик, нобелевский лауреат и барабанщик
+e|868|A copy of the Diamond Sutra was printed in China. It is the oldest printed book that bears a date.|В Китае напечатали «Алмазную сутру». Это древнейшая печатная книга, на которой стоит дата.
+e|1997|The computer Deep Blue won a match against the world champion Garry Kasparov.|Компьютер Deep Blue выиграл матч у чемпиона мира Гарри Каспарова.
+# 05-12
+b|1820|Florence Nightingale|founder of modern nursing|Флоренс Найтингейл|основательница современного сестринского дела
+b|1907|Katharine Hepburn|American actress with four Oscars|Кэтрин Хепбёрн|американская актриса, четыре «Оскара»
+b|1977|Maryam Mirzakhani|Iranian mathematician, the first woman to win the Fields Medal|Мариам Мирзахани|иранский математик, первая женщина с Филдсовской премией
+e|1926|The airship Norge, with Roald Amundsen and Umberto Nobile on board, flew over the North Pole.|Дирижабль «Норвегия» с Руалем Амундсеном и Умберто Нобиле пролетел над Северным полюсом.
+e|1941|Konrad Zuse presented the Z3 in Berlin, the first working computer controlled by a program.|Конрад Цузе показал в Берлине Z3 — первый работающий компьютер, управляемый программой.
+# 05-13
+b|1840|Alphonse Daudet|French author of Letters from My Windmill|Альфонс Доде|французский писатель, автор «Писем с моей мельницы»
+b|1857|Ronald Ross|doctor who proved that mosquitoes carry malaria|Рональд Росс|врач, доказавший, что малярию переносят комары
+b|1950|Stevie Wonder|American singer and musician|Стиви Уандер|американский певец и музыкант
+e|1861|John Tebbutt, a farmer in Australia, discovered a great comet. Later it was so bright that it cast shadows.|Джон Теббатт, фермер из Австралии, открыл большую комету. Позже она светила так ярко, что от предметов падали тени.
+e|1958|Ben Carlin came home after ten years. He had gone round the world in an amphibious jeep.|Бен Карлин вернулся домой через десять лет: он обогнул мир на плавающем джипе.
+# 05-14
+b|1944|George Lucas|American creator of Star Wars|Джордж Лукас|американский режиссёр, создатель «Звёздных войн»
+b|1952|Robert Zemeckis|American director of Back to the Future|Роберт Земекис|американский режиссёр «Назад в будущее»
+b|1969|Cate Blanchett|Australian actress with two Oscars|Кейт Бланшетт|австралийская актриса, два «Оскара»
+e|1796|Edward Jenner gave an eight-year-old boy the first vaccination against smallpox.|Эдвард Дженнер сделал восьмилетнему мальчику первую прививку от оспы.
+e|1973|The space station Skylab was launched. It lost a heat shield, and the crew put up a sunshade.|Вывели на орбиту станцию «Скайлэб». Она потеряла тепловой экран, и экипажу пришлось ставить зонт от солнца.
+# 05-15
+b|1845|Élie Metchnikoff|scientist who discovered how cells eat microbes|Илья Мечников|учёный, открывший, как клетки поедают микробов
+b|1859|Pierre Curie|French physicist, discoverer of radium with Marie Curie|Пьер Кюри|французский физик, открывший радий вместе с Марией Кюри
+b|1891|Mikhail Bulgakov|Russian author of The Master and Margarita|Михаил Булгаков|писатель, автор «Мастера и Маргариты»
+e|1836|Francis Baily saw bright beads round the Moon during an eclipse. They now bear his name.|Фрэнсис Бейли увидел во время затмения яркие бусины по краю Луны. Теперь они носят его имя.
+e|1935|The first line of the Moscow Metro opened.|Открылась первая линия московского метро.
+# 05-16
+b|1905|Henry Fonda|American actor, star of 12 Angry Men|Генри Фонда|американский актёр, звезда «12 разгневанных мужчин»
+b|1953|Pierce Brosnan|Irish actor, one of the James Bonds|Пирс Броснан|ирландский актёр, один из Джеймсов Бондов
+b|1966|Janet Jackson|American singer|Джанет Джексон|американская певица
+e|1929|The first Oscars were handed out at a dinner in Hollywood. The ceremony took about 15 minutes.|На ужине в Голливуде вручили первые «Оскары». Церемония заняла около 15 минут.
+e|1960|Theodore Maiman switched on the first laser. Its heart was a rod of ruby.|Теодор Мейман включил первый лазер. Сердцем его был рубиновый стержень.
+# 05-17
+b|1749|Edward Jenner|English doctor who created vaccination|Эдвард Дженнер|английский врач, создатель вакцинации
+b|1866|Erik Satie|French composer of the Gymnopédies|Эрик Сати|французский композитор, автор «Гимнопедий»
+b|1961|Enya|Irish singer|Энья|ирландская певица
+e|1900|L. Frank Baum's The Wonderful Wizard of Oz came out in America.|В Америке вышел «Удивительный волшебник из страны Оз» Фрэнка Баума.
+e|1902|An archaeologist noticed a gear wheel in a lump from an ancient shipwreck. It was the Antikythera mechanism.|Археолог заметил шестерёнку в обломке с античного корабля. Это был антикитерский механизм.
+# 05-18
+b|1048|Omar Khayyam|Persian poet, mathematician and astronomer|Омар Хайям|персидский поэт, математик и астроном
+b|1872|Bertrand Russell|British philosopher and mathematician, Nobel laureate|Бертран Рассел|британский философ и математик, нобелевский лауреат
+b|1883|Walter Gropius|architect, founder of the Bauhaus|Вальтер Гропиус|архитектор, основатель Баухауса
+e|1969|Apollo 10 set off to try out everything except the Moon landing itself.|Стартовал «Аполлон-10»: он отработал всё, кроме самой посадки на Луну.
+e|1990|A specially prepared French TGV train reached 515 kilometres an hour.|Специально подготовленный французский поезд TGV разогнался до 515 километров в час.
+# 05-19
+b|1762|Johann Gottlieb Fichte|German philosopher|Иоганн Готлиб Фихте|немецкий философ
+b|1948|Grace Jones|Jamaican singer, model and actress|Грейс Джонс|ямайская певица, модель и актриса
+b|1979|Andrea Pirlo|Italian footballer, world champion of 2006|Андреа Пирло|итальянский футболист, чемпион мира 2006 года
+e|1743|Jean-Pierre Christin published a thermometer scale with 0 for melting ice and 100 for boiling water. Celsius had counted the other way.|Жан-Пьер Кристен опубликовал шкалу термометра: 0 — тает лёд, 100 — кипит вода. У Цельсия всё было наоборот.
+e|1911|Canada set up the first national park service in the world.|Канада создала первую в мире службу национальных парков.
+# 05-20
+b|1799|Honoré de Balzac|French author of The Human Comedy|Оноре де Бальзак|французский писатель, автор «Человеческой комедии»
+b|1908|James Stewart|American actor, star of Rear Window|Джеймс Стюарт|американский актёр, звезда «Окна во двор»
+b|1946|Cher|American singer and actress|Шер|американская певица и актриса
+e|1570|Abraham Ortelius published the first modern atlas. All its maps were drawn in one style.|Абрахам Ортелий выпустил первый современный атлас. Все карты в нём были в одном стиле.
+e|1873|Levi Strauss and Jacob Davis patented trousers with copper rivets. That is how jeans began.|Леви Страусс и Джейкоб Дэвис запатентовали штаны с медными заклёпками. Так начались джинсы.
+# 05-21
+b|1471|Albrecht Dürer|German painter and engraver|Альбрехт Дюрер|немецкий художник и гравёр
+b|1844|Henri Rousseau|French painter of jungles he had never seen|Анри Руссо|французский художник, писавший джунгли, которых не видел
+b|1860|Willem Einthoven|doctor who created the electrocardiogram|Виллем Эйнтховен|врач, создавший электрокардиограмму
+e|1904|FIFA was founded in Paris by seven countries.|В Париже семь стран основали ФИФА.
+e|1927|Charles Lindbergh landed in Paris after 33 hours alone over the Atlantic.|Чарльз Линдберг сел в Париже, проведя 33 часа в одиночку над Атлантикой.
+# 05-22
+b|1813|Richard Wagner|German composer of The Ring|Рихард Вагнер|немецкий композитор, автор «Кольца нибелунга»
+b|1859|Arthur Conan Doyle|doctor and creator of Sherlock Holmes|Артур Конан Дойл|врач, создатель Шерлока Холмса
+b|1924|Charles Aznavour|French singer|Шарль Азнавур|французский певец
+e|1906|The Wright brothers received a patent for their flying machine.|Братья Райт получили патент на летательную машину.
+e|1980|Pac-Man appeared in a Tokyo arcade for the first time.|В Токио впервые поставили автомат с игрой Pac-Man.
+# 05-23
+b|1707|Carl Linnaeus|Swedish naturalist who gave plants and animals their Latin names|Карл Линней|шведский натуралист, давший растениям и животным латинские имена
+b|1891|Pär Lagerkvist|Swedish writer, winner of the Nobel Prize|Пер Лагерквист|шведский писатель, нобелевский лауреат
+b|1908|John Bardeen|the only person with two Nobel Prizes in physics|Джон Бардин|единственный обладатель двух Нобелевских премий по физике
+e|1829|Cyrill Demian received a patent for the accordion in Vienna.|Кирилл Демиан получил в Вене патент на аккордеон.
+e|1995|The programming language Java was announced.|Представили язык программирования Java.
+# 05-24
+b|1686|Daniel Gabriel Fahrenheit|maker of precise thermometers|Габриэль Фаренгейт|мастер точных термометров
+b|1940|Joseph Brodsky|poet, winner of the Nobel Prize|Иосиф Бродский|поэт, нобелевский лауреат
+b|1941|Bob Dylan|American singer, winner of the Nobel Prize|Боб Дилан|американский певец, нобелевский лауреат
+e|1844|Samuel Morse sent a telegram from Washington to Baltimore, a line from the Bible.|Сэмюэл Морзе отправил из Вашингтона в Балтимор телеграмму — строку из Библии.
+e|1883|The Brooklyn Bridge opened. On the first day about 150,000 people walked across it.|Открылся Бруклинский мост. В первый день по нему прошло около 150 000 человек.
+e|1956|The first Eurovision Song Contest was held in Lugano. Switzerland won.|В Лугано прошло первое «Евровидение». Победила Швейцария.
+# 05-25
+b|1803|Ralph Waldo Emerson|American essayist and poet|Ральф Уолдо Эмерсон|американский эссеист и поэт
+b|1865|Pieter Zeeman|physicist who split lines of light with a magnet|Питер Зееман|физик, расщепивший магнитом линии света
+b|1939|Ian McKellen|English actor, Gandalf in The Lord of the Rings|Иэн Маккеллен|английский актёр, Гэндальф во «Властелине колец»
+e|1977|Star Wars came to the cinemas, at first to only a few dozen of them.|На экраны вышли «Звёздные войны» — сначала всего в нескольких десятках кинотеатров.
+e|2001|Erik Weihenmayer became the first blind person to climb Everest.|Эрик Вайхенмайер первым из незрячих поднялся на Эверест.
+# 05-26
+b|1907|John Wayne|American star of westerns|Джон Уэйн|американская звезда вестернов
+b|1926|Miles Davis|American jazz trumpeter|Майлз Дэвис|американский джазовый трубач
+b|1951|Sally Ride|the first American woman in space|Салли Райд|первая американка в космосе
+e|1897|Bram Stoker's Dracula was published in London, as far as is known on this day.|В Лондоне вышел «Дракула» Брэма Стокера — насколько известно, именно в этот день.
+e|1923|The first 24-hour race at Le Mans began.|Стартовала первая суточная гонка в Ле-Мане.
+# 05-27
+b|1877|Isadora Duncan|American dancer who danced barefoot (some sources say 26 May)|Айседора Дункан|американская танцовщица, выступавшая босиком (по другим данным, 26 мая)
+b|1907|Rachel Carson|biologist, author of Silent Spring|Рэйчел Карсон|биолог, автор «Безмолвной весны»
+b|1922|Christopher Lee|English actor, Dracula and Saruman|Кристофер Ли|английский актёр, Дракула и Саруман
+e|1703|Saint Petersburg was founded on marshy islands in the mouth of the Neva.|На болотистых островах в устье Невы основан Санкт-Петербург.
+e|1931|Auguste Piccard and Paul Kipfer rose almost 16 kilometres in a balloon with a sealed cabin.|Огюст Пикар и Пауль Кипфер поднялись почти на 16 километров на воздушном шаре с герметичной кабиной.
+# 05-28
+b|1908|Ian Fleming|English author who created James Bond|Ян Флеминг|английский писатель, создатель Джеймса Бонда
+b|1912|Patrick White|Australian writer, winner of the Nobel Prize|Патрик Уайт|австралийский писатель, нобелевский лауреат
+b|1968|Kylie Minogue|Australian singer|Кайли Миноуг|австралийская певица
+e|1907|The first Tourist Trophy motorcycle race was held on the Isle of Man.|На острове Мэн прошла первая мотогонка «Турист Трофи».
+e|1937|The Golden Gate Bridge opened to cars, a day after 200,000 people had crossed it on foot.|Мост «Золотые Ворота» открыли для машин. Накануне его перешли пешком 200 000 человек.
+# 05-29
+b|1874|G. K. Chesterton|English author of the Father Brown stories|Гилберт Кит Честертон|английский писатель, автор рассказов об отце Брауне
+b|1914|Tenzing Norgay|Sherpa climber; he celebrated on this day|Тенцинг Норгей|альпинист-шерпа; день рождения отмечал в этот день
+b|1929|Peter Higgs|physicist who predicted the Higgs boson|Питер Хиггс|физик, предсказавший бозон Хиггса
+e|1919|During an eclipse British astronomers saw that the Sun bends starlight, as Einstein had said.|Во время затмения британские астрономы увидели, что Солнце отклоняет свет звёзд, как и говорил Эйнштейн.
+e|1953|Edmund Hillary and Tenzing Norgay became the first to stand on the summit of Everest.|Эдмунд Хиллари и Тенцинг Норгей первыми ступили на вершину Эвереста.
+# 05-30
+b|1846|Peter Carl Fabergé|jeweller of the famous Easter eggs|Карл Фаберже|ювелир, создатель знаменитых пасхальных яиц
+b|1908|Mel Blanc|American actor, the voice of Bugs Bunny|Мел Бланк|американский актёр, голос Багза Банни
+b|1934|Alexei Leonov|the first person to walk in space, also a painter|Алексей Леонов|первый человек в открытом космосе и художник
+e|1911|Ray Harroun won the first Indianapolis 500 race. His car had a rear-view mirror, a great novelty.|Рэй Харрун выиграл первую гонку «500 миль Индианаполиса». На его машине было зеркало заднего вида — большая новинка.
+e|1975|The European Space Agency was founded.|Основано Европейское космическое агентство.
+# 05-31
+b|1819|Walt Whitman|American poet of Leaves of Grass|Уолт Уитмен|американский поэт, автор «Листьев травы»
+b|1930|Clint Eastwood|American actor and director|Клинт Иствуд|американский актёр и режиссёр
+b|1948|Svetlana Alexievich|Belarusian writer, winner of the Nobel Prize|Светлана Алексиевич|белорусская писательница, нобелевский лауреат
+e|1669|Samuel Pepys wrote the last entry in his famous diary because he feared for his eyes.|Сэмюэл Пипс сделал последнюю запись в знаменитом дневнике: он боялся за свои глаза.
+e|2008|Usain Bolt ran 100 metres in 9.72 seconds, his first world record at this distance.|Усэйн Болт пробежал 100 метров за 9,72 секунды. Это был его первый мировой рекорд на этой дистанции.

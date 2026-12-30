@@ -1,0 +1,700 @@
+# 1
+Gallium melts in your hand
+Gallium is a silvery metal that is solid on a cool day but melts at about 29.8 °C. That is below body temperature, so a piece held in the palm slowly turns into a shiny puddle.
+It then stays liquid over an enormous range, boiling only at around 2,400 °C. Its main use is in semiconductors: gallium nitride and gallium arsenide are found in LEDs, chargers and radio chips.
+Галлий плавится в ладони
+Галлий — серебристый металл, который в прохладный день остаётся твёрдым, но плавится уже при 29,8 °C. Это ниже температуры тела, поэтому кусочек в ладони постепенно превращается в блестящую лужицу.
+Жидким он остаётся в огромном диапазоне и закипает лишь примерно при 2400 °C. Главное его применение — полупроводники: нитрид и арсенид галлия используют в светодиодах, зарядных устройствах и радиочипах.
+# 2
+Diamond and pencil lead are the same element
+Both diamond and graphite are pure carbon. In diamond, every atom is bonded to four neighbours in a rigid three-dimensional network, which makes it the hardest natural material commonly known.
+In graphite, atoms form flat sheets that hold together only weakly, so layers slide off onto paper as you write. At everyday pressure graphite is actually the more stable form, but diamond changes into it far too slowly to notice.
+Алмаз и грифель карандаша состоят из одного элемента
+И алмаз, и графит — это чистый углерод. В алмазе каждый атом связан с четырьмя соседями в жёсткую объёмную сетку, поэтому он считается самым твёрдым из широко известных природных материалов.
+В графите атомы образуют плоские листы, которые слабо держатся друг за друга, и при письме слои остаются на бумаге. При обычном давлении графит даже устойчивее, но алмаз превращается в него слишком медленно, чтобы это заметить.
+# 3
+Helium was discovered on the Sun before it was found on Earth
+During the solar eclipse of 1868 astronomers noticed a yellow line in the Sun's spectrum that matched no known element. Norman Lockyer proposed that it was a new one, and it was named after the Greek word for the Sun, helios.
+On Earth helium was identified only in 1895, when William Ramsay found it in a uranium mineral. Most of our helium comes from the slow radioactive decay of elements underground and is collected together with natural gas.
+Гелий нашли на Солнце раньше, чем на Земле
+Во время солнечного затмения 1868 года астрономы заметили в спектре Солнца жёлтую линию, которая не подходила ни к одному известному элементу. Норман Локьер предположил, что это новый элемент, и его назвали от греческого «гелиос» — «Солнце».
+На Земле гелий обнаружили лишь в 1895 году, когда Уильям Рамзай выделил его из уранового минерала. Почти весь земной гелий возникает при медленном радиоактивном распаде в недрах, а добывают его вместе с природным газом.
+# 4
+Bananas are slightly radioactive
+Bananas are rich in potassium, and about one in every 8,500 potassium atoms is the radioactive isotope potassium-40. As a result roughly 15 atoms decay in an average banana every second.
+This is harmless. Your own body contains far more potassium, and several thousand of its atoms decay each second. The amount in the body is kept steady, so eating more bananas does not make you more radioactive for long.
+Бананы немного радиоактивны
+В бананах много калия, а примерно один из 8500 его атомов — радиоактивный изотоп калий-40. Поэтому в среднем банане каждую секунду распадается около 15 атомов.
+Это безвредно. В вашем собственном теле калия гораздо больше, и там каждую секунду распадается несколько тысяч его атомов. Организм поддерживает количество калия постоянным, так что от лишних бананов вы надолго радиоактивнее не станете.
+# 5
+Rust makes iron heavier
+When iron rusts it combines with oxygen and water from its surroundings. If you collected every flake, a completely rusted nail would weigh noticeably more than the original one.
+The same idea helped to create modern chemistry. In the eighteenth century Antoine Lavoisier weighed substances before and after burning and showed that they take something from the air. That put an end to the theory that burning releases a substance called phlogiston.
+Ржавея, железо становится тяжелее
+Когда железо ржавеет, оно соединяется с кислородом и водой из окружающей среды. Если собрать все чешуйки, полностью проржавевший гвоздь окажется заметно тяжелее нового.
+Та же мысль помогла создать современную химию. В восемнадцатом веке Антуан Лавуазье взвешивал вещества до и после горения и показал, что они что-то забирают из воздуха. Так пришёл конец теории о флогистоне — веществе, которое будто бы выделяется при горении.
+# 6
+Water is one of the few substances that expand when they freeze
+Most liquids shrink as they become solid. Water molecules, however, line up into an open crystal structure with gaps, so ice takes up about nine percent more space than the water it came from.
+This is why bottles burst in the freezer and why ice floats. For life it is very important: lakes freeze from the top, and the ice cover protects the water below, where fish can survive the winter.
+Вода — одно из немногих веществ, которые расширяются при замерзании
+Большинство жидкостей, затвердевая, сжимаются. А молекулы воды выстраиваются в ажурную кристаллическую решётку с пустотами, поэтому лёд занимает примерно на девять процентов больше места, чем вода.
+Вот почему в морозилке лопаются бутылки, а лёд плавает. Для жизни это очень важно: озёра замерзают сверху, и ледяная корка защищает воду под ней, где рыбы могут пережить зиму.
+# 7
+The smell of rain has its own name
+The fresh scent that follows rain on dry ground is called petrichor. The word was coined in 1964 by Australian researchers Isabel Joy Bear and Richard Thomas from Greek words for stone and the fluid of the gods.
+Much of the smell comes from geosmin, a compound made by soil bacteria. Human noses are extraordinarily sensitive to it and can detect just a few parts per trillion. Raindrops trap air bubbles on the ground, which burst and throw the scent upwards.
+У запаха дождя есть собственное название
+Свежий запах, который появляется после дождя на сухой земле, называют петрикором. Слово придумали в 1964 году австралийские исследователи Изабель Джой Беар и Ричард Томас из греческих слов, означающих «камень» и «кровь богов».
+Во многом этот запах создаёт геосмин — вещество, которое выделяют почвенные бактерии. Человек чувствует его необычайно остро: достаточно нескольких частиц на триллион. Капли прижимают к земле пузырьки воздуха, те лопаются и подбрасывают запах вверх.
+# 8
+Mendeleev left gaps for elements nobody had seen
+When Dmitri Mendeleev published his periodic table in 1869, he arranged elements so that similar ones formed groups. Where nothing fitted, he left an empty place and predicted what the missing element would be like.
+Gallium was found in 1875, scandium in 1879 and germanium in 1886, and their properties came close to his predictions. This success convinced many chemists that the table reflected a real law of nature.
+Менделеев оставил места для элементов, которых ещё никто не видел
+Публикуя в 1869 году периодическую таблицу, Дмитрий Менделеев расположил элементы так, чтобы похожие оказались в одних группах. Где ничего не подходило, он оставил пустое место и предсказал свойства недостающего элемента.
+Галлий открыли в 1875 году, скандий в 1879-м, германий в 1886-м, и их свойства оказались близки к предсказанным. Этот успех убедил многих химиков, что таблица отражает настоящий закон природы.
+# 9
+There are more ways to arrange carbon than any other element
+Carbon atoms can link with up to four neighbours and form chains, rings and branches of almost any length. Millions of carbon compounds are known, far more than of most other elements put together.
+That is why life is built on carbon. Sugars, fats, proteins and DNA are all frameworks of carbon atoms with a few other elements attached.
+Углерод образует больше соединений, чем почти все остальные элементы вместе
+Атом углерода может соединяться сразу с четырьмя соседями и строить цепочки, кольца и ветви почти любой длины. Известны миллионы соединений углерода — намного больше, чем у большинства других элементов, вместе взятых.
+Поэтому жизнь и построена на углероде. Сахара, жиры, белки и ДНК — это каркасы из атомов углерода, к которым присоединено несколько других элементов.
+# 10
+Only two elements are liquid at ordinary room temperature
+Of all the elements, just mercury and bromine are liquid at 20 °C. Mercury is a shiny metal, while bromine is a dark red liquid that gives off choking fumes.
+A few others come close. Caesium melts at about 28 °C and gallium at about 30 °C, so on a hot summer day they could join the list.
+При комнатной температуре жидкими остаются только два элемента
+Из всех элементов при 20 °C жидкие лишь ртуть и бром. Ртуть — блестящий металл, а бром — тёмно-красная жидкость, выделяющая удушливые пары.
+Ещё несколько совсем рядом. Цезий плавится примерно при 28 °C, галлий — при 30 °C, так что в жаркий летний день они могли бы пополнить список.
+# 11
+Gold is so soft that it can be beaten thinner than a hair
+A single gram of gold can be hammered into a sheet of about one square metre. Gold leaf is only around a ten-thousandth of a millimetre thick, and light shining through it looks greenish.
+Gold can also be drawn into very fine wire: one gram gives more than two kilometres. Craftsmen were making thin gold leaf in ancient Egypt.
+Золото такое мягкое, что его можно расплющить тоньше волоса
+Один грамм золота можно расковать в лист площадью около квадратного метра. Толщина сусального золота — всего около одной десятитысячной миллиметра, и свет сквозь него кажется зеленоватым.
+Из золота вытягивают и тончайшую проволоку: из грамма выходит больше двух километров. Тонкие золотые листы умели делать ещё в Древнем Египте.
+# 12
+Gold does not rust because it hardly reacts with anything
+Oxygen and water, which ruin iron, leave gold untouched. Coins and jewellery that have lain for thousands of years in the ground or on the sea floor still shine when they are cleaned.
+Gold does dissolve in aqua regia, a mixture of nitric and hydrochloric acids. Alchemists gave it that name, meaning royal water, because it could conquer the king of metals.
+Золото не ржавеет, потому что почти ни с чем не реагирует
+Кислород и вода, губительные для железа, золоту не вредят. Монеты и украшения, тысячи лет пролежавшие в земле или на морском дне, снова блестят, стоит их очистить.
+Растворить золото может царская водка — смесь азотной и соляной кислот. Так её назвали алхимики: она способна одолеть царя металлов.
+# 13
+Nobel Prize medals were once hidden by dissolving them in acid
+In 1940 the chemist George de Hevesy in Copenhagen had to hide the gold medals of Max von Laue and James Franck. He dissolved them in aqua regia and left the orange liquid on a shelf in the laboratory.
+Years later the jar was still there. The gold was recovered from the solution, and the Nobel Foundation had new medals struck from it.
+Нобелевские медали однажды спрятали, растворив в кислоте
+В 1940 году химику Дьёрдю де Хевеши в Копенгагене нужно было спрятать золотые медали Макса фон Лауэ и Джеймса Франка. Он растворил их в царской водке и оставил оранжевую жидкость на полке лаборатории.
+Спустя годы банка стояла на прежнем месте. Золото выделили из раствора, и Нобелевский фонд отчеканил из него новые медали.
+# 14
+A white powder in water can make your hand feel cold
+Some substances take in heat as they dissolve. When ammonium nitrate or urea mixes with water, the temperature drops sharply, and this is how instant cold packs for sports injuries work.
+Others do the opposite. In disposable hand warmers, iron powder rusts quickly in the air and gives out heat for several hours.
+Некоторые вещества охлаждают воду, просто растворяясь
+Есть вещества, которые при растворении поглощают тепло. Если смешать с водой аммиачную селитру или мочевину, температура резко упадёт. Так работают охлаждающие пакеты, которые прикладывают к ушибам.
+Другие действуют наоборот. В одноразовых грелках для рук железный порошок быстро ржавеет на воздухе и несколько часов отдаёт тепло.
+# 15
+Fireworks get their colours from metals
+Each metal gives a flame its own colour. Strontium burns red, barium green, sodium yellow, and compounds of copper produce blue.
+Heat pushes electrons in the atoms to higher energy levels, and as they fall back they release light of certain colours. Blue is the hardest to make well, because copper compounds break down if the flame gets too hot.
+Цвет фейерверка зависит от металла
+Каждый металл окрашивает пламя по-своему. Стронций даёт красный цвет, барий — зелёный, натрий — жёлтый, а соединения меди — синий.
+При нагреве электроны в атомах переходят на более высокие уровни, а возвращаясь, испускают свет определённых цветов. Труднее всего получить хороший синий: соединения меди разрушаются в слишком горячем пламени.
+# 16
+Red cabbage can tell an acid from an alkali
+The purple juice of red cabbage changes colour depending on what is added. Lemon juice or vinegar makes it pink, while baking soda turns it blue or green.
+The pigments responsible are called anthocyanins, and they also colour blueberries and many flowers. Chemists use similar substances as indicators, the best known being litmus, which comes from lichens.
+Краснокочанная капуста отличает кислоту от щёлочи
+Фиолетовый сок краснокочанной капусты меняет цвет в зависимости от того, что в него добавить. От лимонного сока или уксуса он розовеет, а от соды становится синим или зелёным.
+За это отвечают пигменты антоцианы, которые окрашивают также чернику и многие цветы. Похожими веществами-индикаторами пользуются химики. Самый известный из них, лакмус, получают из лишайников.
+# 17
+Lemon juice makes a secret ink
+Write with it on paper and let it dry, and nothing can be seen. If the sheet is warmed carefully over a lamp, brown letters appear.
+The acid and sugars have damaged the fibres, so they turn brown sooner than the paper around them. Milk, onion juice and vinegar work too.
+Из лимонного сока получаются тайные чернила
+Напишите им на бумаге, дайте высохнуть — и ничего не видно. А если осторожно согреть лист над лампой, проступят коричневые буквы.
+Кислота и сахара ослабили волокна, и темнеют они раньше, чем бумага вокруг. Подойдут и молоко, и луковый сок, и уксус.
+# 18
+Cutting an onion releases a gas that makes you cry
+When a knife breaks the cells of an onion, enzymes meet sulphur compounds that had been kept apart. They produce a volatile substance that drifts up to the eyes and irritates them.
+Tears are the eye's way of washing it off. A sharp knife damages fewer cells, and chilling the onion slows the reaction, so both really do help.
+Разрезанный лук выделяет газ, от которого мы плачем
+Когда нож разрушает клетки лука, ферменты встречаются с соединениями серы, от которых раньше были отделены. Получается летучее вещество, которое поднимается к глазам и раздражает их.
+Слезами глаз его смывает. Острый нож повреждает меньше клеток, а в охлаждённом луке реакция идёт медленнее, поэтому оба совета действительно помогают.
+# 19
+Two elements were named after people who were still alive
+Seaborgium honours Glenn Seaborg, who had helped to discover ten elements. He liked to say that one could write to him with symbols alone, from seaborgium to americium.
+In 2016 oganesson followed, after Yuri Oganessian of Dubna. Einstein had died shortly before einsteinium was made public.
+Два элемента назвали в честь людей при их жизни
+Сиборгий — в честь Гленна Сиборга, участвовавшего в открытии десяти элементов. Он шутил, что письмо ему можно адресовать одними символами, от сиборгия до америция.
+В 2016 году появился оганесон — в честь Юрия Оганесяна из Дубны. А Эйнштейн не дожил совсем немного до того, как объявили об эйнштейнии.
+# 20
+Mint feels cold without lowering the temperature
+Menthol from mint acts on the nerve receptors that normally respond to cold. The mouth stays at the same temperature, but the brain gets the message that it is cooler.
+That is why a sip of water after a mint seems icy. David Julius and Ardem Patapoutian shared the 2021 Nobel Prize for discovering receptors for temperature and touch.
+Мята холодит, хотя ничего не охлаждает
+Ментол из мяты действует на нервные рецепторы, которые обычно откликаются на холод. Температура во рту не меняется, но мозг получает сообщение, что стало прохладнее.
+Поэтому глоток воды после мятной конфеты кажется ледяным. За открытие рецепторов температуры и прикосновения Дэвид Джулиус и Ардем Патапутян получили Нобелевскую премию 2021 года.
+# 21
+Soap has one end that loves water and one that avoids it
+A soap molecule is a long tail that mixes with grease, attached to a head that mixes with water. In washing, the tails bury themselves in a speck of fat while the heads stay outside.
+The grease ends up wrapped in tiny balls and is rinsed away. Soap also breaks up the fatty envelope of many viruses, which is why washing hands works so well.
+У мыла один конец тянется к воде, а другой её избегает
+Молекула мыла — это длинный хвост, который смешивается с жиром, и головка, которая смешивается с водой. При мытье хвосты погружаются в капельку жира, а головки остаются снаружи.
+Жир оказывается заключён в крошечные шарики и смывается. Мыло разрушает и жировую оболочку многих вирусов, поэтому мытьё рук так эффективно.
+# 22
+Soap is made from fat
+To make soap, fat or oil is heated with a strong alkali. The fat splits apart, giving soap and glycerine. In the past the alkali came from wood ash.
+Something similar was described on clay tablets in Mesopotamia more than four thousand years ago. The city of Aleppo is still known for soap made from olive and laurel oils.
+Мыло делают из жира
+Чтобы получить мыло, жир или масло нагревают с сильной щёлочью. Жир расщепляется, и образуются мыло и глицерин. Раньше щёлочь добывали из древесной золы.
+Нечто подобное описано на глиняных табличках Месопотамии, которым больше четырёх тысяч лет. А город Алеппо до сих пор славится мылом из оливкового и лаврового масел.
+# 23
+Air is mostly not oxygen
+About 78 percent of dry air is nitrogen, and only 21 percent is oxygen. Almost all the rest is argon, a gas so unreactive that its name comes from the Greek word for lazy.
+We breathe nitrogen in and out without using it. The oxygen share is well suited to life: with much more of it, fires would start far more easily.
+Воздух состоит в основном не из кислорода
+Около 78 процентов сухого воздуха — это азот, а кислорода лишь 21 процент. Почти всё остальное — аргон, газ настолько пассивный, что его название происходит от греческого слова «ленивый».
+Азот мы вдыхаем и выдыхаем, никак не используя. Доля кислорода удачна для жизни: будь его заметно больше, пожары вспыхивали бы гораздо легче.
+# 24
+Half the nitrogen in our bodies may have passed through a factory
+Plants need nitrogen but cannot take it from the air. In the early twentieth century Fritz Haber and Carl Bosch found a way to turn it into ammonia, the basis of artificial fertiliser.
+Today such fertiliser helps to grow food for close to half of humanity. A large part of the nitrogen in the proteins of modern people therefore came through an industrial plant.
+Почти половина азота в нашем теле могла пройти через завод
+Растениям нужен азот, но брать его из воздуха они не умеют. В начале XX века Фриц Габер и Карл Бош научились превращать его в аммиак — основу искусственных удобрений.
+Сегодня такие удобрения помогают вырастить пищу почти для половины человечества. Поэтому значительная часть азота в белках современного человека прошла через промышленную установку.
+# 25
+Aluminium was once more precious than gold
+Aluminium is the most common metal in Earth's crust, but it is held so tightly in its ores that in the middle of the nineteenth century it was a rare luxury. Napoleon III is said to have kept aluminium cutlery for his most honoured guests.
+In 1886 Charles Hall in the United States and Paul Héroult in France independently found a cheap way to extract it with electricity. The price collapsed within a few years.
+Алюминий когда-то ценился дороже золота
+Алюминий — самый распространённый металл земной коры, но в рудах он связан так прочно, что в середине XIX века был редкой роскошью. Рассказывают, что Наполеон III держал алюминиевые приборы для самых почётных гостей.
+В 1886 году американец Чарльз Холл и француз Поль Эру независимо нашли дешёвый способ добывать его с помощью электричества. За несколько лет цена рухнула.
+# 26
+Recycling aluminium takes about 5 percent of the energy of making it new
+Extracting aluminium from ore needs a great deal of electricity. Melting down used metal requires only about one twentieth as much.
+Aluminium can be recycled again and again without losing quality. A drinks can may be back on the shelf as a new can in as little as two months.
+На переработку алюминия уходит около 5 процентов энергии, нужной для нового
+Чтобы получить алюминий из руды, требуется очень много электричества. На переплавку старого металла его нужно примерно в двадцать раз меньше.
+Перерабатывать алюминий можно снова и снова без потери качества. Банка из-под напитка способна вернуться на полку новой банкой всего через пару месяцев.
+# 27
+Rubies and sapphires are the same mineral
+Both are corundum, a crystal of aluminium and oxygen that is colourless when pure. A trace of chromium turns it red, and it is called ruby; iron and titanium make it blue, and it is a sapphire.
+Corundum is second only to diamond among natural gemstones in hardness. Synthetic sapphire is used for scratch-resistant watch glasses and camera lens covers.
+Рубин и сапфир — это один и тот же минерал
+Оба представляют собой корунд — кристалл из алюминия и кислорода, в чистом виде бесцветный. Примесь хрома делает его красным, и тогда это рубин, а железо и титан — синим, и это сапфир.
+По твёрдости среди природных драгоценных камней корунд уступает только алмазу. Из искусственного сапфира делают стёкла для часов и защиту объективов камер.
+# 28
+Emeralds owe their green to tiny impurities
+An emerald is a variety of beryl, a mineral that is colourless when pure. A little chromium or vanadium makes it green, while iron makes it blue, and then it is called aquamarine.
+Chromium is a versatile painter. In emerald it gives green, but in ruby, where the surrounding atoms are arranged differently, the same element gives red.
+Зелёным изумруд делают крошечные примеси
+Изумруд — разновидность берилла, который в чистом виде бесцветен. Немного хрома или ванадия делает его зелёным, а железо — голубым, и тогда камень называют аквамарином.
+Хром — разносторонний художник. В изумруде он даёт зелёный цвет, а в рубине, где соседние атомы расположены иначе, тот же самый элемент даёт красный.
+# 29
+Diamonds can burn
+Diamond is pure carbon, just like charcoal, so it can catch fire. In air that takes a temperature of roughly 850 °C, and in pure oxygen it burns more easily, leaving only carbon dioxide.
+In the 1770s Antoine Lavoisier burned a diamond with sunlight focused by a large lens. This was how people learned that the most precious of stones is related to coal.
+Алмаз может сгореть
+Алмаз — это чистый углерод, как и древесный уголь, поэтому он горит. На воздухе для этого нужно около 850 °C, а в чистом кислороде он сгорает легче, и остаётся только углекислый газ.
+В 1770-х годах Антуан Лавуазье сжёг алмаз солнечным светом, собранным большой линзой. Так люди узнали, что самый дорогой из камней — родственник угля.
+# 30
+Graphite is more stable than diamond
+At normal pressure and temperature carbon prefers to be graphite. Strictly speaking, every diamond ring is slowly on its way to becoming pencil lead.
+There is no need to hurry to sell it. Rearranging the atoms takes so much energy that at room temperature the change would last longer than the age of the universe.
+Графит устойчивее алмаза
+При обычных давлении и температуре углероду выгоднее быть графитом. Строго говоря, любой алмаз в кольце медленно превращается в грифель карандаша.
+Но спешить продавать его незачем. На перестройку атомов нужно столько энергии, что при комнатной температуре превращение заняло бы больше времени, чем существует Вселенная.
+# 31
+One gram of activated charcoal hides an enormous surface
+Activated charcoal is full of microscopic pores. If the walls of all the pores in a single gram were spread flat, they would cover a thousand square metres or more.
+Molecules stick to this huge surface, so charcoal cleans water and air. Some modern materials, called metal-organic frameworks, reach several thousand square metres per gram.
+У одного грамма активированного угля огромная площадь поверхности
+Активированный уголь пронизан микроскопическими порами. Если расправить стенки всех пор одного-единственного грамма, они займут тысячу квадратных метров и больше.
+К этой огромной поверхности прилипают молекулы, поэтому уголь очищает воду и воздух. У некоторых современных материалов, металл-органических каркасов, на грамм приходится несколько тысяч квадратных метров.
+# 32
+Dry ice never becomes wet
+Frozen carbon dioxide does not melt at normal pressure. At about minus 78.5 °C it turns straight from a solid into a gas, leaving no puddle behind.
+The thick white fog around it is not carbon dioxide, which is invisible. It consists of tiny droplets of water that condense from the chilled air, and stage crews have used it for decades.
+Сухой лёд никогда не бывает мокрым
+Замёрзший углекислый газ при обычном давлении не тает. Примерно при минус 78,5 °C он превращается из твёрдого вещества сразу в газ, не оставляя лужи.
+Густой белый туман вокруг — не углекислый газ, ведь он невидим. Это капельки воды, сгустившиеся из охлаждённого воздуха, и на сцене таким туманом пользуются уже десятки лет.
+# 33
+Salt melts ice even when it is freezing
+Pure water freezes at 0 °C, but salty water stays liquid at lower temperatures. When salt is scattered on a road, it dissolves in the thin film of water on the ice and turns it into brine that will not freeze.
+Ordinary salt stops working well below about minus 10 °C, and at minus 21 °C it is useless. In stronger frosts other salts or simply sand are used.
+Соль топит лёд даже на морозе
+Чистая вода замерзает при 0 °C, а солёная остаётся жидкой и при более низкой температуре. Соль, рассыпанная на дороге, растворяется в тонкой плёнке воды на льду и превращает её в незамерзающий рассол.
+Ниже минус 10 °C обычная соль действует уже плохо, а при минус 21 °C бесполезна. В сильные морозы берут другие соли или просто песок.
+# 34
+Table salt is made of two dangerous elements
+Sodium is a soft metal that reacts violently with water. Chlorine is a poisonous yellow-green gas. Combined, they form the harmless white crystals we put on food.
+A compound can be completely different from the elements in it, because the atoms share or exchange electrons and become stable. In the same way water consists of two gases, one of which burns.
+Поваренная соль состоит из двух опасных элементов
+Натрий — мягкий металл, который бурно реагирует с водой. Хлор — ядовитый жёлто-зелёный газ. Вместе они образуют безобидные белые кристаллы, которыми мы солим еду.
+Соединение может быть совсем не похоже на элементы, из которых состоит: атомы обмениваются электронами и становятся устойчивыми. Точно так же вода состоит из двух газов, один из которых горит.
+# 35
+Bronze is harder than either of the metals in it
+Copper and tin are both soft. Mix roughly nine parts of copper with one of tin, and the result is much harder and also easier to cast.
+Atoms of tin are bigger than those of copper and get in the way when layers of metal try to slide over each other. The alloy proved so useful that a whole period of the past, the Bronze Age, is named after it.
+Бронза твёрже обоих металлов, из которых сделана
+И медь, и олово мягкие. Но если смешать примерно девять частей меди с одной частью олова, сплав получится намного твёрже, и отливать его проще.
+Атомы олова крупнее атомов меди и мешают слоям металла скользить друг по другу. Сплав оказался настолько полезным, что в его честь назвали целую эпоху — бронзовый век.
+# 36
+Stainless steel protects itself
+Ordinary steel rusts, but if it contains at least about 10.5 percent chromium, a transparent layer of chromium oxide forms on its surface. It is only a few millionths of a millimetre thick, yet it keeps oxygen out.
+If the steel is scratched, the layer grows back by itself in air. Harry Brearley in Sheffield is often credited with the invention, in 1913, though others were working on it too.
+Нержавеющая сталь защищает себя сама
+Обычная сталь ржавеет, но если в ней хотя бы около 10,5 процента хрома, на поверхности возникает прозрачный слой его оксида. Толщина его всего несколько миллионных долей миллиметра, но кислород он не пропускает.
+Если сталь поцарапать, на воздухе слой восстановится сам. Изобретателем часто называют Гарри Бреарли из Шеффилда, 1913 год, хотя над этим работали и другие.
+# 37
+The Statue of Liberty was once brown
+The statue is covered with copper sheets about as thick as two coins. When it was opened in 1886, it had the reddish-brown shine of new copper.
+Over roughly twenty years air and moisture coated it with a green layer called patina. The authorities thought about painting it, but the patina protects the metal below, so it was left alone.
+Статуя Свободы когда-то была коричневой
+Статуя покрыта медными листами толщиной примерно в две монеты. Когда её открыли в 1886 году, она отливала красновато-коричневым, как новая медь.
+Примерно за двадцать лет воздух и влага покрыли её зелёным слоем — патиной. Власти подумывали её покрасить, но патина защищает металл под ней, и статую оставили в покое.
+# 38
+Silver tarnishes because of sulphur, not oxygen
+Unlike iron, silver does not rust. It turns dark because it reacts with traces of sulphur compounds in the air and forms a thin black layer of silver sulphide.
+Eggs and mustard contain sulphur and blacken silver spoons quickly. The layer can be removed by placing the silver on aluminium foil in hot water with baking soda.
+Серебро темнеет из-за серы, а не из-за кислорода
+В отличие от железа, серебро не ржавеет. Оно темнеет, реагируя со следами соединений серы в воздухе и покрываясь тонким чёрным слоем сульфида серебра.
+В яйцах и горчице есть сера, поэтому серебряные ложки от них чернеют быстро. Убрать налёт можно, положив серебро на алюминиевую фольгу в горячей воде с содой.
+# 39
+Glass is made of sand
+The main ingredient of ordinary glass is quartz sand. Pure sand melts only at about 1,700 °C, so soda is added to lower the temperature, and lime to keep the glass from dissolving in water.
+People have been making glass for more than four thousand years. Glassblowing appeared in the first century BC in the eastern Mediterranean and turned a luxury into an everyday thing.
+Стекло делают из песка
+Основа обычного стекла — кварцевый песок. Чистый песок плавится лишь примерно при 1700 °C, поэтому добавляют соду, чтобы снизить температуру, и известь, чтобы стекло не растворялось в воде.
+Стекло умеют делать больше четырёх тысяч лет. Выдувание появилось в I веке до нашей эры в Восточном Средиземноморье и превратило роскошь в повседневную вещь.
+# 40
+Lightning can turn sand into glass
+When lightning strikes sandy ground, it can heat it to well over 1,700 °C in an instant. The grains fuse together into a hollow, branching tube called a fulgurite.
+The outside is rough with sand, while the inside is smooth and glassy. Such petrified lightning may reach several metres down into the ground.
+Молния способна превратить песок в стекло
+Ударяя в песчаную почву, молния мгновенно нагревает её намного выше 1700 °C. Песчинки сплавляются в полую ветвистую трубку, которую называют фульгуритом.
+Снаружи она шершавая от песка, а внутри гладкая и стеклянная. Такая окаменевшая молния может уходить на несколько метров в глубину.
+# 41
+Neon signs are not always filled with neon
+Pure neon glows only orange-red. For blue light, tubes are filled with argon and a drop of mercury, and other shades are made by coating the glass inside or colouring it.
+Georges Claude showed neon lamps in Paris in 1910. The gas was easy to get as a by-product of separating air into its parts.
+В неоновых вывесках не всегда неон
+Чистый неон светится только оранжево-красным. Для голубого света трубки наполняют аргоном с каплей ртути, а другие оттенки получают, покрывая стекло изнутри или окрашивая его.
+Жорж Клод показал неоновые лампы в Париже в 1910 году. Газ было легко добыть: он оставался побочным продуктом при разделении воздуха.
+# 42
+Helium changes your voice by changing the speed of sound
+After a breath of helium the vocal cords vibrate just as before. But sound travels almost three times faster in helium than in air, so the higher tones of the voice are strengthened, and it becomes squeaky.
+Breathing pure helium is dangerous, because it pushes out oxygen and a person can faint within seconds. A heavy gas, sulphur hexafluoride, has the opposite effect and makes the voice deep.
+Гелий меняет голос, потому что в нём другая скорость звука
+Если вдохнуть гелий, голосовые связки колеблются как прежде. Но звук в гелии бежит почти втрое быстрее, чем в воздухе, поэтому усиливаются более высокие призвуки, и голос становится писклявым.
+Дышать чистым гелием опасно: он вытесняет кислород, и сознание можно потерять за считаные секунды. Тяжёлый газ, гексафторид серы, действует наоборот, и голос становится низким.
+# 43
+Helium for balloons comes from under the ground
+Helium takes its name from Helios, the Greek sun god, because its trace was first noticed in sunlight. On Earth it collects underground, where it is formed by the slow decay of uranium and thorium.
+It is extracted together with natural gas. Once released, helium is so light that it eventually escapes into space, so it is a resource that cannot be replaced.
+Гелий на Земле добывают из-под земли
+Название гелия происходит от имени греческого бога солнца Гелиоса: его след впервые заметили в солнечном свете. На Земле он скапливается в недрах, где образуется при медленном распаде урана и тория.
+Добывают его вместе с природным газом. Выпущенный на волю гелий так лёгок, что в конце концов улетает в космос, поэтому восполнить его запасы невозможно.
+# 44
+Hydrogen is the most common element in the universe
+About three quarters of ordinary matter by mass is hydrogen, and most of the rest is helium. Everything else, from oxygen to gold, adds up to only around two percent.
+Hydrogen is also the simplest element, with one proton and one electron. Nearly all of it was formed in the first minutes after the Big Bang, including the hydrogen in the water you drink.
+Водород — самый распространённый элемент во Вселенной
+Около трёх четвертей обычного вещества по массе — это водород, а большая часть остального — гелий. На всё прочее, от кислорода до золота, приходится лишь около двух процентов.
+Водород ещё и самый простой элемент: один протон и один электрон. Почти весь он возник сразу после Большого взрыва, в том числе и тот, что есть в воде, которую вы пьёте.
+# 45
+Four chemical elements are named after one Swedish village
+The Swedish village of Ytterby gave its name to four elements: yttrium, terbium, erbium and ytterbium. All were found in unusual black rock from its quarry.
+Several other elements were discovered in minerals from the same place. No other spot on Earth has left such a mark on the periodic table.
+Одна шведская деревня дала имена сразу четырём элементам
+В честь шведской деревни Иттербю названы четыре элемента: иттрий, тербий, эрбий и иттербий. Все они нашлись в необычной чёрной породе из местного карьера.
+В минералах оттуда же открыли и несколько других элементов. Ни одно другое место на Земле не оставило такого следа в таблице Менделеева.
+# 46
+Phosphorus was discovered in urine
+In 1669 the Hamburg alchemist Hennig Brand was looking for a way to make gold. He boiled down a huge quantity of urine, heated the residue strongly and obtained a white substance that glowed in the dark.
+He called it phosphorus, from the Greek for light-bearer. It was the first element whose discoverer is known by name.
+Фосфор открыли в моче
+В 1669 году гамбургский алхимик Хенниг Бранд искал способ получить золото. Он выпарил огромное количество мочи, сильно прокалил остаток и получил белое вещество, светящееся в темноте.
+Он назвал его фосфором, от греческого «светоносный». Это первый элемент, имя первооткрывателя которого известно.
+# 47
+The glow of a light stick is a chemical reaction
+A light stick contains a small glass tube inside a plastic one. When you bend it, the glass breaks, two liquids mix, and the energy of the reaction passes to a dye, which gives off light.
+Hardly any heat is produced. In the freezer the reaction slows down, so the stick shines more faintly but lasts longer, and in hot water it glows brightly for a short time.
+Светящаяся палочка — это химическая реакция
+Внутри пластиковой палочки спрятана тонкая стеклянная трубка. Когда палочку сгибают, стекло ломается, две жидкости смешиваются, и энергия реакции передаётся красителю, который испускает свет.
+Тепла при этом почти не выделяется. В морозилке реакция замедляется, и палочка светит слабее, но дольше, а в горячей воде — ярко, но недолго.
+# 48
+Fresh bread smells good thanks to a reaction between sugar and protein
+Above about 140 °C, sugars and amino acids in dough react and create hundreds of new substances. Together they give the crust its brown colour and its smell.
+This is the Maillard reaction, named after the French chemist Louis Camille Maillard, who described it in 1912. It is also behind the taste of fried meat, roasted coffee and toasted nuts.
+Хлеб вкусно пахнет благодаря реакции сахара с белком
+Примерно выше 140 °C сахара и аминокислоты теста вступают в реакцию, и возникают сотни новых веществ. Вместе они дают корочке коричневый цвет и аромат.
+Это реакция Майяра, названная в честь французского химика Луи Камиля Майяра, который описал её в 1912 году. Ей же обязаны вкусом жареное мясо, кофе и поджаренные орехи.
+# 49
+Chemists have partly un-boiled an egg
+Heat makes the proteins in egg white unfold and tangle together, so the liquid becomes a white solid. For a long time this was a favourite example of a change that cannot be undone.
+In 2015 chemists in California and Australia managed to untangle some proteins of boiled egg white using a chemical and a fast spinning device. Nobody could eat the result, but the method is useful for making medicines.
+Варёное яйцо почти удалось сделать снова сырым
+При нагреве белки яйца разворачиваются и спутываются, и жидкость превращается в плотную белую массу. Долгое время это был любимый пример необратимого изменения.
+В 2015 году химики из Калифорнии и Австралии сумели распутать некоторые белки варёного яйца с помощью реактива и быстро вращающегося прибора. Есть результат нельзя, но метод пригодится при производстве лекарств.
+# 50
+Milk is white because of tiny particles that scatter light
+Milk is mostly water. Floating in it are droplets of fat and clusters of a protein called casein, and they scatter light of all colours almost equally, so we see white.
+Skimmed milk looks slightly bluish, because without the larger fat droplets the small protein particles scatter blue light a bit more. Clouds and snow are white for the same basic reason.
+Молоко белое из-за крошечных частиц, рассеивающих свет
+Молоко — это в основном вода. В ней плавают капельки жира и комочки белка казеина, которые почти одинаково рассеивают свет всех цветов, и мы видим белый.
+Обезжиренное молоко чуть голубоватое: без крупных капель жира мелкие частицы белка немного сильнее рассеивают синий свет. Облака и снег белые, по сути, по той же причине.
+# 51
+Vanilla flavour is usually made without vanilla
+Real vanilla comes from the pods of an orchid whose flowers are mostly pollinated by hand, so it is one of the most expensive spices. The world wants far more of the flavour than the orchids can give.
+Its main component, vanillin, can be made from wood or from petrochemicals, and the molecule is identical. Natural vanilla also contains hundreds of other substances, which give it a richer taste.
+Вкус ванили обычно получают без ванили
+Настоящая ваниль — это стручки орхидеи, цветы которой в основном опыляют вручную, поэтому она одна из самых дорогих пряностей. Миру нужно гораздо больше этого вкуса, чем могут дать орхидеи.
+Главный её компонент, ванилин, получают из древесины или нефтехимического сырья, и молекула ничем не отличается. Правда, в натуральной ванили есть ещё сотни веществ, которые делают вкус богаче.
+# 52
+Two molecules that are mirror images can smell different
+Some molecules come in left and right versions, like a pair of gloves. Carvone is one of them: one form smells of spearmint, while its mirror image smells of caraway.
+The receptors in the nose are themselves one-handed, so each version fits them differently. The body is just as sensitive with medicines, and sometimes only one of the two forms works.
+Две молекулы-отражения могут пахнуть по-разному
+Некоторые молекулы бывают левыми и правыми, как пара перчаток. Таков карвон: одна его форма пахнет мятой, а её зеркальное отражение — тмином.
+Рецепторы в носу тоже «однорукие», и каждый вариант подходит к ним по-своему. С лекарствами организм так же разборчив: иногда действует только одна из двух форм.
+# 53
+Louis Pasteur sorted crystals by hand under a microscope
+In 1848 the young Pasteur noticed that a salt of tartaric acid formed two kinds of crystals that were mirror images of each other. He separated them with tweezers, one by one.
+Solutions of the two turned polarised light in opposite directions. From this he concluded that the molecules themselves must be left- and right-handed, long before anyone could see their structure.
+Луи Пастер вручную рассортировал кристаллы под микроскопом
+В 1848 году молодой Пастер заметил, что соль винной кислоты образует кристаллы двух видов, зеркально похожих друг на друга. Он разделил их пинцетом, по одному.
+Растворы двух видов поворачивали поляризованный свет в противоположные стороны. Отсюда он заключил, что левыми и правыми должны быть сами молекулы, задолго до того, как кто-либо смог увидеть их строение.
+# 54
+A chemist said he found the shape of benzene in a daydream
+For years nobody could understand how six carbon and six hydrogen atoms were joined in benzene. In 1865 August Kekulé proposed that the carbons form a ring.
+Twenty-five years later he told an audience that he had been dozing by the fire and saw a snake seize its own tail. Some historians doubt the story, but the ring turned out to be right.
+Форму бензола химик, по его словам, увидел в полудрёме
+Годами никто не мог понять, как в бензоле соединены шесть атомов углерода и шесть водорода. В 1865 году Август Кекуле предположил, что углероды замкнуты в кольцо.
+Через двадцать пять лет он рассказал слушателям, что дремал у камина и увидел змею, схватившую собственный хвост. Некоторые историки в этом сомневаются, но кольцо оказалось верным.
+# 55
+Purple dye was discovered while looking for a medicine
+In 1856 William Perkin, aged 18, was trying to make quinine against malaria at home in London. Instead he got a dark sludge that stained cloth a beautiful purple.
+He called the dye mauveine and built a factory. Until then purple had been rare and costly, and the discovery started the whole industry of synthetic dyes.
+Фиолетовый краситель открыли, пытаясь получить лекарство
+В 1856 году 18-летний Уильям Перкин пробовал у себя дома в Лондоне получить хинин, лекарство от малярии. Вместо этого вышла тёмная жижа, которая красила ткань в красивый фиолетовый цвет.
+Он назвал краситель мовеином и построил фабрику. До того фиолетовый был редким и дорогим, а с этого открытия началась вся промышленность синтетических красок.
+# 56
+Ancient purple came from thousands of sea snails
+The dye known as Tyrian purple was made from a gland of certain sea snails on the coast of the Mediterranean. In an experiment around 1900, about 12,000 snails yielded only 1.4 grams of it.
+The colour did not fade in the sun, and only the very rich could afford it. The process was famous for its smell, so workshops stood outside the towns.
+Древний пурпур добывали из тысяч морских улиток
+Краску, известную как тирский пурпур, делали из железы некоторых морских улиток на берегах Средиземного моря. В опыте, проведённом около 1900 года, из примерно 12 000 улиток вышло всего 1,4 грамма.
+На солнце цвет не выгорал, и позволить его себе могли лишь очень богатые люди. Производство славилось зловонием, поэтому мастерские стояли за городом.
+# 57
+Teflon was discovered in a gas cylinder that seemed empty
+In 1938 Roy Plunkett in the United States opened a cylinder of gas for an experiment, and nothing came out, although it weighed as much as before. He had it sawn open and found a white waxy powder inside.
+The gas had joined itself into long chains. Almost nothing sticks to the material or reacts with it, and it later became famous as a coating for frying pans.
+Тефлон нашли в газовом баллоне, который казался пустым
+В 1938 году американец Рой Планкетт открыл для опыта баллон с газом, но оттуда ничего не вышло, хотя весил он столько же, сколько раньше. Баллон распилили и нашли внутри белый воскообразный порошок.
+Молекулы газа сами соединились в длинные цепочки. К этому материалу почти ничего не прилипает и почти ничто с ним не реагирует, а прославился он позднее как покрытие для сковородок.
+# 58
+Superglue was rejected before it became a success
+In 1942 Harry Coover was looking for a clear plastic and tried cyanoacrylates. They stuck to everything they touched, and he put them aside as useless.
+Nine years later his team came back to them and saw the value of that very property. The glue hardens because of traces of moisture that are present on almost any surface.
+Суперклей сначала забраковали
+В 1942 году Гарри Кувер искал прозрачный пластик и попробовал цианоакрилаты. Они прилипали ко всему подряд, и он отложил их как бесполезные.
+Через девять лет его группа вернулась к ним и оценила именно это свойство. Клей твердеет благодаря следам влаги, которая есть почти на любой поверхности.
+# 59
+Rubber became useful after it was cooked with sulphur
+Natural rubber melts into a sticky mess in the heat and cracks in the cold. Charles Goodyear spent years trying to tame it, and in 1839 found that heating it with sulphur makes it firm and elastic.
+Sulphur ties the long molecules together with bridges, so they stretch and spring back. The process is called vulcanisation. Goodyear died in debt; the tyre company was later named in his honour.
+Резина стала полезной, когда каучук нагрели с серой
+Натуральный каучук в жару расплывается липкой массой, а на морозе трескается. Чарльз Гудьир годами пытался его укротить и в 1839 году обнаружил, что нагревание с серой делает его прочным и упругим.
+Сера сшивает длинные молекулы мостиками, поэтому они растягиваются и возвращаются обратно. Процесс назвали вулканизацией. Гудьир умер в долгах, а шинную компанию назвали в его честь уже потом.
+# 60
+The first plastic without natural ingredients appeared in 1907
+Leo Baekeland, a Belgian chemist working in the United States, heated phenol with formaldehyde under pressure and got a hard material that did not melt. He called it Bakelite.
+It did not conduct electricity and could be moulded into any shape. Telephones, radios and light switches were made from it, and today old Bakelite objects are collectors' items.
+Первый полностью искусственный пластик появился в 1907 году
+Лео Бакеланд, бельгийский химик, работавший в США, нагрел фенол с формальдегидом под давлением и получил твёрдый материал, который не плавился. Он назвал его бакелитом.
+Бакелит не проводил ток, и ему можно было придать любую форму. Из него делали телефоны, радиоприёмники и выключатели, а сегодня старые бакелитовые вещи собирают коллекционеры.
+# 61
+Nylon was first sold as toothbrush bristles
+Wallace Carothers' group at DuPont created nylon in 1935. The first product, in 1938, was not clothing but a toothbrush whose bristles replaced boar hair.
+Stockings followed. When they went on sale all over the United States in May 1940, around four million pairs were bought within a few days.
+Нейлон впервые появился в продаже в виде зубной щётки
+Группа Уоллеса Карозерса в компании «Дюпон» создала нейлон в 1935 году. Первым товаром из него, в 1938-м, стала не одежда, а зубная щётка, щетина которой заменила кабанью.
+Затем появились чулки. Когда в мае 1940 года они поступили в продажу по всем США, за несколько дней раскупили около четырёх миллионов пар.
+# 62
+A single molecule can be several centimetres long
+Most molecules are far too small to see. DNA is an exception in one direction: the DNA of the largest human chromosome, if straightened, would be over eight centimetres long, though only two millionths of a millimetre thick.
+All the DNA from one human cell, laid end to end, would stretch for about two metres. It fits into a nucleus several thousandths of a millimetre wide thanks to very careful winding.
+Одна молекула может быть длиной в несколько сантиметров
+Большинство молекул увидеть невозможно. ДНК в одном измерении — исключение: молекула из самой большой хромосомы человека в распрямлённом виде была бы длиннее восьми сантиметров, хотя толщина её всего две миллионные доли миллиметра.
+Вся ДНК одной клетки, выложенная в линию, растянулась бы примерно на два метра. В ядро шириной в несколько тысячных миллиметра она помещается благодаря очень аккуратной упаковке.
+# 63
+Oxygen turns liquid at minus 183 °C and becomes pale blue
+As a gas, oxygen has no colour. Cooled enough, it condenses into a light blue liquid, and it is attracted by a magnet: poured between strong poles, it hangs there.
+The blue of the sky has nothing to do with this; it comes from scattered light. Liquid oxygen is used in rocket engines, where it lets the fuel burn without any air.
+При минус 183 °C кислород становится голубой жидкостью
+Газообразный кислород бесцветен. Если его достаточно охладить, он сгущается в бледно-голубую жидкость, которая притягивается к магниту: налитая между сильными полюсами, она зависает там.
+К голубизне неба это не имеет отношения, там дело в рассеянном свете. Жидкий кислород применяют в ракетных двигателях, чтобы топливо горело без воздуха.
+# 64
+Oxygen was discovered twice before anyone understood it
+Carl Wilhelm Scheele obtained oxygen in Sweden in the early 1770s but published late. Joseph Priestley in England produced it in 1774 and noticed that a mouse lived longer in it and a candle burned brighter.
+Antoine Lavoisier in France understood that burning is a combination with this gas, and gave it its name. That idea overturned the old theory of a mysterious fire substance called phlogiston.
+Кислород открыли дважды, прежде чем поняли, что это такое
+Карл Вильгельм Шееле получил кислород в Швеции в начале 1770-х, но опубликовал работу поздно. Англичанин Джозеф Пристли выделил его в 1774 году и заметил, что мышь в нём живёт дольше, а свеча горит ярче.
+Француз Антуан Лавуазье понял, что горение — это соединение с этим газом, и дал ему имя. Эта мысль опровергла старую теорию о таинственном огненном веществе — флогистоне.
+# 65
+Laughing gas was a party entertainment before it was a medicine
+Humphry Davy tried nitrous oxide on himself around 1799 and described its cheerful effect. He even suggested it might be useful in surgery, but for decades people mostly inhaled it for fun.
+In 1844 the dentist Horace Wells saw at a show that a man felt no pain from an injured leg after breathing it. He had one of his own teeth pulled with the gas the next day.
+Веселящий газ сначала был забавой и лишь потом лекарством
+Гемфри Дэви испытал закись азота на себе около 1799 года и описал её веселящее действие. Он даже предположил, что газ пригодится хирургам, но десятилетиями его вдыхали в основном ради забавы.
+В 1844 году зубной врач Хорас Уэллс увидел на представлении, как человек, надышавшись газом, не почувствовал боли от раны на ноге. На следующий день Уэллс под этим газом удалил собственный зуб.
+# 66
+Matches need a special strip because red phosphorus is on the box
+The first friction matches lit on any surface and sometimes in a pocket. They contained white phosphorus, which was poisonous and ruined the health of factory workers.
+Safety matches, developed in Sweden in the middle of the nineteenth century, divided the ingredients. Red phosphorus sits on the side of the box, and only rubbing brings it together with the head.
+Спички зажигаются о коробок, потому что фосфор нанесён на него
+Первые спички вспыхивали от трения о что угодно, иногда прямо в кармане. В них был белый фосфор, ядовитый и губивший здоровье рабочих спичечных фабрик.
+В безопасных спичках, созданных в Швеции в середине XIX века, компоненты разделили. Красный фосфор находится на боковой стороне коробка и встречается с головкой только при чирканье.
+# 67
+The lighter was invented before the friction match
+In 1823 Johann Döbereiner in Jena built a lamp in which hydrogen flowed onto a sponge of platinum and caught fire by itself. More than a million of these lighters are said to have been sold.
+John Walker, an English pharmacist, began selling friction matches in 1827. In Döbereiner's lamp the platinum was a catalyst: it speeds a reaction up without being used up.
+Зажигалку изобрели раньше, чем спичку, зажигаемую трением
+В 1823 году Иоганн Дёберейнер в Йене построил лампу, в которой водород попадал на губчатую платину и загорался сам. Говорят, таких зажигалок продали больше миллиона.
+Английский аптекарь Джон Уокер начал продавать спички в 1827 году. А платина в лампе Дёберейнера была катализатором: она ускоряет реакцию, но сама не расходуется.
+# 68
+Every car with a petrol engine carries precious metals
+The catalytic converter in the exhaust pipe contains a few grams of platinum, palladium or rhodium. Spread over a ceramic honeycomb, they turn poisonous gases into nitrogen, water and carbon dioxide.
+Lead spoils the metals, and this helped to push leaded petrol off the market. Because of the precious contents, old converters are carefully recycled and sadly often stolen.
+В каждой бензиновой машине есть драгоценные металлы
+В каталитическом нейтрализаторе выхлопа содержится несколько граммов платины, палладия или родия. Нанесённые на керамические соты, они превращают ядовитые газы в азот, воду и углекислый газ.
+Свинец портит эти металлы, что помогло вытеснить этилированный бензин. Из-за ценного содержимого старые катализаторы бережно перерабатывают и, увы, часто крадут.
+# 69
+Enzymes make some reactions billions of times faster
+Life relies on enzymes, proteins that help reactions along. One of them, carbonic anhydrase, handles up to about a million molecules of carbon dioxide per second.
+Without such helpers, some processes in our cells would take years or even millions of years. Each enzyme fits its own molecules, rather as a lock fits a key, though it bends a little to hold them.
+Ферменты ускоряют некоторые реакции в миллиарды раз
+Жизнь держится на ферментах — белках, которые помогают реакциям идти. Один из них, карбоангидраза, обрабатывает до миллиона молекул углекислого газа в секунду.
+Без таких помощников некоторые процессы в наших клетках тянулись бы годы и даже миллионы лет. Каждый фермент подходит к своим молекулам почти как замок к ключу, хотя и немного подстраивается под них.
+# 70
+Pineapple stops jelly from setting
+Fresh pineapple contains bromelain, a mixture of enzymes that cut proteins. Gelatine is a protein, so jelly with fresh pineapple stays liquid.
+Tinned pineapple is safe to use because heating destroys the enzymes. Kiwi and papaya behave in the same way, and papaya's enzyme is sold for making meat tender.
+Ананас не даёт желе застыть
+В свежем ананасе есть бромелайн — смесь ферментов, расщепляющих белки. Желатин — тоже белок, поэтому желе со свежим ананасом остаётся жидким.
+Консервированный ананас подходит: ферменты разрушаются при нагревании. Так же ведут себя киви и папайя, а фермент папайи продают как средство для размягчения мяса.
+# 71
+Bread rises thanks to a gas made by living cells
+Yeast is a single-celled fungus. It feeds on sugars in the dough and gives off carbon dioxide, which is trapped by an elastic net of gluten and puffs the dough up.
+It also produces a little alcohol, which evaporates in the oven. The same yeast, given grape juice or malt and little air, makes wine and beer.
+Хлеб поднимается благодаря газу, который выделяют живые клетки
+Дрожжи — это одноклеточные грибы. Они питаются сахарами теста и выделяют углекислый газ, а его удерживает упругая сетка клейковины, и тесто вздувается.
+Заодно образуется немного спирта, который испаряется в духовке. Те же дрожжи, если дать им виноградный сок или солод и мало воздуха, делают вино и пиво.
+# 72
+Baking soda needs an acid to work
+Baking soda releases carbon dioxide when it meets something sour, such as kefir, yoghurt or lemon juice. The bubbles make pancakes and cakes light.
+Baking powder is soda that already has a dry acid mixed in, along with starch to keep them apart. It starts to act when it gets wet and often a second time in the heat of the oven.
+Соде для работы нужна кислота
+Сода выделяет углекислый газ, встретившись с чем-нибудь кислым: кефиром, йогуртом или лимонным соком. От пузырьков оладьи и кексы становятся пышными.
+Разрыхлитель — это сода, к которой уже добавлена сухая кислота и крахмал, чтобы они не соединились раньше времени. Он начинает действовать, намокнув, а часто ещё раз — в жаре духовки.
+# 73
+Fizzy water was invented above a brewery vat
+Priestley lived next to a brewery in Leeds and noticed a layer of heavy gas above the fermenting beer. In 1767 he held a bowl of water there, and it became pleasantly sparkling.
+He published a method of making such water but did not go into business. Johann Jacob Schweppe did, founding a company in Geneva in 1783 whose name is still on bottles.
+Газированную воду придумали над чаном пивоварни
+Джозеф Пристли жил в Лидсе рядом с пивоварней и заметил, что над бродящим пивом держится слой тяжёлого газа. В 1767 году он подержал там сосуд с водой, и она стала приятно шипучей.
+Он опубликовал способ приготовления, но делать на этом деньги не стал. Это сделал Иоганн Якоб Швепп, основавший в 1783 году в Женеве компанию, имя которой до сих пор стоит на бутылках.
+# 74
+A mint sweet makes cola erupt without any chemical reaction
+Drop Mentos into a bottle of cola, and a fountain shoots up. The sweet does not react with the drink. Its surface is covered with tiny pits where bubbles of carbon dioxide easily form.
+The sweet sinks quickly, so bubbles appear at the bottom and push all the liquid out. Diet cola works especially well, partly because its sweeteners lower the surface tension.
+Мятная конфета заставляет колу извергаться без химической реакции
+Бросьте «Ментос» в бутылку колы, и вверх ударит фонтан. Конфета с напитком не реагирует. Её поверхность покрыта крошечными ямками, в которых легко образуются пузырьки углекислого газа.
+Конфета быстро тонет, пузырьки возникают на дне и выталкивают всю жидкость. Особенно хорошо это выходит с диетической колой, отчасти потому, что её подсластители снижают поверхностное натяжение.
+# 75
+Champagne holds far more gas than space in the bottle
+A bottle of champagne contains about nine grams of dissolved carbon dioxide, which would fill around five litres. The pressure inside is some six times that of the atmosphere, higher than in a car tyre.
+The bubbles in a glass start from tiny fibres left by a towel or carried by the air. In a perfectly clean, smooth glass there would be almost none.
+В бутылке шампанского прячется около пяти литров газа
+В бутылке растворено примерно девять граммов углекислого газа, и на свободе он занял бы около пяти литров. Давление внутри раз в шесть выше атмосферного, больше, чем в автомобильной шине.
+Пузырьки в бокале рождаются на крошечных волокнах, оставшихся от полотенца или принесённых воздухом. В идеально чистом и гладком бокале их почти не было бы.
+# 76
+Your blood is red because of iron
+Haemoglobin, the protein that carries oxygen, contains atoms of iron held in a ring-shaped molecule. With oxygen attached it is bright red, and without it dark red.
+Blood is never blue inside the body, even if veins look bluish through the skin. An adult has about four grams of iron in all, roughly the weight of a small nail.
+Кровь красная из-за железа
+В гемоглобине, белке, который переносит кислород, есть атомы железа, закреплённые в кольцевой молекуле. Соединившись с кислородом, он ярко-красный, а без него — тёмно-красный.
+Голубой кровь в теле человека не бывает, хотя вены и просвечивают синеватым. Всего у взрослого около четырёх граммов железа — примерно с маленький гвоздь.
+# 77
+Leaves turn yellow because the green disappears
+Yellow and orange pigments are present in many leaves all summer, but green chlorophyll hides them. In autumn the tree breaks chlorophyll down and takes back the valuable nitrogen in it.
+Then the hidden colours show. Red is different: many trees produce red pigments anew in autumn, and scientists still discuss why they spend energy on them.
+Листья желтеют, потому что исчезает зелёный цвет
+Жёлтые и оранжевые пигменты есть во многих листьях всё лето, но их скрывает зелёный хлорофилл. Осенью дерево разрушает его и забирает обратно ценный азот.
+Тогда и проступают спрятанные краски. С красным цветом иначе: многие деревья вырабатывают красные пигменты осенью заново, и учёные до сих пор спорят, зачем они тратят на это силы.
+# 78
+Only one letter is missing from the periodic table
+Look through the names and symbols of all 118 elements in English, and you will find every letter of the alphabet except J. The letter Q appeared only in temporary names such as ununquadium.
+The last four elements, with the numbers 113, 115, 117 and 118, received their names in 2016. One of them, oganesson, honours the physicist Yuri Oganessian, who was alive at the time, which is very rare.
+В английской таблице Менделеева нет только одной буквы
+Просмотрите английские названия и символы всех 118 элементов — и найдёте все буквы алфавита, кроме J. Буква Q встречалась лишь во временных именах, таких как ununquadium.
+Последние четыре элемента, с номерами 113, 115, 117 и 118, получили имена в 2016 году. Один из них, оганесон, назван в честь физика Юрия Оганесяна ещё при его жизни, а это большая редкость.
+# 79
+Some elements exist for less than a second
+The heaviest elements are not found in nature. They are made in accelerators by smashing lighter nuclei together, often one atom at a time, and they fall apart almost at once.
+Only a handful of atoms of oganesson have ever been produced, and each lasted less than a thousandth of a second. Physicists hope that somewhere further on there is an island of longer-lived elements.
+Некоторые элементы существуют меньше секунды
+Самых тяжёлых элементов в природе нет. Их создают в ускорителях, сталкивая более лёгкие ядра, часто по одному атому, и распадаются они почти сразу.
+Атомов оганесона за всё время получили считаное число, и каждый прожил меньше тысячной доли секунды. Физики надеются, что где-то дальше есть остров более долгоживущих элементов.
+# 80
+Technetium was the first element made by people
+Mendeleev left a gap for element 43, but nobody could find it. In 1937 Carlo Perrier and Emilio Segrè detected it in a metal plate that had been bombarded in an American cyclotron and sent to Sicily by post.
+All its forms are radioactive, and practically none has survived since Earth was born. Today it is one of the most widely used substances for medical scans.
+Технеций стал первым элементом, созданным человеком
+Менделеев оставил пустую клетку для элемента 43, но найти его никто не мог. В 1937 году Карло Перрье и Эмилио Сегре обнаружили его в металлической пластине, которую облучили в американском циклотроне и прислали на Сицилию по почте.
+Все его разновидности радиоактивны, и со времён рождения Земли его практически не осталось. Сегодня это одно из самых нужных веществ для медицинской диагностики.
+# 81
+Tungsten has the highest melting point of all metals
+Tungsten melts at about 3,420 °C. For that reason it served for a century as the glowing thread in light bulbs, where it worked at around 2,500 °C.
+Its name is Swedish for heavy stone, and it is almost exactly as dense as gold. This has tempted swindlers to hide tungsten inside gold bars.
+Вольфрам — самый тугоплавкий из металлов
+Вольфрам плавится примерно при 3420 °C. Поэтому он сто лет служил нитью накаливания в лампочках, где работал примерно при 2500 °C.
+По-английски его называют шведским словом, означающим «тяжёлый камень», а по плотности он почти точно совпадает с золотом. Это не раз соблазняло мошенников прятать вольфрам внутри золотых слитков.
+# 82
+A litre of osmium would weigh more than 22 kilograms
+Osmium is the densest naturally occurring element, about twice as heavy as lead for the same size. A one-litre bottle of it would weigh as much as a small child of six or seven.
+Iridium is almost as dense. A thin layer of clay rich in iridium, found around the world, helped to show that an asteroid struck Earth 66 million years ago.
+Литр осмия весил бы больше 22 килограммов
+Осмий — самый плотный из природных элементов: при том же объёме он примерно вдвое тяжелее свинца. Литровая бутылка осмия весила бы как ребёнок шести-семи лет.
+Почти так же плотен иридий. Тонкий слой глины, богатой иридием и встречающейся по всему миру, помог доказать, что 66 миллионов лет назад на Землю упал астероид.
+# 83
+The lightest solid materials are almost entirely air
+Aerogel is made by removing the liquid from a gel without letting it collapse. What remains is a delicate skeleton, and the best known kind, made from silica, can be up to 99.8 percent air.
+It looks like frozen smoke but can carry a brick and protects a flower from a flame. NASA used it to catch comet dust during the Stardust mission.
+Самые лёгкие твёрдые материалы почти целиком состоят из воздуха
+Аэрогель получают, удаляя из геля жидкость так, чтобы он не сжался. Остаётся тончайший скелет, и в самом известном виде, из кремнезёма, может быть до 99,8 процента воздуха.
+Он похож на застывший дым, но выдерживает кирпич и защищает цветок от пламени. НАСА ловило им кометную пыль в миссии «Стардаст».
+# 84
+A football-shaped molecule was found in 1985
+Harold Kroto, Robert Curl and Richard Smalley discovered a molecule of 60 carbon atoms arranged just like the panels of a classic football, with 12 pentagons and 20 hexagons.
+They named it buckminsterfullerene after the architect Buckminster Fuller, famous for his domes. It was later found in soot and even in space, and in 1996 it brought them a Nobel Prize.
+В 1985 году нашли молекулу в форме футбольного мяча
+Гарольд Крото, Роберт Кёрл и Ричард Смолли открыли молекулу из 60 атомов углерода, расположенных точно как панели классического мяча: 12 пятиугольников и 20 шестиугольников.
+Её назвали бакминстерфуллереном в честь архитектора Бакминстера Фуллера, знаменитого своими куполами. Потом её нашли в саже и даже в космосе, а в 1996 году открытие принесло Нобелевскую премию.
+# 85
+A discoverer of impossible crystals was asked to leave his team
+In 1982 Dan Shechtman saw atoms arranged with a five-fold symmetry, which textbooks said was impossible in a crystal. The head of his group asked him to leave, and Linus Pauling publicly mocked the idea.
+The structure is ordered but never repeats itself. Such quasicrystals were later confirmed and even found in a meteorite, and in 2011 Shechtman received the Nobel Prize alone.
+За открытие «невозможных» кристаллов учёного попросили уйти из группы
+В 1982 году Дан Шехтман увидел атомы, расположенные с симметрией пятого порядка, невозможной для кристалла, как утверждали учебники. Руководитель попросил его покинуть группу, а Лайнус Полинг публично высмеял эту идею.
+Структура упорядочена, но никогда не повторяется. Позже такие квазикристаллы подтвердили и даже нашли в метеорите, а в 2011 году Шехтман один получил Нобелевскую премию.
+# 86
+Linus Pauling won two Nobel Prizes without sharing either
+He received the prize for chemistry in 1954 for explaining the nature of the chemical bond. The peace prize for 1962 honoured his campaign against nuclear weapons tests.
+Nobody else has won two unshared Nobel Prizes. Late in life he became convinced that large doses of vitamin C could cure many diseases, but careful studies have not supported this.
+Лайнус Полинг получил две Нобелевские премии и ни одну не делил
+Премию по химии ему присудили в 1954 году за объяснение природы химической связи. Премия мира за 1962 год отметила его борьбу против ядерных испытаний.
+Больше никто не получал двух неразделённых Нобелевских премий. В конце жизни он был уверен, что большие дозы витамина C лечат многие болезни, но тщательные исследования этого не подтвердили.
+# 87
+Hungarian peppers gave science its first big supply of vitamin C
+Albert Szent-Györgyi needed large amounts of vitamin C for research but found it hard to obtain. In the early 1930s, in the Hungarian city of Szeged, he discovered that local sweet peppers were full of it.
+He later joked that he had taken a pepper to the laboratory to avoid eating it at supper. In 1937 he received a Nobel Prize for work connected with vitamin C.
+Витамин C в большом количестве добыли из венгерского перца
+Альберту Сент-Дьёрдьи требовалось для исследований много витамина C, но получить его было трудно. В начале 1930-х в венгерском городе Сегед он обнаружил, что им богат местный сладкий перец.
+Позже он шутил, что унёс перец в лабораторию, лишь бы не есть его на ужин. В 1937 году он получил Нобелевскую премию за работы, связанные с витамином C.
+# 88
+Plastic can conduct electricity
+Plastics are usually insulators. In the 1970s a student in Hideki Shirakawa's laboratory in Japan added about a thousand times too much catalyst by mistake, and the plastic came out as a shiny silvery film.
+Together with Alan Heeger and Alan MacDiarmid, Shirakawa found that treating it with iodine made it conduct millions of times better. They shared a Nobel Prize in 2000, and such materials are used in displays.
+Пластик может проводить электричество
+Обычно пластики — изоляторы. В 1970-х годах в японской лаборатории Хидэки Сиракавы по ошибке добавили примерно в тысячу раз больше катализатора, и пластик получился в виде блестящей серебристой плёнки.
+Вместе с Аланом Хигером и Аланом Мак-Диармидом Сиракава выяснил, что после обработки йодом она проводит ток в миллионы раз лучше. В 2000 году они разделили Нобелевскую премию, а такие материалы применяют в экранах.
+# 89
+One glass of water holds more molecules than there are glasses in the ocean
+A glass of 250 millilitres contains around 8 million billion billion molecules. All the oceans hold something like 5 thousand billion billion such glasses. There are roughly 1,500 times more molecules in the glass.
+So if you poured it into the sea and stirred the whole ocean evenly, every glass taken from anywhere would contain more than a thousand of the original molecules.
+В стакане воды больше молекул, чем стаканов в океане
+В стакане на 250 миллилитров около 8 миллионов миллиардов миллиардов молекул. А во всех океанах примерно 5 тысяч миллиардов миллиардов таких стаканов. Молекул в стакане больше приблизительно в 1500 раз.
+Поэтому, если вылить его в море и равномерно перемешать весь океан, в любом зачерпнутом стакане окажется больше тысячи тех самых молекул.
+# 90
+Pure water hardly conducts electricity
+What carries current in water is not the water itself but the salts dissolved in it. Very pure water is a rather good insulator.
+Tap water, sea water and sweat are all full of dissolved ions and conduct well. That is why the rule about keeping electrical devices away from the bath is entirely right.
+Чистая вода почти не проводит электричество
+Ток в воде переносит не она сама, а растворённые в ней соли. Очень чистая вода — довольно хороший изолятор.
+В воде из крана, в морской воде и в поте полно растворённых ионов, и ток они проводят хорошо. Поэтому правило держать электроприборы подальше от ванны совершенно верное.
+# 91
+A pond freezes from the top, and this saves the fish
+Water is densest at about 4 °C. As a lake cools, the coldest water stays near the surface, and that is where ice forms, while water at around 4 °C settles at the bottom.
+The ice then acts as a lid that slows further cooling. If water behaved like most liquids and froze from below, many lakes could turn to solid ice in winter.
+Пруд замерзает сверху, и это спасает рыбу
+Плотнее всего вода примерно при 4 °C. Когда озеро остывает, самая холодная вода остаётся у поверхности, там и появляется лёд, а на дне собирается вода с температурой около 4 °C.
+Лёд затем служит крышкой и замедляет остывание. Веди себя вода как большинство жидкостей и замерзай она снизу, многие озёра зимой промерзали бы насквозь.
+# 92
+Snowflakes have six sides because of the shape of the water molecule
+When water freezes, its molecules lock together into a hexagonal lattice. A growing crystal keeps this symmetry, so its branches sprout at angles of 60 degrees.
+The details depend on the temperature and humidity along the way down. The arms resemble each other because they pass through the same conditions, but another flake takes another path.
+У снежинок шесть лучей из-за формы молекулы воды
+Замерзая, молекулы воды складываются в шестиугольную решётку. Растущий кристалл сохраняет эту симметрию, и его веточки отходят под углом 60 градусов.
+Подробности зависят от температуры и влажности на пути вниз. Лучи одной снежинки похожи, потому что проходят через одни и те же условия, а у другой снежинки путь уже другой.
+# 93
+Noble gases were thought unable to react until 1962
+Textbooks said that xenon and its relatives formed no compounds at all. Then Neil Bartlett in Canada mixed xenon with a red gas, platinum hexafluoride.
+At once a yellow-orange solid appeared. When he ran out to tell somebody, everybody had already gone home to dinner. Today over a hundred such compounds are known.
+До 1962 года считалось, что благородные газы ни с чем не реагируют
+В учебниках писали, что ксенон и его родня соединений не образуют. Но Нил Бартлетт в Канаде смешал ксенон с красным газом, гексафторидом платины.
+Тут же появилось жёлто-оранжевое твёрдое вещество. Он выбежал рассказать, но все уже ушли ужинать. Сейчас таких соединений известно больше сотни.
+# 94
+Limestone caves are dug by weak acid
+Rainwater absorbs carbon dioxide from the air and soil and becomes slightly acidic. Seeping into cracks, it slowly dissolves limestone and over many thousands of years creates caves.
+When the water drips into a cave, some of the carbon dioxide escapes, and the dissolved stone settles out again. Stalactites grow this way, often by less than a millimetre a year.
+Известняковые пещеры вырывает слабая кислота
+Дождевая вода вбирает углекислый газ из воздуха и почвы и становится чуть кислой. Просачиваясь в трещины, она медленно растворяет известняк и за многие тысячи лет создаёт пещеры.
+Когда вода капает в пещеру, часть углекислого газа улетучивается, и растворённый камень снова осаждается. Так растут сталактиты, нередко меньше чем на миллиметр в год.
+# 95
+A candle burns its vapour, not its wax
+The heat melts the wax, the wick sucks it up, and it evaporates. Only this gas catches fire.
+Blow the candle out and hold a match in the white smoke: the flame jumps down to the wick through the air. Michael Faraday gave six lectures for young people on a single candle.
+У свечи горит не воск, а его пар
+Тепло плавит воск, фитиль его втягивает, и воск испаряется. Загорается только этот газ.
+Задуйте свечу и поднесите спичку к белому дымку: огонь сам спрыгнет по нему на фитиль. Майкл Фарадей прочёл об одной-единственной свече шесть лекций для юношества.
+# 96
+The smell of a swimming pool is not the smell of clean chlorine
+It arises when chlorine reacts with sweat, urine and skin. The chloramines formed in this way also make the eyes red.
+A strong smell therefore means that too much dirt is in the water, not too much disinfectant. A shower before swimming really helps.
+Бассейн пахнет вовсе не чистым хлором
+Запах появляется, когда хлор встречается с потом, мочой и частицами кожи. От получившихся хлораминов краснеют и глаза.
+Так что сильный запах означает не избыток хлора, а избыток грязи. Поэтому душ перед бассейном и правда помогает.
+# 97
+Carbon atoms can tell how old a thing is
+Living things constantly take in a little radioactive carbon-14. After death no more arrives, and the amount falls by half about every 5,730 years.
+By measuring what is left, scientists date wood, bones and cloth up to around 50,000 years old. Willard Libby developed the method in the late 1940s and received a Nobel Prize in 1960.
+Атомы углерода могут рассказать о возрасте предмета
+Живые организмы постоянно получают немного радиоактивного углерода-14. После смерти он больше не поступает, и примерно каждые 5730 лет его количество уменьшается вдвое.
+Измерив остаток, учёные определяют возраст древесины, костей и тканей примерно до 50 000 лет. Метод разработал в конце 1940-х годов Уиллард Либби и получил за него Нобелевскую премию 1960 года.
+# 98
+Medicines are often born as plants
+Willow bark was used against fever and pain in ancient times. In 1897 Felix Hoffmann at Bayer made a pure and stable form of a related substance, acetylsalicylic acid, sold as aspirin from 1899.
+The malaria drug artemisinin comes from sweet wormwood. Tu Youyou found it in the 1970s with a hint from a Chinese text about 1,600 years old and received a Nobel Prize in 2015.
+Многие лекарства родом из растений
+Кору ивы ещё в древности применяли от жара и боли. В 1897 году Феликс Хоффман в компании «Байер» получил чистое и стойкое родственное вещество, ацетилсалициловую кислоту, и с 1899 года его продают как аспирин.
+Средство от малярии артемизинин добывают из однолетней полыни. Ту Юю выделила его в 1970-х, найдя подсказку в китайском тексте возрастом около 1600 лет, и в 2015 году получила Нобелевскую премию.
+# 99
+The dose alone makes a thing a poison
+The Swiss physician Paracelsus wrote in the sixteenth century that everything is poison and only the dose decides. It is still the basic rule of toxicology.
+Even water can be deadly if a person drinks many litres quickly, because it dilutes the salts in the blood. On the other hand, the extremely strong botulinum toxin is used in minute amounts as a medicine.
+Яд от лекарства отличает только доза
+Швейцарский врач Парацельс писал в XVI веке, что ядовито всё и дело лишь в дозе. Это до сих пор основное правило токсикологии.
+Даже вода может стать смертельной, если быстро выпить много литров: она разбавляет соли в крови. И наоборот, сильнейший яд, ботулотоксин, в ничтожных количествах служит лекарством.
+# 100
+Scientists have written letters with single atoms
+In 1989 Don Eigler and Erhard Schweizer at IBM moved 35 xenon atoms one by one across a nickel surface and spelled out the letters IBM. They used the needle of a scanning tunnelling microscope.
+In 2013 researchers at the same company made a short cartoon, A Boy and His Atom, from molecules of carbon monoxide. It is listed as the world's smallest stop-motion film.
+Учёные научились писать отдельными атомами
+В 1989 году Дон Эйглер и Эрхард Швайцер из IBM по одному передвинули 35 атомов ксенона на поверхности никеля и выложили буквы IBM. Работали они иглой сканирующего туннельного микроскопа.
+В 2013 году исследователи той же компании сняли короткий мультфильм «Мальчик и его атом» из молекул угарного газа. Он считается самым маленьким в мире мультфильмом с покадровой съёмкой.

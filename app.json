@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Antisocial Media",
+    "slug": "antisocial-media",
+    "version": "0.01",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F1EFF2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.antisocialmedia.app",
+      "versionCode": 1
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#F1EFF2",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#121113"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-asset",
+      "expo-font",
+      "expo-localization",
+      "./plugins/withOfflineRelease",
+      "./plugins/withReleaseSigning",
+      "expo-image"
+    ],
+    "scheme": "antisocialmedia",
+    "platforms": [
+      "android"
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+# 04-01
+b|1873|Sergei Rachmaninoff|Russian composer and pianist with enormous hands|Сергей Рахманинов|композитор и пианист с огромными руками
+b|1920|Toshirō Mifune|Japanese actor, star of Seven Samurai|Тосиро Мифунэ|японский актёр, звезда «Семи самураев»
+b|1929|Milan Kundera|author of The Unbearable Lightness of Being|Милан Кундера|автор «Невыносимой лёгкости бытия»
+e|1960|The satellite TIROS-1 sent the first television pictures of the Earth's weather.|Спутник TIROS-1 передал первые телевизионные снимки земной погоды.
+e|1976|Steve Jobs, Steve Wozniak and Ronald Wayne founded Apple.|Стив Джобс, Стив Возняк и Рональд Уэйн основали Apple.
+e|2004|Google announced Gmail with a gigabyte of space. Many took it for an April Fools' joke.|Google объявила о почте Gmail с гигабайтом места. Многие решили, что это первоапрельская шутка.
+# 04-02
+b|1805|Hans Christian Andersen|Danish author of The Little Mermaid|Ханс Кристиан Андерсен|датский сказочник, автор «Русалочки»
+b|1840|Émile Zola|French novelist, author of Germinal|Эмиль Золя|французский писатель, автор «Жерминаля»
+b|1914|Alec Guinness|English actor, Obi-Wan Kenobi in Star Wars|Алек Гиннесс|английский актёр, Оби-Ван Кеноби в «Звёздных войнах»
+e|1800|Beethoven's First Symphony was performed for the first time in Vienna.|В Вене впервые прозвучала Первая симфония Бетховена.
+e|1845|Hippolyte Fizeau and Léon Foucault took one of the first photographs of the Sun. Spots can be seen on it.|Ипполит Физо и Леон Фуко сделали один из первых снимков Солнца. На нём видны пятна.
+# 04-03
+b|1783|Washington Irving|American author of The Legend of Sleepy Hollow|Вашингтон Ирвинг|американский писатель, автор «Легенды о Сонной Лощине»
+b|1924|Marlon Brando|American actor, star of The Godfather|Марлон Брандо|американский актёр, звезда «Крёстного отца»
+b|1934|Jane Goodall|scientist who lived among chimpanzees|Джейн Гудолл|учёный, жившая среди шимпанзе
+e|1933|Two British biplanes flew over the top of Everest for the first time.|Два британских биплана впервые пролетели над вершиной Эвереста.
+e|1973|Martin Cooper made the first call from a hand-held mobile phone, in a New York street. He rang a rival.|Мартин Купер сделал на улице Нью-Йорка первый звонок с ручного мобильного телефона. Позвонил он конкуренту.
+e|2010|The first iPad went on sale.|Поступил в продажу первый iPad.
+# 04-04
+b|1928|Maya Angelou|American poet and writer|Майя Анджелоу|американская писательница и поэтесса
+b|1932|Andrei Tarkovsky|director of Solaris and Stalker|Андрей Тарковский|режиссёр «Соляриса» и «Сталкера»
+b|1965|Robert Downey Jr.|American actor, Iron Man|Роберт Дауни-младший|американский актёр, Железный человек
+e|1975|Bill Gates and Paul Allen founded Microsoft in Albuquerque.|Билл Гейтс и Пол Аллен основали в Альбукерке Microsoft.
+e|1969|Denton Cooley put an artificial heart into a patient for the first time. It worked for about 64 hours until a donor was found.|Дентон Кули впервые вживил пациенту искусственное сердце. Оно работало около 64 часов, пока искали донора.
+# 04-05
+b|1908|Herbert von Karajan|Austrian conductor|Герберт фон Караян|австрийский дирижёр
+b|1916|Gregory Peck|American actor, star of Roman Holiday|Грегори Пек|американский актёр, звезда «Римских каникул»
+b|1950|Agnetha Fältskog|singer of ABBA|Агнета Фельтског|солистка ABBA
+e|1722|The Dutch captain Jacob Roggeveen reached an island in the Pacific on Easter Day and named it Easter Island.|Голландский капитан Якоб Роггевен на Пасху дошёл до острова в Тихом океане и назвал его островом Пасхи.
+e|1974|Stephen King's first published novel, Carrie, came out.|Вышел первый изданный роман Стивена Кинга — «Кэрри».
+e|1998|The Akashi Kaikyō Bridge opened in Japan with a main span of almost two kilometres.|В Японии открылся мост Акаси-Кайкё с главным пролётом почти в два километра.
+# 04-06
+b|1483|Raphael|Italian painter of The School of Athens (the date is disputed)|Рафаэль|итальянский художник, автор «Афинской школы» (о дате спорят)
+b|1928|James Watson|biologist who worked out the shape of DNA with Francis Crick|Джеймс Уотсон|биолог, разгадавший вместе с Криком форму ДНК
+e|1896|The first modern Olympic Games opened in Athens.|В Афинах открылись первые современные Олимпийские игры.
+e|1909|Robert Peary, Matthew Henson and four Inuit said they had reached the North Pole. Whether they did is still disputed.|Роберт Пири, Мэтью Хенсон и четверо инуитов объявили, что достигли Северного полюса. Об этом спорят до сих пор.
+e|1974|ABBA won the Eurovision Song Contest with Waterloo.|ABBA победила на «Евровидении» с песней Waterloo.
+# 04-07
+b|1770|William Wordsworth|English poet of the Lake District|Уильям Вордсворт|английский поэт Озёрного края
+b|1939|Francis Ford Coppola|American director of The Godfather|Фрэнсис Форд Коппола|американский режиссёр «Крёстного отца»
+b|1954|Jackie Chan|Hong Kong actor who does his own stunts|Джеки Чан|гонконгский актёр, сам исполняющий трюки
+e|1805|Beethoven conducted the first public performance of his Eroica Symphony.|Бетховен дирижировал первым публичным исполнением своей «Героической» симфонии.
+e|1969|The first RFC, a note on how computers should talk to each other, was sent out. Such notes still describe the internet.|Разослали первый документ RFC — заметку о том, как компьютерам общаться между собой. По таким документам интернет живёт и сейчас.
+# 04-08
+b|1859|Edmund Husserl|philosopher, founder of phenomenology|Эдмунд Гуссерль|философ, основатель феноменологии
+b|1892|Mary Pickford|star of silent films|Мэри Пикфорд|звезда немого кино
+b|1929|Jacques Brel|Belgian singer of Ne me quitte pas|Жак Брель|бельгийский певец, автор Ne me quitte pas
+e|1820|A farmer on the Greek island of Milos found the Venus de Milo.|Крестьянин на греческом острове Милос нашёл Венеру Милосскую.
+e|1911|Heike Kamerlingh Onnes discovered that very cold mercury loses all electrical resistance.|Хейке Камерлинг-Оннес открыл, что очень холодная ртуть полностью теряет электрическое сопротивление.
+# 04-09
+b|1802|Elias Lönnrot|collector of the Finnish epic Kalevala|Элиас Лённрот|собиратель финского эпоса «Калевала»
+b|1821|Charles Baudelaire|French poet of The Flowers of Evil|Шарль Бодлер|французский поэт, автор «Цветов зла»
+b|1933|Jean-Paul Belmondo|French actor, star of Breathless|Жан-Поль Бельмондо|французский актёр, звезда «На последнем дыхании»
+e|1860|Édouard-Léon Scott de Martinville drew the sound of a voice on sooty paper. In 2008 a computer let it be heard.|Эдуар-Леон Скотт де Мартенвиль записал голос линией на закопчённой бумаге. В 2008 году компьютер дал его услышать.
+e|1967|The Boeing 737 flew for the first time. More than ten thousand have been built since.|Впервые взлетел «Боинг-737». С тех пор их построили больше десяти тысяч.
+# 04-10
+b|1583|Hugo Grotius|Dutch thinker who escaped from a castle in a book chest|Гуго Гроций|голландский мыслитель, сбежавший из замка в сундуке для книг
+b|1929|Max von Sydow|Swedish actor, star of The Seventh Seal|Макс фон Сюдов|шведский актёр, звезда «Седьмой печати»
+b|1932|Omar Sharif|Egyptian actor, star of Doctor Zhivago|Омар Шариф|египетский актёр, звезда «Доктора Живаго»
+e|1896|The Greek water carrier Spyridon Louis won the first Olympic marathon.|Греческий водонос Спиридон Луис выиграл первый олимпийский марафон.
+e|2019|Astronomers showed the first picture of a black hole. Telescopes in several parts of the world had worked as one.|Астрономы показали первое изображение чёрной дыры. Телескопы в разных частях света сработали как один.
+# 04-11
+b|1755|James Parkinson|doctor who described the disease named after him|Джеймс Паркинсон|врач, описавший болезнь, названную его именем
+b|1953|Andrew Wiles|mathematician who proved Fermat's Last Theorem|Эндрю Уайлс|математик, доказавший Великую теорему Ферма
+e|1970|Apollo 13 set off for the Moon. An explosion two days later made it a rescue mission.|К Луне стартовал «Аполлон-13». Через два дня из-за взрыва экспедиция превратилась в спасательную.
+e|1976|The Apple I computer was presented. Buyers had to find a case and a keyboard themselves.|Представили компьютер Apple I. Корпус и клавиатуру покупатель искал сам.
+# 04-12
+b|1903|Jan Tinbergen|Dutch economist, winner of the first Nobel Prize in his field|Ян Тинберген|голландский экономист, первый нобелевский лауреат в своей области
+b|1933|Montserrat Caballé|Spanish soprano who sang with Freddie Mercury|Монсеррат Кабалье|испанская певица, спевшая с Фредди Меркьюри
+b|1994|Saoirse Ronan|Irish actress, star of Little Women|Сирша Ронан|ирландская актриса, звезда «Маленьких женщин»
+e|1961|Yuri Gagarin became the first person in space and flew once round the Earth.|Юрий Гагарин первым из людей полетел в космос и облетел Землю.
+e|1981|The first space shuttle, Columbia, was launched.|Стартовал первый космический шаттл — «Колумбия».
+e|1955|Jonas Salk's polio vaccine was declared safe and effective. Church bells rang in America.|Вакцину Джонаса Солка от полиомиелита признали безопасной и действенной. В Америке звонили в колокола.
+# 04-13
+b|1906|Samuel Beckett|Irish author of Waiting for Godot|Сэмюэл Беккет|ирландский драматург, автор «В ожидании Годо»
+b|1939|Seamus Heaney|Irish poet, winner of the Nobel Prize|Шеймас Хини|ирландский поэт, нобелевский лауреат
+b|1963|Garry Kasparov|the thirteenth world chess champion|Гарри Каспаров|тринадцатый чемпион мира по шахматам
+e|1742|Handel's Messiah was first performed in Dublin. Ladies were asked to come without hoops, to make more room.|В Дублине впервые исполнили «Мессию» Генделя. Дам просили прийти без кринолинов, чтобы хватило места.
+e|1970|An oxygen tank exploded on Apollo 13, more than 300,000 kilometres from the Earth.|На «Аполлоне-13» взорвался кислородный бак — больше чем в 300 000 километров от Земли.
+# 04-14
+b|1629|Christiaan Huygens|scientist who built the first pendulum clock|Христиан Гюйгенс|учёный, создавший первые маятниковые часы
+b|1889|Arnold Toynbee|British historian|Арнольд Тойнби|британский историк
+b|1973|Adrien Brody|American actor, star of The Pianist|Эдриен Броуди|американский актёр, звезда «Пианиста»
+e|1894|The first hall with Edison's kinetoscopes opened in New York. People looked at the films one at a time through a hole.|В Нью-Йорке открылся первый зал с кинетоскопами Эдисона. Фильмы смотрели по одному, через глазок.
+e|2003|The Human Genome Project was declared complete, two years early.|Проект «Геном человека» объявили завершённым — на два года раньше срока.
+# 04-15
+b|1452|Leonardo da Vinci|painter, engineer and anatomist|Леонардо да Винчи|художник, инженер и анатом
+b|1707|Leonhard Euler|one of the most productive mathematicians ever|Леонард Эйлер|один из самых плодовитых математиков в истории
+b|1990|Emma Watson|English actress, Hermione in Harry Potter|Эмма Уотсон|английская актриса, Гермиона в «Гарри Поттере»
+e|1755|Samuel Johnson's great English dictionary was published. He had worked on it for about eight years.|Вышел большой английский словарь Сэмюэла Джонсона. Работал он над ним около восьми лет.
+e|1874|Painters whom others had rejected opened their own exhibition in Paris. A critic mocked them as Impressionists.|Отвергнутые художники открыли в Париже свою выставку. Критик в насмешку назвал их импрессионистами.
+# 04-16
+b|1844|Anatole France|French writer, winner of the Nobel Prize|Анатоль Франс|французский писатель, нобелевский лауреат
+b|1867|Wilbur Wright|one of the brothers who built the first aeroplane|Уилбур Райт|один из братьев, построивших первый самолёт
+b|1889|Charlie Chaplin|comic actor and director, the Little Tramp|Чарли Чаплин|комик и режиссёр, Маленький бродяга
+e|1853|The first passenger train in India ran from Bombay to Thane.|В Индии пошёл первый пассажирский поезд — из Бомбея в Тхане.
+e|1943|Albert Hofmann accidentally took in a trace of LSD in his laboratory and noticed its strange effect.|Альберт Хофман случайно получил в лаборатории крошечную дозу ЛСД и заметил странное действие.
+# 04-17
+b|1885|Karen Blixen|Danish author of Out of Africa|Карен Бликсен|датская писательница, автор «Из Африки»
+b|1959|Sean Bean|English actor whose heroes often die|Шон Бин|английский актёр, чьи герои часто гибнут
+b|1974|Victoria Beckham|English singer of the Spice Girls and designer|Виктория Бекхэм|английская певица из Spice Girls и дизайнер
+e|1964|Jerrie Mock became the first woman to fly round the world alone. The journey took 29 days.|Джерри Мок первой из женщин в одиночку облетела вокруг света. Путь занял 29 дней.
+e|1970|The crew of Apollo 13 came home safely.|Экипаж «Аполлона-13» благополучно вернулся домой.
+# 04-18
+b|1772|David Ricardo|English economist who explained the use of trade|Давид Рикардо|английский экономист, объяснивший выгоду торговли
+b|1971|David Tennant|Scottish actor, one of the Doctors in Doctor Who|Дэвид Теннант|шотландский актёр, один из Докторов в «Докторе Кто»
+e|1930|The BBC said in its evening bulletin that there was no news today, and played piano music.|Би-би-си сообщила в вечернем выпуске, что новостей сегодня нет, и поставила фортепианную музыку.
+e|1938|Superman appeared for the first time, in the comic Action Comics.|В комиксе Action Comics впервые появился Супермен.
+# 04-19
+b|1832|José Echegaray|Spanish playwright, mathematician and Nobel laureate|Хосе Эчегарай|испанский драматург, математик и нобелевский лауреат
+b|1987|Maria Sharapova|tennis player who won Wimbledon at 17|Мария Шарапова|теннисистка, выигравшая Уимблдон в 17 лет
+e|1971|Salyut 1, the first space station, was launched.|Вывели на орбиту первую космическую станцию — «Салют-1».
+e|1987|The Simpsons appeared on television for the first time, in short sketches.|На телеэкране впервые появились Симпсоны — в коротких сценках.
+e|2021|The little helicopter Ingenuity rose above Mars, the first powered flight on another planet.|Вертолётик «Индженьюити» поднялся над Марсом — это первый управляемый полёт на другой планете.
+# 04-20
+b|1893|Joan Miró|Spanish painter of playful signs and stars|Жоан Миро|испанский художник игривых знаков и звёзд
+b|1893|Harold Lloyd|silent film comedian who hung from a clock|Гарольд Ллойд|комик немого кино, висевший на стрелке часов
+b|1955|Svante Pääbo|geneticist who read the Neanderthal genome|Сванте Паабо|генетик, прочитавший геном неандертальца
+e|1862|Louis Pasteur and Claude Bernard finished an experiment showing that life does not arise by itself in clean broth.|Луи Пастер и Клод Бернар закончили опыт, показавший, что в чистом бульоне жизнь сама не зарождается.
+e|1902|Marie and Pierre Curie isolated a tenth of a gram of radium salt from tonnes of ore.|Мария и Пьер Кюри выделили из тонн руды десятую долю грамма соли радия.
+# 04-21
+b|1816|Charlotte Brontë|English author of Jane Eyre|Шарлотта Бронте|английская писательница, автор «Джейн Эйр»
+b|1838|John Muir|naturalist who fought for national parks|Джон Мьюр|натуралист, защитник национальных парков
+b|1915|Anthony Quinn|American actor, star of Zorba the Greek|Энтони Куинн|американский актёр, звезда «Грека Зорбы»
+e|1934|A newspaper printed the famous photograph of the Loch Ness Monster. Sixty years later it turned out to be a toy.|Газета напечатала знаменитое фото лох-несского чудовища. Через шестьдесят лет выяснилось, что это игрушка.
+e|1989|Nintendo began to sell the Game Boy in Japan.|Nintendo начала продавать в Японии Game Boy.
+# 04-22
+b|1724|Immanuel Kant|philosopher who hardly ever left Königsberg|Иммануил Кант|философ, почти не покидавший Кёнигсберга
+b|1899|Vladimir Nabokov|writer and butterfly expert|Владимир Набоков|писатель и знаток бабочек
+b|1909|Rita Levi-Montalcini|Italian scientist and Nobel laureate who lived to 103|Рита Леви-Монтальчини|итальянский учёный, нобелевский лауреат, дожила до 103 лет
+e|1969|Robin Knox-Johnston finished the first solo voyage round the world without a stop, after 312 days.|Робин Нокс-Джонстон завершил первое одиночное плавание вокруг света без остановок. Оно длилось 312 дней.
+e|1970|Earth Day was celebrated for the first time.|Впервые отметили День Земли.
+# 04-23
+b|1858|Max Planck|physicist who began quantum theory|Макс Планк|физик, положивший начало квантовой теории
+b|1902|Halldór Laxness|Icelandic writer, winner of the Nobel Prize|Халлдор Лакснесс|исландский писатель, нобелевский лауреат
+e|1616|Shakespeare died in Stratford. His birthday is celebrated on the same date, though the exact day is not known.|В Стратфорде умер Шекспир. В этот же день отмечают и его рождение, хотя точная дата неизвестна.
+e|2005|The first video was put on YouTube: 19 seconds in front of the elephants at a zoo.|На YouTube выложили первое видео: 19 секунд перед слонами в зоопарке.
+# 04-24
+b|1845|Carl Spitteler|Swiss poet, winner of the Nobel Prize|Карл Шпиттелер|швейцарский поэт, нобелевский лауреат
+b|1934|Shirley MacLaine|American actress, star of The Apartment|Ширли Маклейн|американская актриса, звезда «Квартиры»
+b|1942|Barbra Streisand|American singer and actress|Барбра Стрейзанд|американская певица и актриса
+e|1895|Joshua Slocum set sail from Boston and became the first person to sail round the world alone.|Джошуа Слокам вышел из Бостона и первым в одиночку обошёл под парусом вокруг света.
+e|1990|The space shuttle Discovery carried the Hubble Space Telescope into space.|Шаттл «Дискавери» вынес в космос телескоп «Хаббл».
+# 04-25
+b|1874|Guglielmo Marconi|pioneer of radio|Гульельмо Маркони|один из создателей радио
+b|1917|Ella Fitzgerald|American jazz singer|Элла Фицджеральд|американская джазовая певица
+b|1940|Al Pacino|American actor, star of The Godfather|Аль Пачино|американский актёр, звезда «Крёстного отца»
+e|1953|The journal Nature printed the paper by Watson and Crick on the double helix. It was just over a page long.|Журнал Nature напечатал статью Уотсона и Крика о двойной спирали. Она заняла чуть больше страницы.
+e|1954|Bell Laboratories showed the first practical solar cell. It turned a small toy wheel.|Лаборатория Белла показала первую практичную солнечную батарею. Она крутила игрушечное колесо.
+# 04-26
+b|1798|Eugène Delacroix|French Romantic painter|Эжен Делакруа|французский художник-романтик
+b|1889|Ludwig Wittgenstein|philosopher of language|Людвиг Витгенштейн|философ языка
+b|1917|I. M. Pei|architect of the glass pyramid at the Louvre|Бэй Юймин|архитектор стеклянной пирамиды Лувра
+e|1803|Thousands of stones fell near L'Aigle in France. After that scientists accepted that meteorites come from the sky.|Близ французского Легля выпали тысячи камней. После этого учёные признали, что метеориты падают с неба.
+e|1956|The Ideal X left Newark with 58 containers on deck, the beginning of container shipping.|Из Ньюарка вышло судно «Идеал Икс» с 58 контейнерами на палубе. Так начались контейнерные перевозки.
+# 04-27
+b|1759|Mary Wollstonecraft|English writer, mother of Mary Shelley|Мэри Уолстонкрафт|английская писательница, мать Мэри Шелли
+b|1791|Samuel Morse|painter who created a telegraph and its code|Сэмюэл Морзе|художник, создавший телеграф и азбуку к нему
+b|1891|Sergei Prokofiev|Russian composer of Peter and the Wolf|Сергей Прокофьев|композитор, автор «Пети и волка»
+b|1593|Mumtaz Mahal|for whom the Taj Mahal was built|Мумтаз-Махал|та, ради кого построили Тадж-Махал
+e|1981|Xerox presented the Star, one of the first computers sold with a mouse and windows.|Xerox представила Star — один из первых продававшихся компьютеров с мышью и окнами.
+e|2005|The Airbus A380, the largest passenger aircraft in the world, made its first flight.|Впервые взлетел «Аэробус A380» — самый большой пассажирский самолёт в мире.
+# 04-28
+b|1906|Kurt Gödel|mathematician who proved that not everything can be proved|Курт Гёдель|математик, доказавший, что доказать можно не всё
+b|1926|Harper Lee|American author of To Kill a Mockingbird|Харпер Ли|американская писательница, автор «Убить пересмешника»
+b|1948|Terry Pratchett|English author of the Discworld novels|Терри Пратчетт|английский писатель, создатель Плоского мира
+e|1947|Thor Heyerdahl and five companions set out from Peru on the raft Kon-Tiki to cross the Pacific.|Тур Хейердал с пятью спутниками вышел из Перу на плоту «Кон-Тики», чтобы пересечь Тихий океан.
+e|2001|Dennis Tito became the first space tourist.|Деннис Тито стал первым космическим туристом.
+# 04-29
+b|1854|Henri Poincaré|French mathematician and physicist|Анри Пуанкаре|французский математик и физик
+b|1899|Duke Ellington|American jazz composer|Дюк Эллингтон|американский джазовый композитор
+b|1957|Daniel Day-Lewis|English actor with three Oscars|Дэниел Дэй-Льюис|английский актёр, обладатель трёх «Оскаров»
+e|1826|James Dunlop in Australia discovered the galaxy Centaurus A.|Джеймс Данлоп в Австралии открыл галактику Центавр A.
+e|1882|Werner Siemens tested an electric carriage with overhead wires near Berlin, the ancestor of the trolleybus.|Вернер Сименс испытал близ Берлина электрическую повозку с проводами наверху — предка троллейбуса.
+# 04-30
+b|1777|Carl Friedrich Gauss|one of the greatest mathematicians|Карл Фридрих Гаусс|один из величайших математиков
+b|1883|Jaroslav Hašek|Czech author of The Good Soldier Švejk|Ярослав Гашек|чешский писатель, автор «Швейка»
+b|1916|Claude Shannon|founder of information theory|Клод Шеннон|основатель теории информации
+e|1897|J. J. Thomson announced that he had found particles far smaller than atoms, now called electrons.|Дж. Дж. Томсон объявил, что нашёл частицы намного меньше атома. Теперь мы зовём их электронами.
+e|1993|CERN put the World Wide Web into the public domain, free for everyone.|ЦЕРН передал Всемирную паутину в общее пользование — бесплатно для всех.

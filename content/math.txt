@@ -1,0 +1,700 @@
+# 1
+In a group of 23 people, two probably share a birthday
+With just 23 people in a room, the chance that at least two were born on the same day of the year is slightly over 50 percent. With 57 people it passes 99 percent.
+It feels wrong because we tend to compare everyone with ourselves. But any pair can match, and 23 people form 253 different pairs. The result is known as the birthday paradox, though it is not a true contradiction.
+Среди 23 человек двое, скорее всего, родились в один день
+Если в комнате всего 23 человека, вероятность, что хотя бы у двоих совпадёт день рождения, чуть больше 50 процентов. Если людей 57, она превышает 99 процентов.
+Это кажется неправдой, потому что мы сравниваем всех с собой. Но совпасть может любая пара, а из 23 человек получается 253 разные пары. Результат называют парадоксом дней рождения, хотя настоящего противоречия здесь нет.
+# 2
+A shuffled deck of cards is almost certainly unique
+A 52-card deck can be arranged in 52 factorial ways, a number with 68 digits. It is vastly larger than the number of seconds since the Big Bang, which has only 18 digits.
+So when you shuffle a deck thoroughly, the order you get has almost certainly never existed before. This holds only for proper mixing: about seven riffle shuffles are needed to bring a new deck close to random.
+Порядок карт в перетасованной колоде почти наверняка уникален
+Колоду из 52 карт можно разложить 52! способами, и в этом числе 68 цифр. Это несравнимо больше, чем секунд прошло с момента Большого взрыва: в том числе всего 18 цифр.
+Поэтому после тщательной тасовки порядок карт почти наверняка никогда раньше не встречался. Но перемешивать нужно как следует: чтобы новая колода стала близка к случайной, требуется около семи тасовок врезкой.
+# 3
+There are infinities of different sizes
+In 1874 Georg Cantor proved that some infinite collections are larger than others. The whole numbers 1, 2, 3 and so on can be put in a list, but all the points on a line cannot, however cleverly you try.
+Even stranger, there are exactly as many even numbers as whole numbers, since each number can be paired with its double. Many mathematicians of the time found such ideas hard to accept.
+Бесконечности бывают разного размера
+В 1874 году Георг Кантор доказал, что одни бесконечные множества больше других. Целые числа 1, 2, 3 и так далее можно выписать по порядку, а все точки отрезка — нельзя, как ни старайся.
+Ещё удивительнее, что чётных чисел ровно столько же, сколько всех целых: каждому числу можно дать в пару удвоенное. Многим математикам того времени было трудно принять такие идеи.
+# 4
+Pi has been calculated to trillions of digits, but 40 are enough
+Computers have worked out more than a hundred trillion digits of pi. For practical purposes such precision is useless and serves mainly to test machines and methods.
+With about 40 digits you could calculate the circumference of the visible universe with an error smaller than an atom. NASA uses around 15 for navigating spacecraft.
+Число пи посчитали до триллионов знаков, хотя хватило бы сорока
+Компьютеры вычислили больше ста триллионов знаков числа пи. Практической пользы в такой точности нет: на ней в основном проверяют машины и методы.
+Примерно сорока знаков достаточно, чтобы вычислить длину окружности видимой Вселенной с ошибкой меньше атома. НАСА для навигации космических аппаратов обходится пятнадцатью.
+# 5
+Zero took a long time to be accepted as a number
+Babylonian scribes left a gap or a mark for an empty place, but they did not treat it as a number. In India in 628 Brahmagupta wrote down rules for adding, subtracting and multiplying with zero.
+Zero reached Europe through Arabic mathematics around the twelfth century. The words zero and cipher both go back to the Arabic sifr, meaning empty.
+Ноль далеко не сразу признали числом
+Вавилонские писцы оставляли на пустом месте пробел или значок, но числом его не считали. В Индии в 628 году Брахмагупта записал правила сложения, вычитания и умножения с нулём.
+В Европу ноль пришёл через арабскую математику примерно в XII веке. И английское zero, и слово «цифра» восходят к арабскому «сифр» — «пустой».
+# 6
+Folding a sheet of paper 42 times would reach the Moon
+Each fold doubles the thickness. A sheet a tenth of a millimetre thick would be about 100 metres high after 20 folds and over 400,000 kilometres after 42, farther than the Moon.
+In practice paper soon refuses to bend. In 2002 the American schoolgirl Britney Gallivan worked out a formula for the limit and folded a very long strip of tissue paper 12 times.
+Сложенный 42 раза лист бумаги достал бы до Луны
+Каждое сложение удваивает толщину. Лист в одну десятую миллиметра после 20 сложений был бы высотой около 100 метров, а после 42 — больше 400 000 километров, дальше Луны.
+На деле бумага очень скоро перестаёт гнуться. В 2002 году американская школьница Бритни Галливан вывела формулу предела и сложила длиннющую полосу туалетной бумаги 12 раз.
+# 7
+A chessboard could swallow all the wheat in the world
+In an old legend, the inventor of chess asks for one grain on the first square, two on the second, four on the third, doubling each time. The ruler laughs at such a modest wish.
+The 64 squares would need more than 18 quintillion grains, over a trillion tonnes. That is well over a thousand times the wheat the world harvests in a year.
+На шахматной доске не хватило бы места всей пшенице мира
+В старой легенде изобретатель шахмат просит одно зерно за первую клетку, два за вторую, четыре за третью и так далее, каждый раз вдвое больше. Правитель смеётся над такой скромной просьбой.
+На 64 клетки понадобилось бы больше 18 квинтиллионов зёрен, то есть свыше триллиона тонн. Это более чем в тысячу раз больше, чем весь мир собирает пшеницы за год.
+# 8
+In a game show, switching doors doubles your chances
+A prize is behind one of three doors. You choose one, and the host, who knows where the prize is, opens another with nothing behind it. Should you change your choice? Yes: switching wins two times out of three.
+Your first guess is wrong two thirds of the time, and in all those cases the host has shown you where the prize is. When Marilyn vos Savant published this in 1990, thousands of readers wrote to say she was mistaken.
+В телеигре смена двери удваивает шансы
+За одной из трёх дверей приз. Вы выбираете дверь, а ведущий, который знает, где приз, открывает другую, пустую. Стоит ли менять выбор? Да: сменив дверь, вы выиграете в двух случаях из трёх.
+Первая догадка неверна в двух третях случаев, и каждый раз ведущий, по сути, показывает, где приз. Когда в 1990 году это опубликовала Мэрилин вос Савант, тысячи читателей написали, что она ошиблась.
+# 9
+Four colours are enough for any flat map
+However complicated a map is, four colours are enough to paint it so that no neighbouring countries share a colour. A student, Francis Guthrie, noticed this in 1852 while colouring the counties of England.
+Proving it took until 1976. Kenneth Appel and Wolfgang Haken used a computer to check almost two thousand cases, and it was the first famous theorem proved with a machine.
+Для любой плоской карты хватает четырёх красок
+Какой бы сложной ни была карта, четырёх красок достаточно, чтобы соседние страны не совпадали по цвету. В 1852 году это заметил студент Фрэнсис Гутри, раскрашивая графства Англии.
+Доказать это удалось только в 1976 году. Кеннет Аппель и Вольфганг Хакен проверили на компьютере почти две тысячи случаев, и это была первая знаменитая теорема, доказанная с помощью машины.
+# 10
+A strip of paper can have only one side
+Take a strip, give it half a twist and glue the ends. Draw a line along the middle without lifting the pencil, and you return to the start having covered what used to be both sides.
+Cut along that line, and instead of two rings you get one long one. August Möbius and Johann Listing described this strip independently in 1858.
+У полоски бумаги может быть только одна сторона
+Возьмите полоску, перекрутите её на пол-оборота и склейте концы. Проведите линию посередине, не отрывая карандаша, и вы вернётесь к началу, пройдя по обеим бывшим сторонам.
+Разрежьте вдоль этой линии, и вместо двух колец выйдет одно длинное. Эту ленту независимо описали в 1858 году Август Мёбиус и Иоганн Листинг.
+# 11
+Seven bridges started a new branch of mathematics
+The people of Königsberg wondered whether one could walk across all seven of their bridges without crossing any of them twice. In 1736 Leonhard Euler proved it was impossible.
+Only the number of bridges at each piece of land mattered, not distances or shapes. This idea became graph theory, which now helps to plan routes and describe social networks.
+Семь мостов положили начало новому разделу математики
+Жители Кёнигсберга гадали, можно ли обойти все семь городских мостов, не проходя ни по одному дважды. В 1736 году Леонард Эйлер доказал, что нельзя.
+Важны были не расстояния и формы, а только число мостов у каждого участка суши. Из этой мысли выросла теория графов, которая сегодня помогает прокладывать маршруты и описывать социальные сети.
+# 12
+Euler went on working after losing his sight
+Leonhard Euler was one of the most productive mathematicians ever; his collected works fill more than 80 volumes. By 1771 he was almost completely blind.
+He carried on by dictating and calculating in his head, and in 1775 he produced on average about one paper a week. The letter e for a famous constant, i for the imaginary unit and the notation f(x) all come from him.
+Эйлер продолжал работать, потеряв зрение
+Леонард Эйлер — один из самых плодовитых математиков в истории: собрание его трудов занимает больше 80 томов. К 1771 году он почти полностью ослеп.
+Он продолжал, диктуя и считая в уме, и в 1775 году выпускал в среднем примерно по статье в неделю. От него пошли обозначения e для знаменитой постоянной, i для мнимой единицы и запись f(x).
+# 13
+A schoolboy found the sum of 1 to 100 in moments
+A story about Carl Friedrich Gauss says that his teacher told the class to add all the numbers from 1 to 100, hoping for some quiet. Young Gauss gave the answer, 5050, almost at once.
+The trick is to pair the numbers: 1 with 100, 2 with 99 and so on, making 50 pairs of 101. The details of the story vary, since it was written down only after his death.
+Школьник мгновенно сложил числа от 1 до 100
+Рассказывают, что учитель Карла Фридриха Гаусса велел классу сложить все числа от 1 до 100, надеясь на тишину. Юный Гаусс почти сразу назвал ответ: 5050.
+Секрет в том, чтобы сложить числа парами: 1 и 100, 2 и 99 и так далее, всего 50 пар по 101. Подробности разнятся: историю записали уже после его смерти.
+# 14
+Prime numbers never run out
+A prime can be divided only by 1 and itself, like 2, 3, 5, 7 and 11. They become rarer as numbers grow, but there is no last one.
+Euclid proved it about 2,300 years ago. Multiply any list of primes together and add 1: the result cannot be divided by any of them, so there must be a prime that the list had missed.
+Простые числа никогда не кончаются
+Простое число делится только на 1 и на себя, как 2, 3, 5, 7 или 11. Чем дальше, тем реже они встречаются, но последнего среди них нет.
+Евклид доказал это около 2300 лет назад. Перемножьте любой список простых чисел и прибавьте 1: результат не делится ни на одно из них, значит, какое-то простое в список не попало.
+# 15
+Your online payments rely on primes being hard to find again
+Multiplying two huge primes is easy for a computer. Going back, and finding the two primes when only the product is known, would take ordinary computers longer than the age of the universe if the numbers are big enough.
+The RSA method, published in 1977, uses this difference to protect messages. Anyone can lock a message with the public product, but only the owner of the primes can open it.
+Платежи в интернете защищает то, что простые множители трудно найти
+Перемножить два огромных простых числа для компьютера легко. А вот найти их, зная только произведение, обычный компьютер не успел бы и за время жизни Вселенной, если числа достаточно велики.
+На этой разнице построен метод RSA, опубликованный в 1977 году. Запереть сообщение открытым произведением может кто угодно, а открыть — лишь тот, кто знает сами простые числа.
+# 16
+Cicadas may use prime numbers to survive
+Some North American cicadas spend 13 or 17 years underground and then come out all at once in vast numbers. Both 13 and 17 are prime.
+One explanation is that a prime cycle rarely coincides with the shorter cycles of predators, or with those of other broods. It is a hypothesis, but calculations show that it could work.
+Возможно, цикадам помогают выживать простые числа
+Некоторые североамериканские цикады проводят под землёй 13 или 17 лет, а затем все разом выходят наружу в огромном количестве. И 13, и 17 — простые числа.
+По одной из версий, такой цикл редко совпадает с более короткими циклами хищников или других выводков. Это гипотеза, но расчёты показывают, что она вполне правдоподобна.
+# 17
+Bees build with hexagons because they save wax
+Only three regular shapes tile a flat surface without gaps: triangles, squares and hexagons. Of these, hexagons enclose the same area with the shortest walls.
+That this is the best of all possible ways to divide a plane into equal areas was suspected in ancient times. Thomas Hales proved it only in 1999.
+Пчёлы строят шестиугольники, потому что так нужно меньше воска
+Без просветов плоскость можно выложить только тремя правильными фигурами: треугольниками, квадратами и шестиугольниками. У шестиугольников при той же площади самые короткие стенки.
+О том, что это лучший из всех способов разделить плоскость на равные части, догадывались ещё в древности. Доказал это Томас Хейлс только в 1999 году.
+# 18
+It took almost 400 years to prove how best to stack oranges
+In 1611 Johannes Kepler suggested that spheres cannot be packed more tightly than greengrocers stack oranges, in a pyramid. It fills about 74 percent of the space.
+Thomas Hales announced a proof in 1998, relying on heavy computer calculations. Reviewers were only 99 percent sure of it, so he led a project that checked every step by machine, finished in 2014.
+Почти 400 лет доказывали, как лучше всего складывать апельсины
+В 1611 году Иоганн Кеплер предположил, что шары нельзя уложить плотнее, чем продавцы складывают апельсины, — пирамидой. Такая укладка заполняет около 74 процентов пространства.
+Томас Хейлс объявил о доказательстве в 1998 году, опираясь на огромные компьютерные расчёты. Рецензенты были уверены в нём лишь на 99 процентов, и он возглавил проект по машинной проверке каждого шага, завершённый в 2014-м.
+# 19
+A note in a margin puzzled mathematicians for 358 years
+Around 1637 Pierre de Fermat wrote in a book that no positive whole numbers satisfy aⁿ + bⁿ = cⁿ when n is greater than 2. He added that he had a marvellous proof, but the margin was too small for it.
+Andrew Wiles first read about the problem as a boy of ten. He worked on it in secret for more than six years, and his complete proof was published in 1995.
+Заметка на полях 358 лет не давала покоя математикам
+Около 1637 года Пьер Ферма записал на полях книги, что никакие натуральные числа не удовлетворяют равенству aⁿ + bⁿ = cⁿ при n больше 2. Он добавил, что нашёл чудесное доказательство, но поля для него слишком узки.
+Эндрю Уайлс прочёл об этой задаче десятилетним мальчиком. Больше шести лет он втайне работал над ней, а полное доказательство вышло в 1995 году.
+# 20
+A mathematician turned down a million dollars
+In 2002 and 2003 Grigori Perelman of St Petersburg posted papers online that proved the Poincaré conjecture, a question about the shape of three-dimensional spaces that had been open for about a century.
+He declined the Fields Medal in 2006 and the million-dollar Millennium Prize in 2010. He said that Richard Hamilton's contribution was no smaller than his own.
+Математик отказался от миллиона долларов
+В 2002 и 2003 годах петербуржец Григорий Перельман выложил в интернет статьи с доказательством гипотезы Пуанкаре — вопроса о форме трёхмерных пространств, который оставался открытым около столетия.
+Он отказался и от Филдсовской премии в 2006 году, и от миллиона долларов премии тысячелетия в 2010-м. По его словам, вклад Ричарда Гамильтона был ничуть не меньше.
+# 21
+There is no Nobel Prize in mathematics
+Alfred Nobel's will of 1895 named physics, chemistry, medicine, literature and peace. A popular tale says he left out mathematics because of a rival in love, but there is no evidence for it.
+The best known awards for mathematicians are the Fields Medal, given every four years to people no older than 40, and the Abel Prize, awarded annually since 2003.
+Нобелевской премии по математике не существует
+В завещании Альфреда Нобеля 1895 года названы физика, химия, медицина, литература и мир. Популярная байка объясняет отсутствие математики любовным соперничеством, но доказательств этому нет.
+Самые известные награды математиков — Филдсовская премия, которую раз в четыре года вручают людям не старше 40 лет, и Абелевская, присуждаемая ежегодно с 2003 года.
+# 22
+Numbers in the real world start with 1 surprisingly often
+In lists of river lengths, city populations or electricity bills, about 30 percent of the numbers begin with 1, and fewer than 5 percent with 9. This is known as Benford's law.
+Simon Newcomb noticed it in 1881 because the first pages of books of logarithms were the most worn. Auditors use the law today, since invented figures often fail to follow it.
+Числа из реальной жизни удивительно часто начинаются с единицы
+В списках длин рек, населения городов или счетов за электричество около 30 процентов чисел начинаются с 1 и меньше 5 процентов — с 9. Это закон Бенфорда.
+В 1881 году его заметил Саймон Ньюком: в книгах с таблицами логарифмов сильнее всего были затрёпаны первые страницы. Сегодня законом пользуются аудиторы, ведь выдуманные цифры часто ему не подчиняются.
+# 23
+The coastline of a country has no exact length
+Measure a coast with a long ruler, and you skip over the small bays. Take a shorter one, and it follows more of the bends, so the result grows. The finer the measurement, the longer the coast.
+Lewis Fry Richardson noticed this when he found that sources gave different lengths for the same borders. Benoit Mandelbrot developed the idea into the geometry of fractals.
+У береговой линии нет точной длины
+Измеряя берег длинной линейкой, вы перескакиваете через мелкие бухты. Линейка покороче повторит больше изгибов, и результат вырастет. Чем точнее измерение, тем длиннее берег.
+Льюис Фрай Ричардсон заметил это, обнаружив, что источники приводят разную длину одних и тех же границ. Бенуа Мандельброт развил эту мысль в геометрию фракталов.
+# 24
+A shape can have a finite area and an endless edge
+Start with a triangle and add a smaller triangle to the middle of each side. Repeat this for ever, and you get the Koch snowflake, described by Helge von Koch in 1904.
+Each step makes the outline a third longer, so its length grows without limit. Yet the whole figure always fits inside a small circle.
+Бывает фигура с конечной площадью и бесконечной границей
+Возьмите треугольник и добавьте к середине каждой стороны треугольник поменьше. Повторяйте это без конца — получится снежинка Коха, описанная Хельге фон Кохом в 1904 году.
+Каждый шаг удлиняет границу на треть, поэтому её длина растёт неограниченно. При этом вся фигура всегда помещается внутри небольшого круга.
+# 25
+The Fibonacci numbers came from a puzzle about rabbits
+In 1202 Leonardo of Pisa, later called Fibonacci, asked how many pairs of rabbits there would be if each pair produced another every month. The answer grows as 1, 1, 2, 3, 5, 8, 13, each number being the sum of the two before it.
+Scholars in India had described the same sequence centuries earlier while studying the rhythms of poetry. Fibonacci's book mattered even more for spreading Hindu-Arabic numerals in Europe.
+Числа Фибоначчи появились из задачи о кроликах
+В 1202 году Леонардо Пизанский, позже прозванный Фибоначчи, спросил, сколько будет пар кроликов, если каждая ежемесячно даёт ещё одну. Ответ растёт так: 1, 1, 2, 3, 5, 8, 13, и каждое число равно сумме двух предыдущих.
+Индийские учёные описали ту же последовательность на века раньше, изучая ритмы стихов. А книга Фибоначчи ещё важнее тем, что познакомила Европу с индо-арабскими цифрами.
+# 26
+Sunflower seeds follow Fibonacci numbers
+Count the spirals of seeds in a sunflower head in one direction and then in the other. Very often you get two neighbouring Fibonacci numbers, such as 34 and 55.
+Each new seed appears at an angle of about 137.5 degrees from the last, which packs them evenly without gaps. Pine cones and pineapples show similar spirals.
+Семечки подсолнуха подчиняются числам Фибоначчи
+Посчитайте спирали семечек в корзинке подсолнуха сначала в одну сторону, потом в другую. Очень часто выйдут два соседних числа Фибоначчи, например 34 и 55.
+Каждое новое семечко появляется под углом около 137,5 градуса к предыдущему, и они ложатся ровно, без пустот. Похожие спирали видны на шишках и ананасах.
+# 27
+The golden ratio is not hidden in every masterpiece
+The number 1.618 has fascinated people since Euclid, and it does turn up in geometry and in some plants. But many popular claims about it are weak.
+There is no good evidence that the builders of the Parthenon used it, and the nautilus shell usually follows a different spiral. Measure any complex object in enough places, and something close to 1.6 is bound to appear.
+Золотое сечение спрятано вовсе не в каждом шедевре
+Число 1,618 занимает людей со времён Евклида, и оно действительно встречается в геометрии и у некоторых растений. Но многие популярные утверждения о нём слабо обоснованы.
+Нет надёжных свидетельств, что им пользовались строители Парфенона, а раковина наутилуса обычно закручена по другой спирали. Измерьте сложный предмет в достаточном числе мест, и что-нибудь близкое к 1,6 непременно найдётся.
+# 28
+Pythagoras' theorem was known long before Pythagoras
+A Babylonian clay tablet called Plimpton 322, from around 1800 BC, lists sets of whole numbers that fit the rule for right-angled triangles. That is over a thousand years before Pythagoras.
+Hundreds of different proofs of the theorem exist. One was published in 1876 by James Garfield, who later became president of the United States.
+Теорему Пифагора знали задолго до Пифагора
+На вавилонской глиняной табличке Плимптон 322, сделанной около 1800 года до нашей эры, перечислены наборы целых чисел, подходящих под правило прямоугольного треугольника. Это больше чем за тысячу лет до Пифагора.
+Доказательств теоремы существуют сотни. Одно опубликовал в 1876 году Джеймс Гарфилд, позднее ставший президентом США.
+# 29
+Eratosthenes measured the Earth with a shadow
+In the third century BC the librarian of Alexandria knew that at noon on midsummer day the Sun shone straight down wells in Syene, in the south of Egypt. In Alexandria a pillar cast a shadow of about 7 degrees at the same time.
+That is one fiftieth of a circle, so the Earth's circumference had to be fifty times the distance between the cities. His result was close to the truth, though the exact length of his unit is uncertain.
+Эратосфен измерил Землю с помощью тени
+В III веке до нашей эры хранитель Александрийской библиотеки знал, что в полдень летнего солнцестояния солнце в Сиене, на юге Египта, светит прямо в колодцы. В Александрии столб в это же время отбрасывал тень под углом около 7 градусов.
+Это одна пятидесятая круга, значит, окружность Земли в пятьдесят раз больше расстояния между городами. Результат был близок к истине, хотя точная длина его единицы измерения неизвестна.
+# 30
+A minute has 60 seconds because of the Babylonians
+The people of ancient Mesopotamia counted in sixties. The number 60 is convenient, because it divides evenly by 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30.
+Greek astronomers took over the system for dividing angles, and it later passed to hours. That is why a circle still has 360 degrees and an hour 60 minutes.
+В минуте 60 секунд благодаря вавилонянам
+Жители древней Месопотамии считали шестидесятками. Число 60 удобно: оно делится нацело на 2, 3, 4, 5, 6, 10, 12, 15, 20 и 30.
+Греческие астрономы переняли эту систему для деления углов, а позже она перешла и на часы. Поэтому в круге до сих пор 360 градусов, а в часе 60 минут.
+# 31
+The equals sign was invented to save repeating words
+In 1557 the Welsh mathematician Robert Recorde drew two parallel lines of the same length to avoid writing out the words is equal to again and again. He explained that no two things could be more equal.
+His lines were much longer than ours. The sign took more than a century to win over its rivals across Europe.
+Знак равенства придумал человек, уставший повторяться
+В 1557 году валлийский математик Роберт Рекорд начертил две параллельные линии одинаковой длины, чтобы не писать без конца слово «равняется». Он объяснил, что ничто не может быть более равным, чем они.
+Его линии были гораздо длиннее наших. Чтобы вытеснить другие обозначения по всей Европе, знаку понадобилось больше столетия.
+# 32
+Negative numbers once seemed absurd
+What could it mean to have less than nothing? Chinese mathematicians used red and black counting rods for positive and negative amounts two thousand years ago, and in India they were explained as fortunes and debts.
+In Europe many scholars refused to accept them as real numbers even in the eighteenth century. Thermometers and bank accounts have since made them familiar to everybody.
+Отрицательные числа когда-то казались нелепостью
+Как может быть меньше, чем ничего? Китайские математики ещё две тысячи лет назад выкладывали положительные и отрицательные величины красными и чёрными палочками, а в Индии их объясняли как имущество и долги.
+В Европе многие учёные даже в XVIII веке не признавали их настоящими числами. С тех пор благодаря термометрам и банковским счетам к ним привыкли все.
+# 33
+An imaginary number is essential to real technology
+No ordinary number gives minus one when multiplied by itself, so in the sixteenth century mathematicians introduced a new one, now called i. René Descartes gave such numbers the mocking name imaginary.
+The name stuck, but they turned out to be extremely practical. Engineers use them every day to calculate alternating current, radio signals and vibrations, and quantum mechanics is written with them.
+Мнимые числа нужны для вполне реальной техники
+Ни одно обычное число, умноженное само на себя, не даёт минус единицу, поэтому в XVI веке математики ввели новое, которое теперь обозначают i. Рене Декарт насмешливо назвал такие числа воображаемыми.
+Название прижилось, но числа оказались на редкость практичными. Инженеры каждый день рассчитывают с их помощью переменный ток, радиосигналы и колебания, и на них же записана квантовая механика.
+# 34
+Descartes joined algebra and geometry with two lines
+In 1637 René Descartes showed that a point on a plane can be described by two numbers. After that a curve could be written as an equation, and an equation could be drawn.
+There is a story that he had the idea while watching a fly on the ceiling, but it is probably an invention. Maps, computer graphics and every graph in the news go back to this idea.
+Декарт соединил алгебру и геометрию двумя линиями
+В 1637 году Рене Декарт показал, что точку на плоскости можно описать двумя числами. После этого кривую стало можно записать уравнением, а уравнение — нарисовать.
+Рассказывают, что мысль пришла ему, когда он следил за мухой на потолке, но это, скорее всего, выдумка. К этой идее восходят карты, компьютерная графика и любой график в новостях.
+# 35
+Newton and Leibniz both invented calculus
+Isaac Newton worked out his methods in the 1660s but did not publish them for decades. Gottfried Leibniz reached the same ideas on his own in the 1670s and published first, in 1684.
+A bitter quarrel over who had copied whom went on for years. Historians now agree that they worked independently, and the signs we use today come from Leibniz.
+Математический анализ изобрели и Ньютон, и Лейбниц
+Исаак Ньютон разработал свои методы в 1660-х годах, но десятилетиями их не публиковал. Готфрид Лейбниц пришёл к тем же идеям сам в 1670-х и напечатал их первым, в 1684 году.
+Ожесточённый спор о том, кто у кого списал, тянулся годами. Сейчас историки согласны, что работали они независимо, а обозначения, которыми мы пользуемся, придумал Лейбниц.
+# 36
+Probability theory grew out of a gambling problem
+In 1654 a keen gambler, the Chevalier de Méré, asked Blaise Pascal how to divide the stakes fairly if a game is broken off early. Pascal discussed it in letters with Pierre de Fermat.
+Together they worked out how to count all the possible endings. From those letters came a science that insurance, medicine and weather forecasts depend on today.
+Теория вероятностей выросла из задачи об азартной игре
+В 1654 году заядлый игрок шевалье де Мере спросил Блеза Паскаля, как честно разделить ставку, если игру прервали. Паскаль обсуждал задачу в письмах с Пьером Ферма.
+Вместе они придумали, как пересчитать все возможные окончания игры. Из этих писем родилась наука, на которой сегодня держатся страхование, медицина и прогнозы погоды.
+# 37
+A coin has no memory
+After ten heads in a row it feels as though tails must be due. But the chance on the next throw is still one half, because the coin does not know what happened before.
+This mistake is called the gambler's fallacy. In 1913 at a casino in Monte Carlo, black came up 26 times running at roulette, and players lost fortunes betting that red simply had to follow.
+У монеты нет памяти
+После десяти орлов подряд кажется, что теперь-то уж должна выпасть решка. Но вероятность в следующем броске по-прежнему одна вторая: монета не знает, что было раньше.
+Эту ошибку называют ошибкой игрока. В 1913 году в казино Монте-Карло на рулетке 26 раз подряд выпало чёрное, и игроки теряли состояния, ставя на красное, которое якобы обязано было выпасть.
+# 38
+A positive test does not always mean you are probably ill
+Imagine a disease that affects one person in a thousand and a test that is 99 percent accurate. Among 1,000 people it finds the one who is ill, but it also wrongly flags about ten healthy ones.
+So a person with a positive result has only about a 9 percent chance of being ill. This follows from a theorem by Thomas Bayes, and it is why doctors repeat tests.
+Положительный тест ещё не значит, что вы, скорее всего, больны
+Представьте болезнь, которая встречается у одного человека из тысячи, и тест с точностью 99 процентов. Из 1000 человек он найдёт одного больного, но по ошибке отметит и около десяти здоровых.
+Значит, человек с положительным результатом болен с вероятностью всего около 9 процентов. Это следует из теоремы Томаса Байеса, поэтому врачи и назначают повторные анализы.
+# 39
+The average can describe nobody at all
+In the late 1940s the United States Air Force measured more than 4,000 pilots to design a cockpit for the average man. The researcher Gilbert Daniels checked how many were close to average in ten measurements at once.
+Not a single one was. The conclusion was that seats and controls must be adjustable, and that idea later came to ordinary cars.
+Среднее может не подходить вообще никому
+В конце 1940-х годов в ВВС США измерили больше 4000 лётчиков, чтобы спроектировать кабину под среднего человека. Исследователь Гилберт Дэниелс проверил, сколько из них близки к среднему сразу по десяти меркам.
+Не нашлось ни одного. Вывод был таким: сиденья и рычаги должны регулироваться. Позже эта идея пришла и в обычные автомобили.
+# 40
+Your friends probably have more friends than you do
+Compare the number of your friends with the average number your friends have, and most people come out behind. The sociologist Scott Feld explained this in 1991.
+Sociable people appear in many circles of friends, so they are counted more often. The same effect is used to spot epidemics early, by watching the friends of randomly chosen people.
+У ваших друзей, скорее всего, больше друзей, чем у вас
+Сравните число своих друзей со средним числом друзей у ваших друзей, и большинство окажется в проигрыше. В 1991 году это объяснил социолог Скотт Фелд.
+Общительные люди входят во множество компаний, поэтому их считают чаще. Этим пользуются, чтобы раньше замечать эпидемии: наблюдают за друзьями случайно выбранных людей.
+# 41
+Two people in Moscow or London certainly have the same number of hairs
+Nobody has more than a few hundred thousand hairs on their head, yet such a city has many millions of people. If everyone had a different number, there would not be enough numbers to go round.
+Mathematicians call this the pigeonhole principle: put more pigeons than boxes into boxes, and some box holds at least two. This obvious idea helps to prove quite difficult theorems.
+В Москве наверняка есть два человека с одинаковым числом волос
+На голове не бывает больше нескольких сотен тысяч волос, а людей в таком городе многие миллионы. Если бы у всех было разное количество, чисел просто не хватило бы.
+Математики называют это принципом Дирихле, или принципом ящиков: если кроликов больше, чем клеток, в какой-то клетке сидят хотя бы двое. Эта очевидная мысль помогает доказывать весьма трудные теоремы.
+# 42
+Manhole covers are round for a mathematical reason
+A round cover cannot fall into its own hole, however you turn it, because a circle has the same width in every direction. A square one could slip through along the diagonal.
+Circles are not the only such shapes. The Reuleaux triangle, with three bulging sides, also has a constant width, and a drill based on it can make nearly square holes.
+Крышки люков круглые по математической причине
+Круглая крышка не провалится в свой люк, как её ни поверни: ширина круга одинакова во всех направлениях. Квадратная могла бы проскочить по диагонали.
+Круг — не единственная такая фигура. Постоянная ширина и у треугольника Рёло с тремя выпуклыми сторонами, а сверло на его основе делает почти квадратные отверстия.
+# 43
+Sudoku puzzles need at least 17 clues
+A proper sudoku has exactly one solution. Puzzles with 17 starting numbers were well known, but nobody could tell whether 16 might ever be enough.
+In 2012 Gary McGuire's team in Dublin showed by a huge computer search that it is not. The number of possible filled grids is about 6.7 sextillion, though many are variations of each other.
+В судоку должно быть не меньше 17 подсказок
+У правильного судоку ровно одно решение. Задачи с 17 исходными цифрами были давно известны, но никто не знал, может ли хватить шестнадцати.
+В 2012 году группа Гэри Макгуайра из Дублина огромным компьютерным перебором показала, что не может. Всего заполненных таблиц около 6,7 секстиллиона, хотя многие из них — варианты друг друга.
+# 44
+Any Rubik's Cube can be solved in 20 moves or fewer
+The cube has more than 43 quintillion positions. In 2010 researchers, using computers lent by Google, proved that none of them needs more than 20 turns of a face.
+The number became known as God's number. Ernő Rubik, a Hungarian teacher of architecture, made the first cube in 1974 and needed about a month to solve it himself.
+Любой кубик Рубика можно собрать не больше чем за 20 ходов
+У кубика больше 43 квинтиллионов положений. В 2010 году исследователи с помощью компьютеров, предоставленных Google, доказали, что ни одно не требует больше 20 поворотов граней.
+Это число прозвали числом Бога. Эрнё Рубик, венгерский преподаватель архитектуры, сделал первый кубик в 1974 году, и на сборку у него самого ушло около месяца.
+# 45
+There are more possible chess games than atoms in the universe
+In 1950 Claude Shannon estimated the number of possible chess games at around 1 followed by 120 zeros. The visible universe contains something like 1 followed by 80 zeros of atoms.
+That is why no computer can solve chess by simply trying everything. After only three moves by each side there are already about 119 million ways a game can have gone.
+Возможных шахматных партий больше, чем атомов во Вселенной
+В 1950 году Клод Шеннон оценил число возможных шахматных партий примерно как единицу со 120 нулями. Атомов в видимой Вселенной — около единицы с 80 нулями.
+Поэтому ни один компьютер не может решить шахматы простым перебором. Уже после трёх ходов каждой стороны партия могла пойти примерно 119 миллионами способов.
+# 46
+Tic-tac-toe always ends in a draw if both sides play well
+The game is so small that all its possibilities can be examined. There are 255,168 different games in all, and with careful play neither side can force a win.
+Games of this kind are called solved. In 2007, after 18 years of computing, the same was shown for draughts on an 8 by 8 board: perfect play leads to a draw.
+Крестики-нолики всегда заканчиваются вничью, если оба играют хорошо
+Игра так мала, что все варианты можно перебрать. Всего возможно 255 168 разных партий, и при внимательной игре никто не может добиться победы.
+Такие игры называют решёнными. В 2007 году, после 18 лет вычислений, то же самое показали для английских шашек на доске 8 на 8: идеальная игра приводит к ничьей.
+# 47
+Sharing a cake fairly among three people is a hard problem
+Two people can share a cake simply: one cuts, the other chooses. For three or more, the task is much harder if each values the icing and the fruit differently and nobody may envy another's piece.
+A solution for three was found around 1960. A method that always works for any number of people was published only in 2016, and in the worst case it needs an astronomical number of cuts.
+Честно разделить торт между тремя людьми — непростая задача
+Двоим поделить торт легко: один режет, другой выбирает. Для троих и больше всё куда труднее, если каждый по-своему ценит крем и фрукты и никто не должен завидовать чужому куску.
+Решение для троих нашли около 1960 года. Способ, который всегда годится для любого числа людей, опубликовали только в 2016-м, и в худшем случае он требует астрономического числа разрезов.
+# 48
+Logarithms saved astronomers years of work
+John Napier in Scotland published the first tables of logarithms in 1614, after about twenty years of calculations. The Swiss clockmaker Jost Bürgi had worked out something similar on his own but published later.
+Logarithms turn multiplication into addition, which saved astronomers an enormous amount of time. Pierre-Simon Laplace said that they had doubled the life of astronomers.
+Логарифмы избавили астрономов от лет вычислений
+Шотландец Джон Непер опубликовал первые таблицы логарифмов в 1614 году, потратив на расчёты около двадцати лет. Швейцарский часовщик Йост Бюрги независимо придумал нечто похожее, но напечатал позже.
+Логарифмы превращают умножение в сложение, и это сберегло астрономам огромное количество времени. Пьер-Симон Лаплас говорил, что они удвоили астрономам жизнь.
+# 49
+The Moon landing engineers still used slide rules
+A slide rule multiplies numbers by sliding one logarithmic scale along another. William Oughtred invented it in the 1620s, and for about 350 years it was the engineer's main tool.
+Slide rules were carried on some Apollo flights as a backup. Pocket electronic calculators appeared in the early 1970s and made them obsolete within a few years.
+Инженеры лунной программы ещё пользовались логарифмической линейкой
+Логарифмическая линейка умножает числа, сдвигая одну шкалу вдоль другой. Уильям Отред изобрёл её в 1620-х годах, и около 350 лет она была главным инструментом инженера.
+На некоторые полёты «Аполлонов» такие линейки брали как запасное средство. Карманные электронные калькуляторы появились в начале 1970-х и вытеснили их за несколько лет.
+# 50
+Ada Lovelace published a program for a computer that did not exist
+In 1843 Ada Lovelace translated an article on Charles Babbage's planned Analytical Engine and added notes longer than the article itself. One of them described step by step how the machine could calculate Bernoulli numbers.
+The engine was never built. Lovelace also saw that such a machine could handle not only numbers but anything expressed in symbols, even music.
+Ада Лавлейс опубликовала программу для компьютера, которого не было
+В 1843 году Ада Лавлейс перевела статью о задуманной Чарльзом Бэббиджем аналитической машине и добавила примечания длиннее самой статьи. Одно из них шаг за шагом описывало, как машина могла бы вычислить числа Бернулли.
+Машину так и не построили. Лавлейс поняла и другое: такое устройство могло бы работать не только с числами, но со всем, что можно записать символами, даже с музыкой.
+# 51
+Some true statements can never be proved
+In 1931 Kurt Gödel, aged 25, showed that any consistent system of rules rich enough for arithmetic contains true statements which cannot be proved within that system.
+This ended the hope of finding one complete set of rules for all of mathematics. Gödel built his proof from a sentence that says, in effect, this statement has no proof.
+Некоторые истины невозможно доказать
+В 1931 году 25-летний Курт Гёдель показал: в любой непротиворечивой системе правил, достаточно богатой для арифметики, есть верные утверждения, которые внутри неё доказать нельзя.
+Так рухнула надежда найти один полный набор правил для всей математики. Доказательство Гёделя построено на фразе, которая, по сути, говорит о себе: у этого утверждения нет доказательства.
+# 52
+The barber who shaves everyone is a serious paradox
+A village barber shaves all those men, and only those, who do not shave themselves. Does he shave himself? If he does, he should not, and if he does not, he must.
+Bertrand Russell found a similar contradiction in the theory of sets in 1901. It shook the foundations of mathematics, and the rules had to be rewritten more carefully.
+Парадокс брадобрея — серьёзная математическая проблема
+Деревенский брадобрей бреет всех тех и только тех, кто не бреется сам. Бреет ли он себя? Если да, то не должен, а если нет, то обязан.
+Похожее противоречие Бертран Рассел обнаружил в теории множеств в 1901 году. Оно пошатнуло основания математики, и правила пришлось переписать аккуратнее.
+# 53
+Achilles does catch the tortoise
+Zeno argued that a fast runner can never overtake a slow one with a head start. While Achilles reaches the place where the tortoise was, it has moved on a little, and so on without end.
+The answer is that infinitely many steps can add up to a finite amount. A half plus a quarter plus an eighth and so on gives exactly one, so the endless chase takes a limited time.
+Ахиллес всё-таки догонит черепаху
+Зенон рассуждал так: быстрый бегун никогда не обгонит медленного, если у того есть фора. Пока Ахиллес добежит до места, где была черепаха, она отползёт чуть дальше, и так без конца.
+Разгадка в том, что бесконечное число шагов может дать конечную сумму. Половина плюс четверть, плюс восьмая и так далее — это ровно единица, поэтому и бесконечная погоня займёт ограниченное время.
+# 54
+0.999... with endless nines is exactly equal to 1
+It looks slightly smaller, but there is no room between them. One third is 0.333 repeating, and three times that is 0.999 repeating, while three thirds are plainly one.
+If the two numbers were different, some other number would have to lie between them, and none does. They are two ways of writing the same thing, like one half and two quarters.
+Число 0,999… с бесконечными девятками в точности равно 1
+Кажется, что оно чуть меньше, но между ними нет никакого зазора. Одна треть — это 0,333 и так далее, трижды столько — 0,999 и так далее, а три трети — это, очевидно, единица.
+Если бы числа отличались, между ними нашлось бы ещё какое-то, а его нет. Это две записи одного и того же, как одна вторая и две четвёртых.
+# 55
+A hotel with infinitely many rooms can always find space
+David Hilbert imagined a hotel with endless rooms, all of them occupied. A new guest arrives, and the manager asks everyone to move to the next room. Room 1 becomes free.
+Even infinitely many new guests can be placed: each person moves to the room with double their number, and all the odd rooms are emptied. It shows how differently infinity behaves.
+В отеле с бесконечным числом номеров всегда найдётся место
+Давид Гильберт придумал отель, в котором бесконечно много номеров и все они заняты. Приезжает новый гость, и управляющий просит каждого переселиться в следующий номер. Первый освобождается.
+Можно разместить даже бесконечно много новых гостей: каждый переезжает в номер, вдвое больший прежнего, и все нечётные пустеют. Так видно, насколько иначе ведёт себя бесконечность.
+# 56
+A drunken man finds his way home, but a drunken bird may be lost for ever
+Take random steps on a flat grid of streets, and sooner or later you are certain to return to where you started. George Pólya proved this in 1921.
+In three dimensions the chance of ever returning is only about 34 percent. Shizuo Kakutani summed it up with the joke about the man and the bird.
+Пьяный человек найдёт дорогу домой, а пьяная птица может потеряться навсегда
+Делая случайные шаги по плоской сетке улиц, рано или поздно вы непременно вернётесь в исходную точку. В 1921 году это доказал Дьёрдь Пойа.
+В трёх измерениях вероятность когда-нибудь вернуться лишь около 34 процентов. Сидзуо Какутани подытожил это шуткой про человека и птицу.
+# 57
+Google's name comes from a number with a hundred zeros
+In 1920 the mathematician Edward Kasner asked his nine-year-old nephew Milton Sirotta what to call 1 followed by a hundred zeros. The boy suggested googol.
+In 1997 the founders of a new search engine chose the word to hint at the amount of information on the web, spelling it in their own way. The boy also proposed the googolplex, which could never be written out in full.
+Название Google произошло от числа со ста нулями
+В 1920 году математик Эдвард Каснер спросил девятилетнего племянника Милтона Сиротту, как назвать единицу со ста нулями. Мальчик предложил слово «гугол».
+В 1997 году создатели нового поисковика выбрали его, намекая на объём информации в сети, но записали по-своему. Мальчик придумал и гуголплекс — число, которое невозможно выписать целиком.
+# 58
+Graham's number is too big for the universe to hold its digits
+This number appeared in a real proof in the 1970s, as an upper limit in a problem about cubes of many dimensions. Even if each digit took the smallest possible space, the visible universe could not contain them.
+Mathematicians write it with a special notation of arrows. Although nobody can know its first digit, the last ones are easy to work out: it ends in 7.
+Цифры числа Грэма не поместились бы во Вселенной
+Это число возникло в 1970-х годах в настоящем доказательстве как верхняя граница в задаче о многомерных кубах. Даже если бы каждая цифра занимала мельчайший возможный объём, видимая Вселенная их бы не вместила.
+Математики записывают его особыми стрелками. Первая цифра никому не известна, зато последние вычислить нетрудно: оно заканчивается на 7.
+# 59
+Number 1729 is famous because of a taxi
+G. H. Hardy visited the ill Srinivasa Ramanujan and remarked that his taxi had a rather dull number, 1729. Ramanujan replied at once that it was very interesting.
+It is the smallest number that can be written as the sum of two cubes in two different ways: 1 cubed plus 12 cubed, and 9 cubed plus 10 cubed. Such numbers are now called taxicab numbers.
+Число 1729 прославилось благодаря такси
+Годфри Харди навестил больного Сринивасу Рамануджана и заметил, что приехал на такси со скучным номером 1729. Рамануджан тут же возразил, что число очень интересное.
+Это наименьшее число, которое можно представить как сумму двух кубов двумя способами: 1 в кубе плюс 12 в кубе и 9 в кубе плюс 10 в кубе. Теперь такие числа называют числами такси.
+# 60
+A self-taught clerk from India amazed Cambridge
+In 1913 Srinivasa Ramanujan, a clerk in Madras, sent G. H. Hardy a letter with about 120 formulas. Hardy said some of them must be true, because nobody would have had the imagination to invent them.
+Ramanujan came to England in 1914 and was elected to the Royal Society in 1918. He died at 32 and left notebooks that mathematicians studied for decades.
+Клерк-самоучка из Индии поразил Кембридж
+В 1913 году Сриниваса Рамануджан, клерк из Мадраса, послал Годфри Харди письмо примерно со 120 формулами. Харди говорил, что некоторые наверняка верны: ни у кого не хватило бы воображения их выдумать.
+В 1914 году Рамануджан приехал в Англию, а в 1918-м стал членом Королевского общества. Он умер в 32 года, оставив тетради, которые математики изучали ещё десятилетиями.
+# 61
+A mathematician lived out of a suitcase and wrote 1,500 papers
+Paul Erdős had no permanent home. He travelled from one colleague to another, announced that his brain was open, and worked with his hosts on problems until it was time to move on.
+He wrote with more than 500 people. Mathematicians proudly count their Erdős number: 1 for those who published with him, 2 for those who published with one of these, and so on.
+Математик жил с одним чемоданом и написал полторы тысячи статей
+У Пала Эрдёша не было постоянного дома. Он ездил от коллеги к коллеге, объявлял, что его мозг открыт, и решал с хозяевами задачи, пока не наступала пора ехать дальше.
+Соавторов у него было больше 500. Математики с гордостью считают своё число Эрдёша: 1 у тех, кто публиковался с ним, 2 — у тех, кто публиковался с кем-то из них, и так далее.
+# 62
+Sophie Germain wrote under a man's name to be taken seriously
+As a young woman in Paris in the 1790s, Germain could not attend the new École Polytechnique. She obtained lecture notes and sent in work signed Monsieur Le Blanc.
+Joseph-Louis Lagrange was impressed and became her supporter when he learned who she was. She later wrote to Gauss under the same name and won a prize for her work on vibrating plates.
+Софи Жермен подписывалась мужским именем, чтобы её принимали всерьёз
+В Париже 1790-х годов девушка не могла учиться в новой Политехнической школе. Жермен доставала конспекты лекций и отправляла работы, подписанные «господин Леблан».
+Жозеф-Луи Лагранж был впечатлён и, узнав, кто она, стал её поддерживать. Под тем же именем она писала Гауссу, а позже получила премию за работу о колебаниях пластин.
+# 63
+A Russian mathematician became a professor in Sweden against the odds
+Sofya Kovalevskaya could not study at a university in Russia, so she entered a marriage of convenience to go abroad. In 1874 she earned a doctorate in Germany with top honours.
+In 1889 she became a full professor in Stockholm, one of the first women in Europe in modern times to hold such a post. She also wrote novels and memoirs.
+Софья Ковалевская вопреки всему стала профессором
+В российские университеты женщин не принимали, поэтому Софья Ковалевская вступила в фиктивный брак, чтобы уехать за границу. В 1874 году она с отличием получила докторскую степень в Германии.
+В 1889 году она стала полным профессором в Стокгольме, одной из первых женщин Европы нового времени на такой должности. Кроме того, она писала повести и воспоминания.
+# 64
+A student solved two unsolved problems by mistaking them for homework
+In 1939 George Dantzig arrived late to a statistics class at Berkeley and copied down two problems from the board. They seemed a bit harder than usual, but he handed in his solutions a few days later.
+They were in fact famous open questions, not homework. Dantzig went on to invent the simplex method, which is still used to plan transport and production.
+Студент решил две нерешённые задачи, приняв их за домашнее задание
+В 1939 году Джордж Данциг опоздал на занятие по статистике в Беркли и списал с доски две задачи. Они показались чуть труднее обычного, но через несколько дней он сдал решения.
+На самом деле это были известные открытые вопросы, а не домашнее задание. Позже Данциг изобрёл симплекс-метод, которым до сих пор планируют перевозки и производство.
+# 65
+The same bell curve appears in heights, errors and noise
+Add up many small, independent influences, and the total usually follows a curve shaped like a bell: most values lie near the middle, and extremes are rare. Height depends on many genes, so it behaves this way.
+Francis Galton built a board with pins to show it. Balls bounce left or right at random as they fall, and yet every time they pile up in the same neat hill.
+Один и тот же «колокол» видно в росте людей, ошибках и шуме
+Сложите много мелких независимых влияний, и сумма обычно подчинится кривой в форме колокола: большинство значений близко к середине, а крайние редки. Рост зависит от множества генов и потому ведёт себя так же.
+Фрэнсис Гальтон построил для наглядности доску со штырьками. Падая, шарики случайно отскакивают влево или вправо, но каждый раз складываются в одну и ту же ровную горку.
+# 66
+Florence Nightingale persuaded officials with diagrams
+Best known as a nurse, Florence Nightingale was also a gifted statistician. In 1858 she drew coloured circular diagrams which showed that most deaths in military hospitals came from disease, not wounds.
+The pictures convinced people whom tables of figures had not moved, and hygiene in hospitals was improved. She was the first woman elected to the Royal Statistical Society.
+Флоренс Найтингейл убеждала чиновников диаграммами
+Флоренс Найтингейл помнят как сестру милосердия, но она была и одарённым статистиком. В 1858 году она нарисовала цветные круговые диаграммы, из которых было ясно: в военных госпиталях чаще умирают от болезней, чем от ран.
+Картинки убедили тех, кого не трогали таблицы, и гигиену в больницах улучшили. Найтингейл стала первой женщиной, избранной в Королевское статистическое общество.
+# 67
+There are only five perfectly regular solids
+A regular solid has identical regular faces that meet in the same way at every corner. The cube is one. The others have 4, 8, 12 and 20 faces, and no more are possible.
+The proof stands at the end of Euclid's Elements. Plato linked the shapes with fire, earth, air, water and the cosmos, and players of board games know them as dice.
+Идеально правильных многогранников всего пять
+У правильного многогранника все грани — одинаковые правильные многоугольники, и в каждой вершине они сходятся одинаково. Один из них — куб. У остальных 4, 8, 12 и 20 граней, и других быть не может.
+Доказательство завершает «Начала» Евклида. Платон связывал эти фигуры с огнём, землёй, воздухом, водой и космосом, а любители настольных игр знают их как игральные кости.
+# 68
+Corners, edges and faces of a solid obey a simple rule
+Take a cube: it has 8 corners, 12 edges and 6 faces. Corners minus edges plus faces gives 2. Try a pyramid or any other solid without holes, and the answer is again 2.
+Leonhard Euler described this in the 1750s. For a shape with a hole, such as a ring, the result is different, and such numbers let mathematicians sort surfaces into types.
+Вершины, рёбра и грани связаны простым правилом
+Возьмите куб: у него 8 вершин, 12 рёбер и 6 граней. Вершины минус рёбра плюс грани — получится 2. Попробуйте пирамиду или любой другой многогранник без дыр, и снова выйдет 2.
+Леонард Эйлер описал это в 1750-х годах. У тела с дырой, например кольца, результат другой, и по таким числам математики делят поверхности на типы.
+# 69
+At any moment there is a place on Earth with no wind
+A theorem says that you cannot comb a hairy ball flat without leaving at least one tuft or bald spot. Hair on a sphere has nowhere to go at some point.
+Horizontal wind on the planet's surface is like such hair, so somewhere it has to be zero. A ring-shaped planet would be free of the rule, as a hairy ring can be combed smoothly.
+В любой момент на Земле есть место, где нет ветра
+Теорема утверждает: волосатый шар нельзя причесать гладко, не оставив хотя бы одного вихра или лысинки. В какой-то точке волосам на сфере просто некуда лечь.
+Горизонтальный ветер у поверхности планеты похож на такие волосы, поэтому где-то он обязательно равен нулю. Планеты-бублика это правило не коснулось бы: волосатый бублик причесать можно.
+# 70
+Stir your coffee, and some point ends up where it began
+Brouwer's fixed-point theorem says that if you gently stir a liquid without splashing, then at least one point, in an idealised cup, will be exactly where it was at the start.
+The same goes for maps. Lay a map of a country on the ground anywhere inside that country, and one point on it lies directly above the place it shows.
+Размешайте кофе, и какая-то точка окажется там же, где была
+Теорема Брауэра о неподвижной точке говорит: если плавно, без брызг размешать жидкость в идеальной чашке, хотя бы одна точка окажется ровно там, где была вначале.
+То же верно для карт. Положите карту страны на землю в любом месте этой страны, и одна точка карты придётся точно над тем местом, которое изображает.
+# 71
+Origami solves a problem that compass and ruler cannot
+Ancient Greeks asked how to divide any angle into three equal parts with only a compass and an unmarked ruler. In 1837 Pierre Wantzel proved that in general it is impossible.
+With origami, however, it can be done in a few folds. Paper folding turned out to be mathematically more powerful than the classical tools, and it is now used to design folding solar panels and medical implants.
+Оригами решает задачу, непосильную для циркуля и линейки
+Древние греки спрашивали, как разделить любой угол на три равные части одними циркулем и линейкой без делений. В 1837 году Пьер Ванцель доказал, что в общем случае это невозможно.
+А вот с помощью оригами хватает нескольких сгибов. Складывание бумаги оказалось математически сильнее классических инструментов, и теперь его используют при создании складных солнечных батарей и медицинских имплантов.
+# 72
+Nobody can square the circle, and this has been proved
+The task was to construct a square with the same area as a given circle, using only compass and ruler. People tried for more than two thousand years.
+In 1882 Ferdinand von Lindemann proved that pi is transcendental, which makes the construction impossible. The phrase squaring the circle has become a figure of speech for a hopeless task.
+Квадратура круга невозможна, и это доказано
+Требовалось с помощью циркуля и линейки построить квадрат, равный по площади данному кругу. Пытались больше двух тысяч лет.
+В 1882 году Фердинанд фон Линдеман доказал, что число пи трансцендентно, а значит, такое построение невозможно. С тех пор «квадратура круга» — ещё и образное название безнадёжной задачи.
+# 73
+A state in the USA once nearly fixed pi by law
+In 1897 a doctor in Indiana offered his state a method for squaring the circle, and a bill based on it implied wrong values for pi, such as 3.2. The lower house passed it unanimously.
+A professor of mathematics, Clarence Waldo, happened to be in the building and explained the matter to the senators. They postponed the bill indefinitely, and it never became law.
+В одном из штатов США число пи едва не исказили законом
+В 1897 году врач из Индианы предложил штату свой способ квадратуры круга, и из составленного по нему законопроекта следовали неверные значения пи, например 3,2. Нижняя палата одобрила его единогласно.
+В здании случайно оказался профессор математики Кларенс Уолдо и объяснил сенаторам, в чём дело. Рассмотрение отложили на неопределённый срок, и законом проект не стал.
+# 74
+Pi can be found by dropping needles on the floor
+Draw parallel lines on the floor, the distance between them equal to the length of a needle. Throw the needle many times and count how often it crosses a line.
+The proportion of crossings approaches 2 divided by pi, or about 64 percent. Georges-Louis de Buffon posed this problem in the eighteenth century, and it is a good example of pi appearing where no circle is visible.
+Число пи можно найти, бросая иголки на пол
+Начертите на полу параллельные линии на расстоянии, равном длине иголки. Бросайте иголку много раз и считайте, как часто она пересекает линию.
+Доля пересечений приближается к 2, делённым на пи, то есть примерно к 64 процентам. Задачу поставил в XVIII веке Жорж-Луи де Бюффон, и это хороший пример того, как пи появляется там, где круга не видно.
+# 75
+The symbol for pi is younger than the number by thousands of years
+Babylonians and Egyptians already used rough values such as 3.125 and 3.16. Archimedes trapped the number between two fractions by drawing polygons with 96 sides inside and outside a circle.
+The Greek letter was first used for it by the Welshman William Jones in 1706. It became standard after Euler adopted it.
+Обозначение числа пи на тысячи лет моложе самого числа
+Вавилоняне и египтяне уже пользовались грубыми значениями вроде 3,125 и 3,16. Архимед зажал число между двумя дробями, начертив внутри и снаружи круга 96-угольники.
+Греческой буквой его впервые обозначил в 1706 году валлиец Уильям Джонс. Общепринятой она стала после того, как её стал использовать Эйлер.
+# 76
+Tiles can cover a floor for ever without repeating
+In the 1970s Roger Penrose found two simple tiles that cover an endless plane, but only in patterns that never repeat regularly. The search for a single tile with this property went on for decades.
+In 2022 it was found by David Smith, a retired print technician and hobbyist from England. Its thirteen-sided shape resembles a hat, and professional mathematicians helped him prove the result.
+Плитки могут покрывать пол бесконечно и без повторов
+В 1970-х годах Роджер Пенроуз нашёл две простые плитки, которыми можно замостить бесконечную плоскость, но только узором, который никогда регулярно не повторяется. Одну-единственную плитку с таким свойством искали десятилетиями.
+В 2022 году её обнаружил англичанин Дэвид Смит, любитель и бывший специалист по печати. Тринадцатиугольная фигура похожа на шляпу, а доказать результат ему помогли профессиональные математики.
+# 77
+Seven shuffles are needed to mix a pack of cards well
+In 1992 Dave Bayer and Persi Diaconis worked out how quickly the usual riffle shuffle destroys order in 52 cards. After only a few shuffles, traces of the original arrangement are still easy to find.
+At about seven, the order becomes close to random, and further shuffles add little. Diaconis knows cards well: he left home at 14 to travel with a magician.
+Чтобы хорошо перемешать колоду, нужно семь раз
+В 1992 году Дейв Байер и Перси Диаконис рассчитали, как быстро обычное перемешивание врезкой уничтожает порядок в 52 картах. После пары-тройки раз следы исходного порядка ещё легко найти.
+Примерно на седьмом порядок становится близок к случайному, а дальше почти ничего не меняется. Карты Диаконис знает хорошо: в 14 лет он ушёл из дома странствовать с фокусником.
+# 78
+Eight perfect shuffles return a pack to where it began
+In a perfect shuffle the pack is cut exactly in half and the cards alternate one by one. If the top card stays on top each time, a pack of 52 is back in its original order after just eight rounds.
+Skilled magicians can do this by hand. The same mathematics appears in methods for sorting data inside computers.
+Восемь идеальных перемешиваний возвращают колоду в исходный порядок
+При идеальном перемешивании колоду делят ровно пополам, и карты ложатся строго через одну. Если верхняя карта всякий раз остаётся наверху, то 52 карты вернутся в прежний порядок всего через восемь раз.
+Опытные фокусники умеют делать это вручную. Та же математика встречается в способах упорядочивания данных внутри компьютеров.
+# 79
+Computers count with only two digits
+The binary system uses just 0 and 1. Leibniz described it in detail in 1703 and was delighted to find a similar pattern in the ancient Chinese Book of Changes.
+Two digits suit electronics perfectly, because a switch is either on or off. The number 13 is written in binary as 1101: one eight, one four, no two and one one.
+Компьютеры считают всего двумя цифрами
+В двоичной системе есть только 0 и 1. Лейбниц подробно описал её в 1703 году и пришёл в восторг, найдя похожий узор в древнекитайской «Книге перемен».
+Две цифры идеально подходят электронике: выключатель либо включён, либо выключен. Число 13 по-двоичному записывается как 1101: одна восьмёрка, одна четвёрка, ни одной двойки и одна единица.
+# 80
+You can count to 1,023 on ten fingers
+Counting one finger at a time takes you only to 10. But if each finger stands for a power of two, 1, 2, 4, 8 and so on, then every combination of raised and folded fingers is a different number.
+Ten fingers have 1,024 combinations, from 0 to 1,023. In ancient Mesopotamia and in parts of Asia people have also counted to 12 on one hand, touching the finger joints with the thumb.
+На десяти пальцах можно досчитать до 1023
+Если загибать пальцы по одному, дойдёшь только до 10. Но пусть каждый палец обозначает степень двойки: 1, 2, 4, 8 и так далее. Тогда каждому сочетанию поднятых и загнутых пальцев соответствует своё число.
+У десяти пальцев 1024 сочетания, от 0 до 1023. А в некоторых странах Азии на одной руке считают до 12, касаясь большим пальцем фаланг остальных.
+# 81
+Multiplication tables existed four thousand years ago
+Clay tablets from Mesopotamia show multiplication tables that pupils copied out as exercises. Some have mistakes corrected by a teacher.
+The oldest known table in decimal form comes from China. It is written on bamboo strips from about 305 BC and could be used to multiply numbers up to ninety-nine and a half.
+Таблицы умножения существовали уже четыре тысячи лет назад
+На глиняных табличках Месопотамии сохранились таблицы умножения, которые ученики переписывали как упражнение. На некоторых видны ошибки, исправленные учителем.
+Древнейшая известная таблица в десятичной системе происходит из Китая. Она написана на бамбуковых планках примерно в 305 году до нашей эры и позволяла перемножать числа до девяноста девяти с половиной.
+# 82
+A baboon bone may show the first counting
+The Ishango bone was found in what is now the Democratic Republic of the Congo and is roughly 20,000 years old. It carries three columns of notches arranged in groups.
+Some researchers see arithmetic or a lunar calendar in them, others simply tally marks. Even older notched bones are known, so people were probably recording quantities long before writing.
+Возможно, первые записи счёта сделаны на кости
+Кость Ишанго нашли на территории нынешней Демократической Республики Конго, и ей примерно 20 000 лет. На ней три столбца зарубок, собранных в группы.
+Одни исследователи видят в них арифметику или лунный календарь, другие — просто отметки при счёте. Известны и более древние кости с зарубками, так что количества люди, видимо, записывали задолго до письменности.
+# 83
+Some languages have no words for large numbers
+The Pirahã people of the Amazon have words that mean roughly few and many, but no exact numerals. In experiments they matched small groups of objects well and larger ones only approximately.
+This suggests that exact counting is not something we are born with, but a tool that must be invented and learned. A rough sense of quantity, however, exists even in babies and many animals.
+В некоторых языках нет слов для больших чисел
+У народа пираха в Амазонии есть слова, означающие примерно «мало» и «много», но нет точных числительных. В опытах они хорошо повторяли небольшие наборы предметов, а большие — лишь приблизительно.
+Похоже, точный счёт — не врождённая способность, а инструмент, который надо изобрести и выучить. Зато грубое чувство количества есть даже у младенцев и многих животных.
+# 84
+Bees can understand the idea of zero
+In 2018 researchers in Australia and France trained honeybees to choose the picture with fewer shapes. When the bees were shown an empty picture beside others, they chose it as the smallest.
+Their brains have fewer than a million nerve cells, against about 86 billion in ours. Children usually grasp zero as a number only at around four years of age.
+Пчёлы способны понять, что такое ноль
+В 2018 году исследователи из Австралии и Франции научили медоносных пчёл выбирать картинку, на которой меньше фигур. Когда рядом с другими показали пустую, пчёлы выбрали её как наименьшую.
+В их мозге меньше миллиона нервных клеток, а в нашем около 86 миллиардов. Дети обычно начинают понимать ноль как число лишь годам к четырём.
+# 85
+The word algebra comes from the title of a book
+Around 820 Muhammad al-Khwarizmi in Baghdad wrote a book on solving equations by moving and balancing their parts. One of the operations was called al-jabr, or restoring.
+From al-jabr came algebra, and from the author's own name, in its Latin form Algoritmi, came the word algorithm.
+Слово «алгебра» произошло от названия книги
+Около 820 года Мухаммад аль-Хорезми в Багдаде написал книгу о решении уравнений с помощью переноса и уравновешивания их частей. Одно из действий называлось «аль-джабр», то есть «восполнение».
+Из «аль-джабр» получилась алгебра, а из имени самого автора в латинской форме Algoritmi — слово «алгоритм».
+# 86
+Bill Gates once wrote about sorting pancakes
+Given a pile of different sizes, one may only push a spatula in and turn over everything above it. How many flips are needed at most until they lie in order?
+As a student Gates found a method in the 1970s and published it in 1979 with his professor Christos Papadimitriou. It remained the best for 30 years.
+Билл Гейтс написал научную статью о блинах
+Дана стопка блинов разного размера, и можно лишь подсунуть лопатку и перевернуть всё, что выше. За сколько переворотов её заведомо удастся разложить по порядку?
+Студентом Гейтс нашёл способ и в 1979 году опубликовал его вместе с профессором Христосом Пападимитриу. Лучшим он оставался около 30 лет.
+# 87
+Scholars in Renaissance Italy fought duels with equations
+Scholars of the sixteenth century challenged each other to public contests in problem solving. Niccolò Tartaglia won one in 1535 thanks to his secret method for cubic equations.
+He revealed it to Gerolamo Cardano, who promised to keep it to himself but printed it in 1545, giving Tartaglia credit. The two men never made peace.
+В Италии эпохи Возрождения устраивали дуэли на уравнениях
+Учёные XVI века вызывали друг друга на публичные состязания в решении задач. В 1535 году Никколо Тарталья выиграл одно из них благодаря тайному способу решать кубические уравнения.
+Он открыл его Джероламо Кардано, и тот обещал молчать, но в 1545 году напечатал, указав имя Тартальи. Помириться они так и не смогли.
+# 88
+Évariste Galois changed algebra before the age of 21
+Galois was a rebellious French student who found out why some equations cannot be solved by any formula. In doing so he laid the foundations of group theory, which describes symmetry.
+He died in 1832 after a duel, aged 20, having spent the last evening writing down his ideas for a friend. They were published only fourteen years later.
+Эварист Галуа изменил алгебру, не дожив до 21 года
+Галуа, мятежный французский студент, выяснил, почему некоторые уравнения нельзя решить никакой формулой. Попутно он заложил основы теории групп, описывающей симметрию.
+Он погиб после дуэли в 1832 году, в 20 лет, а последний вечер провёл, записывая свои мысли для друга. Опубликовали их только четырнадцать лет спустя.
+# 89
+There are fractions hidden in musical harmony
+A string pressed at the middle sounds an octave higher. Pressed so that two thirds of it vibrate, it gives a fifth. Notes whose frequencies form simple ratios seem to go together well.
+This discovery is traditionally credited to the Pythagoreans. It was among the first laws of nature expressed in numbers.
+В каждом созвучии прячутся дроби
+Струна, прижатая посередине, звучит на октаву выше. Если колеблются две трети её длины, получается квинта. Ноты, частоты которых относятся как небольшие целые числа, хорошо звучат вместе.
+Это открытие по традиции приписывают пифагорейцам. Оно стало одним из первых законов природы, выраженных числами.
+# 90
+Any sound can be built from simple waves
+Joseph Fourier claimed in 1807 that practically any repeating curve can be made by adding up smooth waves of different frequencies. He had been studying how heat spreads through metal.
+His idea is now at work everywhere. It allows a phone to compress music and photographs, and doctors to turn the signals of a scanner into an image.
+Любой звук можно сложить из простых волн
+В 1807 году Жозеф Фурье заявил, что почти любую повторяющуюся кривую можно получить, складывая плавные волны разных частот. Занимался он тогда тем, как тепло распространяется в металле.
+Теперь его идея работает повсюду. Она позволяет телефону сжимать музыку и фотографии, а врачам — превращать сигналы томографа в изображение.
+# 91
+A butterfly really did give chaos theory its image
+In 1961 the meteorologist Edward Lorenz restarted a computer weather model using a number rounded from 0.506127 to 0.506. The new forecast soon looked completely different from the old one.
+In 1972 he gave a talk asking whether the flap of a butterfly's wings in Brazil could set off a tornado in Texas. Such sensitivity limits detailed weather forecasts to about two weeks.
+Образ теории хаоса — взмах крыльев бабочки
+В 1961 году метеоролог Эдвард Лоренц перезапустил компьютерную модель погоды, округлив число 0,506127 до 0,506. Вскоре новый прогноз стал совершенно не похож на прежний.
+В 1972 году он прочёл доклад с вопросом: может ли взмах крыльев бабочки в Бразилии вызвать торнадо в Техасе? Из-за такой чувствительности подробный прогноз возможен лишь примерно на две недели.
+# 92
+A simple rule on squared paper can create a whole world
+In the Game of Life, invented by John Conway in 1970, each cell on a grid lives or dies depending on how many neighbours it has. There are no players; you only choose the starting pattern.
+Out of this come shapes that crawl, blink and shoot. It has been proved that the game can in principle carry out any calculation a computer can.
+Из простого правила на клетчатой бумаге вырастает целый мир
+В игре «Жизнь», которую в 1970 году придумал Джон Конвей, каждая клетка живёт или умирает в зависимости от числа соседей. Игроков нет: можно только выбрать начальный узор.
+Из этого рождаются фигуры, которые ползают, мигают и стреляют. Доказано, что игра в принципе способна выполнить любое вычисление, доступное компьютеру.
+# 93
+One easy question about numbers still has no answer
+Take any whole number. If it is even, halve it; if it is odd, multiply by 3 and add 1. Repeat. It seems that you always arrive at 1, but nobody has proved it.
+Lothar Collatz posed the problem in 1937. Computers have checked all numbers up to hundreds of quintillions without finding an exception.
+На один простой вопрос о числах до сих пор нет ответа
+Возьмите любое натуральное число. Если оно чётное, разделите пополам, если нечётное — умножьте на 3 и прибавьте 1. Повторяйте. Похоже, что всегда придёшь к 1, но доказать это никто не смог.
+Задачу поставил в 1937 году Лотар Коллатц. Компьютеры проверили все числа до сотен квинтиллионов и не нашли ни одного исключения.
+# 94
+Every even number seems to be the sum of two primes
+Ten is 3 plus 7, twenty is 7 plus 13, a hundred is 3 plus 97. Christian Goldbach discussed this in a letter to Euler in 1742, and Euler believed it to be true.
+All even numbers up to 4 quintillion have been checked, and the rule holds. A proof is still missing after more than 280 years.
+Похоже, любое чётное число — сумма двух простых
+Десять — это 3 плюс 7, двадцать — 7 плюс 13, сто — 3 плюс 97. В 1742 году об этом писал Эйлеру Христиан Гольдбах, и Эйлер был уверен, что так и есть.
+Проверены все чётные числа, начиная с 4 и до 4 квинтиллионов, и правило выполняется. Но доказательства нет уже больше 280 лет.
+# 95
+A perfect number equals the sum of its divisors
+Six can be divided by 1, 2 and 3, and these add up to six. The next such number is 28, then 496 and 8,128. The ancient Greeks knew these four.
+Only a few dozen have been found to this day, all of them even. Whether an odd perfect number exists is one of the oldest unsolved problems in mathematics.
+Совершенное число равно сумме своих делителей
+Шесть делится на 1, 2 и 3, а в сумме они дают шесть. Следующее такое число — 28, затем 496 и 8128. Эти четыре знали ещё древние греки.
+До сих пор найдено всего несколько десятков, и все они чётные. Существует ли нечётное совершенное число — одна из старейших нерешённых задач математики.
+# 96
+Leap years follow a rule with an exception to the exception
+Earth goes round the Sun in about 365.2422 days. A leap year every four years adds slightly too much, so years ending in 00 are not leap years, unless they can be divided by 400.
+That is why 1900 was not a leap year but 2000 was. The rule gives an average of 365.2425 days, and the error reaches a full day only after some three thousand years.
+У правила високосных лет есть исключение из исключения
+Земля обходит Солнце примерно за 365,2422 суток. Лишний день раз в четыре года — чуть больше, чем нужно, поэтому годы, оканчивающиеся на 00, не високосные, если только не делятся на 400.
+Поэтому 1900 год високосным не был, а 2000-й был. В среднем выходит 365,2425 суток, и ошибка в целый день накопится лишь примерно за три тысячи лет.
+# 97
+Every year has at least one Friday the 13th
+Whatever day the year begins on, the thirteenth falls on a Friday at least once and at most three times. This can be checked by going through the fourteen possible calendars.
+Over the full 400-year cycle of our calendar, the 13th falls on Friday slightly more often than on any other day: 688 times out of 4,800.
+В каждом году есть хотя бы одна пятница, 13-е
+С какого бы дня ни начинался год, тринадцатое число выпадает на пятницу не меньше одного и не больше трёх раз. Это легко проверить, перебрав четырнадцать возможных календарей.
+За полный 400-летний цикл нашего календаря 13-е число приходится на пятницу чуть чаще, чем на любой другой день: 688 раз из 4800.
+# 98
+A bacterium doubling every 20 minutes could outweigh the Earth in two days
+Starting from a single cell, after an hour there would be 8 bacteria, after ten hours about a billion. In a little under two days their mass would exceed that of the planet.
+In reality food runs out very quickly. The example shows how deceptive exponential growth is: for a long time almost nothing seems to happen, and then everything happens at once.
+Бактерии, делящиеся каждые 20 минут, за двое суток перевесили бы Землю
+Из одной клетки через час получилось бы 8 бактерий, через десять часов — около миллиарда. Чуть меньше чем за двое суток их масса превысила бы массу планеты.
+На деле пища очень быстро кончается. Но пример показывает, как обманчив экспоненциальный рост: долго кажется, что почти ничего не происходит, а потом происходит всё сразу.
+# 99
+Divide 72 by the interest rate to see when money doubles
+At 6 percent a year savings double in about 72 ÷ 6 = 12 years, at 9 percent in about 8. The rule is approximate but accurate enough for mental arithmetic.
+It works for anything that grows by a steady percentage, including prices and populations. Luca Pacioli mentioned it in a book on mathematics in 1494.
+Разделите 72 на процентную ставку и узнаете, когда деньги удвоятся
+При 6 процентах годовых сбережения удвоятся примерно за 72 ÷ 6 = 12 лет, при 9 процентах — лет за 8. Правило приблизительное, но для счёта в уме вполне точное.
+Оно подходит для всего, что растёт на постоянный процент, включая цены и население. О нём упомянул Лука Пачоли в книге по математике 1494 года.
+# 100
+Multiplying by 11 can be done in your head
+To multiply a two-digit number by 11, move its digits apart and put their sum in the middle. So 35 times 11 is 3, then 3 + 5, then 5, which makes 385.
+If the sum is ten or more, carry the one to the left: 78 times 11 gives 858. The trick is simply ordinary long multiplication with the steps hidden.
+Умножать на 11 можно в уме
+Чтобы умножить двузначное число на 11, раздвиньте его цифры и поставьте между ними их сумму. Например, 35 на 11 — это 3, затем 3 + 5 и 5, то есть 385.
+Если сумма равна десяти или больше, единица переходит влево: 78 на 11 — это 858. Весь фокус — это обычное умножение столбиком, только со спрятанными шагами.

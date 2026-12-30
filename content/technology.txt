@@ -1,0 +1,700 @@
+# 1
+A real moth was once found inside a computer
+In September 1947, operators of the Harvard Mark II computer traced a fault to a moth stuck in a relay. They taped it into the logbook with the note "First actual case of bug being found".
+The joke worked because engineers were already calling faults bugs: Thomas Edison used the word in the 1870s. The page with the moth is now kept in the Smithsonian collection in Washington.
+Однажды внутри компьютера нашли настоящего мотылька
+В сентябре 1947 года операторы компьютера Harvard Mark II искали неисправность и обнаружили мотылька, застрявшего в реле. Его приклеили в журнал с пометкой: «Первый случай, когда нашли настоящего жучка».
+Шутка сработала, потому что инженеры и раньше называли неполадки жучками, по-английски bug: это слово употреблял ещё Томас Эдисон в 1870-х годах. Страница с мотыльком хранится в собрании Смитсоновского института в Вашингтоне.
+# 2
+The first webcam watched a coffee pot
+In 1991 researchers at the University of Cambridge were tired of walking to the coffee machine and finding it empty. They pointed a camera at the pot and sent the picture to their computers over the local network.
+In 1993 the image was connected to the World Wide Web, and people all over the world began checking the coffee. The camera was switched off in 2001, and the last pot was sold at auction for several thousand pounds.
+Первая веб-камера следила за кофейником
+В 1991 году исследователям из Кембриджского университета надоело ходить к кофеварке и находить её пустой. Они направили на кофейник камеру и вывели изображение на свои компьютеры по локальной сети.
+В 1993 году картинку подключили к Всемирной паутине, и проверять кофе стали люди по всему миру. Камеру выключили в 2001 году, а последний кофейник продали на аукционе за несколько тысяч фунтов.
+# 3
+The first computer programmers were mostly women
+ENIAC of 1945 weighed about 27 tonnes and had some 18,000 valves. Six women, among them Kathleen McNulty and Betty Jean Jennings, worked out how to set its cables and switches from drawings.
+At the first demonstration nobody introduced them. For decades people took them in photographs for models.
+Первыми программистами были в основном женщины
+ЭНИАК 1945 года весил около 27 тонн и содержал примерно 18 000 ламп. Шесть женщин, среди них Кэтлин Макналти и Бетти Джин Дженнингс, по чертежам разбирались, как ставить его кабели и переключатели.
+На первом показе их никому не представили. Десятилетиями на фотографиях их принимали за манекенщиц.
+# 4
+A computer used to be a person
+Until the middle of the twentieth century the word meant someone who calculated for a living. At the Harvard Observatory and at NASA these were often women.
+Katherine Johnson checked the path of John Glenn's flight round the Earth in 1962. He had asked for her before trusting the machine.
+Когда-то «компьютером» называли человека
+До середины XX века по-английски это слово значило того, кто зарабатывает вычислениями. В Гарвардской обсерватории и в НАСА это часто были женщины.
+Кэтрин Джонсон в 1962 году проверила расчёт орбитального полёта Джона Гленна. Он попросил её об этом, прежде чем довериться машине.
+# 5
+Your phone is millions of times stronger than the Moon computer
+The computer of Apollo had about 74 kilobytes of fixed memory and four of working memory, less than a single photo. Its programs were literally woven by women from wire and magnetic rings.
+During the landing it was overloaded and gave alarm 1202. But it dropped the less important tasks by itself, and Armstrong could land.
+Телефон в вашей руке в миллионы раз мощнее лунного компьютера
+У компьютера «Аполлона» было около 74 килобайт постоянной памяти и четыре оперативной — меньше одной фотографии. Программы для него буквально сплетали из проволоки и магнитных колечек.
+Во время посадки он перегрузился и выдал тревогу 1202. Но сам отбросил неважные задачи, и Армстронг смог сесть.
+# 6
+Margaret Hamilton stood beside a pile of code as tall as herself
+In a photograph of 1969 the head of the Apollo software team shows the printed programs. She did much to spread the name software engineering.
+Her small daughter once pressed keys in the simulator and crashed it. Hamilton wanted protection against such a mistake, was told that astronauts did not make any, and one did on Apollo 8.
+Программы для полёта на Луну составили стопку в рост человека
+На снимке 1969 года рядом с ней стоит Маргарет Гамильтон, руководившая разработкой. Во многом благодаря ей прижились слова «программная инженерия».
+Её маленькая дочь однажды нажала не те клавиши и обрушила тренажёр. Гамильтон хотела сделать защиту, ей ответили, что астронавты не ошибаются, — а на «Аполлоне-8» именно это и случилось.
+# 7
+The first computer mouse was made of wood
+Douglas Engelbart and Bill English built it in 1964, with two metal wheels and one button. The cable reminded people of a tail.
+In 1968 Engelbart showed the mouse, video calls and links between texts, all in one demonstration. He hardly earned anything from it, as the patent ran out early.
+Первая компьютерная мышь была деревянной
+Дуглас Энгельбарт и Билл Инглиш сделали её в 1964 году, с двумя металлическими колёсиками и одной кнопкой. Провод напоминал хвостик.
+В 1968 году Энгельбарт за один показ продемонстрировал мышь, видеосвязь и ссылки между текстами. А заработал он на этом почти ничего: патент истёк слишком рано.
+# 8
+The number of transistors on a chip doubled about every two years
+Gordon Moore, later a founder of Intel, noticed the trend in 1965. The first microprocessor, the 4004 of 1971, had 2,300 of them; modern chips have tens of billions.
+It is not a law of nature but a goal which the industry set itself. The parts are now only some dozens of atoms wide in places, and progress is becoming harder.
+Число транзисторов на чипе удваивалось примерно каждые два года
+Эту закономерность в 1965 году подметил Гордон Мур, позже один из основателей «Интел». В первом микропроцессоре 1971 года их было 2300, в нынешних чипах — десятки миллиардов.
+Это не закон природы, а цель, которую отрасль поставила себе сама. Местами детали уже шириной в десятки атомов, и двигаться дальше всё труднее.
+# 9
+A chip is made of sand and is cleaner than an operating theatre
+Silicon from quartz is purified until there is only about one foreign atom in a billion. Discs are sliced from a single huge crystal.
+In the factory the air has far fewer particles than that of a hospital, for one grain of dust would be like a boulder. The workers wear suits to protect the chips, not themselves.
+Чипы делают из песка в чистоте, какой нет в операционной
+Кремний из кварца очищают, пока на миллиард атомов не останется примерно один чужой. Потом из огромного цельного кристалла нарезают диски.
+Пылинок в заводском воздухе во много раз меньше, чем в больнице: одна для чипа как валун. Комбинезоны на рабочих защищают не их, а чипы.
+# 10
+The first hard disk weighed about a tonne
+IBM's RAMAC of 1956 had fifty discs, each more than half a metre wide, and stored less than five megabytes. That is about one song or one good photograph.
+It could only be rented and was moved with a forklift. Today a card as small as a fingernail holds hundreds of thousands of times as much.
+Первый жёсткий диск весил около тонны
+В «Рамаке» фирмы IBM 1956 года было пятьдесят пластин больше полуметра в поперечнике, а помещалось на них меньше пяти мегабайт. Это примерно одна песня или хорошая фотография.
+Его сдавали в аренду и возили погрузчиком. А теперь карточка с ноготь вмещает в сотни тысяч раз больше.
+# 11
+The save symbol shows an object many children have never seen
+Floppy disks first came out in 1971. The 3.5-inch kind held 1.44 megabytes, and a present-day program would need hundreds or thousands of them.
+Sony stopped production in 2011. Some old aircraft and embroidery machines still used them long after, and Japan gave them up in its offices only in 2024.
+Значок «сохранить» изображает вещь, которой многие дети не видели
+Дискеты появились в 1971 году. На трёхдюймовую помещалось 1,44 мегабайта, и нынешней программе понадобились бы их сотни или тысячи.
+«Сони» прекратила выпуск в 2011 году. Но некоторые старые самолёты и вышивальные машины ещё долго ими пользовались, а японские чиновники отказались от дискет лишь в 2024-м.
+# 12
+The first message on the internet was LO
+On 29 October 1969 Charley Kline in Los Angeles wanted to type LOGIN to a computer near San Francisco. After two letters the system crashed.
+About an hour later it worked. The network was called ARPANET and at first linked only four places. Leonard Kleinrock later joked that it had meant lo and behold.
+Первым сообщением в интернете было «LO»
+29 октября 1969 года Чарли Клайн в Лос-Анджелесе хотел набрать LOGIN на компьютере под Сан-Франциско. После двух букв система упала.
+Примерно через час всё получилось. Сеть называлась АРПАНЕТ и сначала связывала всего четыре места.
+# 13
+The World Wide Web is younger than the internet by about 20 years
+In 1989 Tim Berners-Lee at CERN in Geneva suggested linking documents. His boss wrote on the paper: Vague but exciting.
+The first server had a label asking people not to switch it off. CERN gave the technique away free in 1993, and that is why everybody could use it.
+Всемирная паутина лет на 20 моложе интернета
+В 1989 году Тим Бернерс-Ли из ЦЕРНа в Женеве предложил связать документы ссылками. Начальник написал на листке: «Туманно, но увлекательно».
+На первом сервере была наклейка с просьбой его не выключать. В 1993 году ЦЕРН отдал технологию всем бесплатно, поэтому ею и смог пользоваться каждый.
+# 14
+Almost all data between continents goes through cables under the sea
+Satellites carry only a small part. Around 1.4 million kilometres of glass fibre lie on the seabed, mostly as thick as a garden hose.
+Anchors and fishing nets damage them well over a hundred times a year, and ships fish them up and splice them. The first telegraph cable across the Atlantic worked in 1858 for about three weeks.
+Почти все данные между континентами идут по кабелям под морем
+На спутники приходится лишь малая часть. По дну проложено около 1,4 миллиона километров стекловолокна, в основном толщиной с садовый шланг.
+Якоря и сети рвут его больше ста раз в год, и особые корабли поднимают концы и сращивают. А первый телеграфный кабель через Атлантику в 1858 году проработал недели три.
+# 15
+An elderly woman with a spade cut off a country's internet
+In 2011 a 75-year-old in Georgia was digging for copper and hit a glass fibre cable. Most of Armenia, some 90 percent, was without a connection for hours.
+Sharks have been filmed biting cables too, but they cause hardly any faults. The usual culprits are ships.
+Пожилая женщина с лопатой оставила без интернета целую страну
+В 2011 году 75-летняя жительница Грузии искала в земле медь и задела оптоволоконный кабель. Почти вся Армения, процентов 90, на несколько часов осталась без связи.
+Акул тоже снимали за покусыванием кабелей, но поломок от них почти нет. Обычные виновники — корабли.
+# 16
+The first mass advertising e-mail was sent in 1978
+Gary Thuerk advertised computers to about 400 people on the ARPANET. There were angry complaints and, he said, many sales.
+The name comes from a sketch by Monty Python in which everything on the menu contains the tinned meat Spam. Today nearly half of all e-mails are spam, and filters catch most of it.
+Первую массовую рекламу по почте разослали в 1978 году
+Гэри Тёрк предложил компьютеры примерно 400 пользователям АРПАНЕТа. Посыпались возмущённые жалобы, но и продажи, по его словам, пошли.
+Слово взято из сценки «Монти Пайтон», где в каждом блюде меню есть тушёнка «Спам». Теперь это почти половина всех писем, и большую часть ловят фильтры.
+# 17
+A student's experiment paralysed a tenth of the internet
+In November 1988 Robert Morris wanted to find out how large the network was. His program copied itself far too often, and thousands of computers stood still.
+He was the first to be convicted under an American law on computer misuse. Later he became a professor at MIT.
+Опыт студента парализовал, как считают, десятую часть интернета
+В ноябре 1988 года Роберт Моррис хотел узнать, насколько велика сеть. Но программа копировала себя слишком часто, и тысячи компьютеров встали.
+Он стал первым осуждённым по американскому закону о компьютерных злоупотреблениях. А позже — профессором Массачусетского технологического института.
+# 18
+The first computer virus only wanted to say hello
+Creeper moved through the ARPANET in 1971 and wrote: I'm the creeper, catch me if you can. A second program, Reaper, was written to delete it.
+In 1986 two brothers in Pakistan put their address and telephone number into the virus Brain. They wanted to protect their software and were astonished by calls from all over the world.
+Первый компьютерный вирус просто дразнился
+«Крипер» в 1971 году ползал по АРПАНЕТу и писал: «Я крипер, поймай меня, если сможешь». Чтобы его удалять, написали другую программу — «Рипер».
+А в 1986 году два брата из Пакистана вписали в вирус Brain свой адрес и телефон. Они хотели защитить свои программы и изумились звонкам со всего мира.
+# 19
+A date with two digits cost hundreds of billions
+To save memory programmers had written 99 instead of 1999. People feared that in the year 2000 computers would think it was 1900.
+Because so much was repaired in time, little happened. In January 2038 the clocks of older Unix systems will run out of room, for they count seconds since 1970.
+Две цифры в дате обошлись миру в сотни миллиардов
+Экономя память, программисты писали 99 вместо 1999. Все боялись, что в 2000 году компьютеры решат, будто наступил 1900-й.
+Исправить успели так много, что почти ничего не случилось. А в январе 2038 года место кончится у часов старых систем Unix: они считают секунды с 1970 года.
+# 20
+A missing sign destroyed a space probe
+In 1962 Mariner 1 went off course shortly after its launch and had to be blown up. A bar over a letter had been left out when formulas were copied into the program.
+In 1999 the Mars Climate Orbiter was lost because one team used pound-seconds and the other newton-seconds. Its price was over 100 million dollars.
+Из-за пропущенной чёрточки погиб космический аппарат
+В 1962 году «Маринер-1» вскоре после старта сбился с курса, и его пришлось взорвать. Перенося формулы в программу, забыли чёрточку над буквой.
+А в 1999 году марсианский аппарат стоимостью больше 100 миллионов долларов пропал потому, что одна группа считала в английских единицах, другая — в метрических.
+# 21
+The first mobile phone call went to a rival
+On 3 April 1973 Martin Cooper of Motorola stood in a street in New York and rang Joel Engel at Bell Labs. He told him that he was calling from a portable phone.
+The device weighed over a kilogram and lasted about half an hour. In the shops in 1983 it cost nearly 4,000 dollars.
+Первый звонок по мобильному был сопернику
+3 апреля 1973 года Мартин Купер из «Моторолы» встал на нью-йоркской улице и позвонил Джоэлу Энгелю из «Лабораторий Белла». Он сообщил, что говорит по переносному телефону.
+Аппарат весил больше килограмма и держал заряд около получаса. А в магазинах в 1983 году стоил почти 4000 долларов.
+# 22
+The first text message said Merry Christmas
+Neil Papworth sent it from a computer in England on 3 December 1992. The receiver, Richard Jarvis, could not answer because his phone had no way of typing.
+The limit of 160 characters came from Friedhelm Hillebrand. He had typed sentences and counted them, and postcards were usually shorter as well.
+Первая эсэмэска поздравляла с Рождеством
+Нил Папворт отправил её с компьютера в Англии 3 декабря 1992 года. Получатель, Ричард Джарвис, ответить не мог: набирать текст его телефон не умел.
+Предел в 160 знаков предложил Фридхельм Хиллебранд. Он печатал разные фразы и считал буквы, да и открытки обычно оказывались не длиннее.
+# 23
+Bluetooth is named after a Viking king
+Harald Bluetooth united Danish tribes in the tenth century, and the technique was to unite devices. Jim Kardach of Intel was reading a novel about Vikings in 1996.
+The name was only meant to be temporary. The symbol joins the runes for H and B.
+«Блютус» назван в честь короля викингов
+Харальд Синезубый в X веке объединил датские племена, а технология должна была объединить устройства. Джим Кардач из «Интел» как раз читал в 1996 году роман о викингах.
+Имя задумывалось временным. А значок сложен из рун, соответствующих буквам H и B.
+# 24
+Wi-Fi does not stand for anything
+A branding agency thought up the name in 1999 because IEEE 802.11 was hard to remember. It only sounds like hi-fi.
+Part of the technique goes back to radio astronomers in Australia. They were looking for weak signals of exploding black holes and learned to clean up blurred radio waves.
+Wi-Fi никак не расшифровывается
+Имя в 1999 году придумало агентство: IEEE 802.11 было трудно запомнить. Просто похоже на hi-fi.
+Часть технологии выросла из работ австралийских радиоастрономов. Они искали слабые сигналы взрывающихся чёрных дыр и научились очищать размытые радиоволны.
+# 25
+A satellite navigator only listens
+It sends nothing to space. At least four satellites transmit their position and the exact time, and from the tiny delays the receiver calculates where it is.
+An error of a millionth of a second would be some 300 metres. Navigation satellites also set the time for mobile networks, banks and power grids.
+Навигатор в телефоне только слушает
+В космос он ничего не отправляет. Не меньше четырёх спутников передают своё место и точное время, а приёмник по крошечным задержкам вычисляет, где он.
+Ошибка в миллионную долю секунды — это уже около 300 метров. По этим же спутникам сверяют часы мобильные сети, банки и электростанции.
+# 26
+Autocorrect was invented with a list of common mistakes
+Dean Hampton Hachamovitch at Microsoft noticed in the early 1990s that people type teh again and again. He let the word processor change it as soon as the space bar was pressed.
+Then came whole lists of mistakes. A colleague was amused because his own name was always altered.
+Автозамену придумали, чтобы исправлять одну опечатку
+Дин Хачамович из «Майкрософта» в начале 1990-х заметил, что люди то и дело пишут teh вместо the. Он сделал так, чтобы программа чинила слово по нажатию пробела.
+Потом появились целые списки ошибок. А иные фамилии автозамена упорно переделывала, и их тоже пришлось заносить в список.
+# 27
+Ctrl, Alt and Delete were pressed together by design
+David Bradley of IBM chose the keys around 1981 so that nobody could hit them by accident with one hand. He had wanted the shortcut only for programmers.
+At a celebration he said: I may have invented it, but Bill made it famous. Bill Gates, who sat beside him, did not laugh much.
+Сочетание Ctrl+Alt+Del нарочно сделали неудобным
+Дэвид Брэдли из IBM выбрал эти клавиши около 1981 года, чтобы никто не нажал их случайно одной рукой. Предназначались они только программистам.
+На юбилее он сказал: «Придумал, может, и я, но знаменитым это сделал Билл». Сидевший рядом Билл Гейтс почти не улыбнулся.
+# 28
+Copy and paste was developed by Larry Tesler
+At Xerox in California he and Tim Mott worked in the 1970s on a word processor that everybody could understand. The words come from the days of scissors and glue.
+He fought against programs in which the same key did different things. On his car was the number plate NO MODES.
+«Копировать» и «вставить» придумал Ларри Теслер
+В 1970-х в калифорнийской лаборатории «Ксерокс» он и Тим Мотт делали текстовый редактор, понятный каждому. По-английски это «вырезать и наклеить» — как ножницами и клеем.
+Он боролся с программами, где одна клавиша делает то одно, то другое. На его машине был номер NO MODES — «никаких режимов».
+# 29
+One of the first photos on the web showed a comic singing group
+In 1992 Les Horribles Cernettes consisted of women working at CERN who sang about lonely physicists. Tim Berners-Lee asked for a picture to try out.
+Silvano de Gennaro had edited it for a CD cover. Before that the web had contained mostly text and diagrams.
+Одно из первых фото в интернете — шуточная вокальная группа
+В 1992 году в «Лез Оррибль Сернетт» пели сотрудницы ЦЕРНа — о том, как тоскливо любить физика. Тим Бернерс-Ли попросил снимок для пробы.
+Сильвано де Дженнаро готовил его для обложки диска. До этого в сети были в основном тексты и схемы.
+# 30
+The first digital camera took 23 seconds for a picture
+In 1975 Steven Sasson of Kodak built it from parts, and it weighed nearly four kilograms. It recorded 0.01 megapixels in black and white on a cassette.
+His bosses found it cute but told him to talk to nobody about it. In 2012 Kodak went bankrupt, partly because of digital photography.
+Первый цифровой фотоаппарат записывал снимок 23 секунды
+В 1975 году Стивен Сассон из «Кодака» собрал его из разных деталей, весил он почти четыре килограмма. Чёрно-белый кадр в 0,01 мегапикселя ложился на магнитофонную кассету.
+Начальство сочло это милым, но велело никому не рассказывать. А в 2012 году «Кодак» обанкротился, отчасти из-за цифровой фотографии.
+# 31
+The GIF is older than the World Wide Web
+Steve Wilhite and his team at CompuServe published the format in 1987 for slow connections. It can show only 256 colours in each picture.
+Wilhite said that it is pronounced like the peanut butter Jif. Many people go on saying it with a hard g all the same. In 2012 it was an American word of the year.
+Гифка старше Всемирной паутины
+Формат опубликовали в 1987 году Стив Уилхайт и его команда из «КомпьюСёрв» для медленных линий. В каждом кадре может быть лишь 256 цветов.
+По-английски, утверждал Уилхайт, надо говорить «джиф», как марка арахисового масла. Но многие упрямо произносят «гиф». А в 2012 году это было американское слово года.
+# 32
+JPEG throws away what the eye does not notice
+We see differences in brightness much better than in colour, so the colours are stored more coarsely. Fine details in busy areas are dropped as well.
+A picture becomes ten times smaller and still looks good. But if it is saved again and again, little blocks and smears appear.
+JPEG выбрасывает то, чего глаз не заметит
+Разницу в яркости мы видим гораздо лучше, чем в цвете, поэтому цвет хранят грубее. Пропадают и мелкие детали в пёстрых местах.
+Картинка становится раз в десять меньше и всё ещё хороша. Но если пересохранять её снова и снова, появляются квадратики и грязь.
+# 33
+Three colours are enough for every picture on a screen
+Each point consists of a red, a green and a blue spot. Our eye has three kinds of colour receptors and mixes the light itself.
+Yellow on a display is therefore a mixture of red and green. A drop of water on the screen works as a magnifying glass and lets you see the dots.
+Любую картинку на экране складывают три цвета
+Каждая точка состоит из красного, зелёного и синего пятнышек. В глазу три вида цветных рецепторов, и свет он смешивает сам.
+Поэтому жёлтый на экране — это красный с зелёным. Капля воды на стекле работает как лупа, и сквозь неё видны отдельные точки.
+# 34
+Blue light-emitting diodes took 30 years longer than red ones
+Red ones existed in 1962, but without blue there was no white light. In a small Japanese company Shuji Nakamura succeeded in the early 1990s, against the orders of his boss.
+In 2014 he received the Nobel Prize together with Isamu Akasaki and Hiroshi Amano. Such lamps need less than a fifth of the power of a light bulb.
+Синий светодиод появился на 30 лет позже красного
+Красные были уже в 1962 году, но без синего не получить белый свет. В маленькой японской фирме Сюдзи Накамура добился своего в начале 1990-х вопреки приказу начальства.
+В 2014 году он разделил Нобелевскую премию с Исаму Акасаки и Хироси Амано. Такие лампы берут в пять с лишним раз меньше энергии, чем лампы накаливания.
+# 35
+E-paper needs power only when the page is turned
+In tiny capsules white and black grains float in a liquid. A voltage pulls one sort or the other to the surface, and there they stay.
+The page is lit by daylight like real paper and can be read in the Sun. That is why an e-reader lasts for weeks and a phone only for a day.
+Электронная бумага тратит энергию только на смену страницы
+В крошечных капсулах плавают белые и чёрные крупинки. Напряжение подтягивает к поверхности те или другие, и там они остаются.
+Страницу освещает дневной свет, как настоящую бумагу, и её видно на солнце. Поэтому читалка работает неделями, а телефон — день.
+# 36
+A creator of lithium batteries won the Nobel Prize at 97
+John Goodenough had found an important material for them at the age of 57. In 2019 he became the oldest winner of all, and he went on working nearly until he was a hundred.
+He shared it with Stanley Whittingham and Akira Yoshino. When a battery charges, lithium ions move from one side to the other, and they come back when it is used.
+Создатель литиевых батарей получил Нобелевскую премию в 97 лет
+Джон Гуденаф нашёл для них важный материал в 57. В 2019 году он стал самым пожилым лауреатом в истории и работал почти до ста лет.
+Премию он разделил со Стэнли Уиттингемом и Акирой Ёсино. При зарядке ионы лития переходят с одной стороны на другую, а при работе возвращаются.
+# 37
+A phone battery lives longer between 20 and 80 percent
+Both a full and an empty battery put stress on the materials. Heat is worse still, so a phone should not lie in the car in the Sun.
+Leaving it on the charger is not dangerous, since the electronics stop the current. The old advice to run it down completely applied to nickel-cadmium cells.
+Аккумулятор телефона живёт дольше между 20 и 80 процентами
+И полный, и пустой заряд — нагрузка для материалов. Ещё хуже жара, поэтому не стоит оставлять телефон в машине на солнце.
+Держать его на зарядке не опасно: электроника сама остановит ток. А старый совет разряжать до нуля относился к никель-кадмиевым батареям.
+# 38
+The power button shows a one and a zero
+The line stands for on and the ring for off, as in the binary system. Joined together they mean a switch that does both, or standby.
+The looped square on Apple keyboards is a Scandinavian road sign for places of interest. The designer Susan Kare found it in a book of symbols.
+На кнопке питания нарисованы единица и ноль
+Чёрточка значит «включено», кружок — «выключено», как в двоичной системе. Вместе они обозначают кнопку, которая делает и то и другое.
+А квадрат с петлями на клавиатурах «Эппл» — скандинавский дорожный знак достопримечательности. Его нашла в книге символов дизайнер Сьюзан Каре.
+# 39
+Susan Kare drew the first Macintosh icons on squared paper
+In 1982 she had only 32 by 32 dots for each and took inspiration from mosaics and embroidery. The smiling computer, the bomb and the wastebasket are hers.
+She also designed fonts that were named after cities, such as Chicago and Geneva. Later she drew the cards for the Windows game Solitaire.
+Первые значки «Макинтоша» нарисовали в тетради в клетку
+У Сьюзан Каре в 1982 году было лишь 32 на 32 точки на каждый, а учили её мозаика и вышивка. Улыбающийся компьютер, бомба и корзина — её работа.
+Она же сделала шрифты с именами городов, «Чикаго» и «Женева». А позже нарисовала карты для «Косынки» в Windows.
+# 40
+Solitaire was meant to teach people to use a mouse
+In 1990 many users did not know how to drag something across the screen. The card game in Windows 3.0 let them practise without noticing it.
+It was written by a trainee, Wes Cherry, who got no money for it. Minesweeper trained the right and the left mouse button in the same way.
+«Косынка» учила людей пользоваться мышью
+В 1990 году многие не умели перетаскивать предметы по экрану. Карточная игра в Windows 3.0 давала потренироваться незаметно для себя.
+Написал её практикант Уэс Черри и не получил за это денег. А «Сапёр» точно так же приучал к правой и левой кнопкам.
+# 41
+The legend of the computer garages is not entirely true
+Bill Hewlett and David Packard really did build devices in a garage in Palo Alto in 1939, and Walt Disney's studio bought eight. Jeff Bezos packed books on the floor.
+Steve Wozniak later said that the Apple garage was rather a meeting place: the design was done elsewhere. The first Apple I cost 666 dollars and 66 cents.
+Легенда о гаражах компьютерных фирм верна не во всём
+Билл Хьюлетт и Дэвид Паккард в 1939 году и правда собирали приборы в гараже в Пало-Альто, и восемь купил Дисней. Джефф Безос паковал книги на полу.
+А вот гараж «Эппл», по словам Стива Возняка, был скорее местом встреч: разрабатывали не там. Первый компьютер фирмы стоил 666 долларов 66 центов.
+# 42
+A founder of Apple gave up his share for 800 dollars
+Ronald Wayne drew the first logo in 1976 and wrote the contract. Twelve days later he left, since he was afraid of debts.
+His ten percent would later have been worth many billions of dollars. He has often said that he does not regret it, for he would have been the richest man in the cemetery.
+Один из основателей «Эппл» отдал свою долю за 800 долларов
+Рональд Уэйн в 1976 году нарисовал первый логотип и составил договор. Через двенадцать дней он ушёл, испугавшись долгов.
+Его десять процентов стоили бы потом многие миллиарды. Но он не раз говорил, что не жалеет: стал бы самым богатым на кладбище.
+# 43
+Google was almost sold for less than a million dollars
+In 1999 Larry Page and Sergey Brin offered their search engine to the company Excite. Even at 750,000 dollars its head said no.
+At first it had been called BackRub, because it counted links leading back to a page. The first storage was in a case of Lego-like bricks.
+«Гугл» чуть не продали меньше чем за миллион долларов
+В 1999 году Ларри Пейдж и Сергей Брин предложили свой поисковик компании «Эксайт». Её глава отказался даже от цены в 750 000.
+Сначала поисковик звался BackRub, «массаж спины»: он считал обратные ссылки на страницы. А первые диски стояли в корпусе из детского конструктора.
+# 44
+The first YouTube video shows elephants
+On 23 April 2005 Jawed Karim uploaded 19 seconds from the zoo in San Diego. He says that elephants have really, really long trunks, and that is all.
+The founders had thought of a dating site with videos, but nobody wanted to take part. Now more than 500 hours of video are uploaded every minute.
+В первом ролике на «Ютубе» — слоны
+23 апреля 2005 года Джавед Карим загрузил 19 секунд из зоопарка Сан-Диего. Он говорит, что у слонов очень-очень длинные хоботы, — и это всё.
+Сначала основатели думали о сайте знакомств с видео, но никто не хотел участвовать. Теперь каждую минуту загружают больше 500 часов видео.
+# 45
+Wikipedia is written by volunteers, and robots help them
+It began on 15 January 2001 and exists in more than 300 languages. The English version has around seven million articles.
+Robots remove vandalism, often within seconds. A Swedish linguist's program, Lsjbot, wrote millions of short articles about animals, plants and places.
+«Википедию» пишут добровольцы, а помогают им роботы
+Она появилась 15 января 2001 года и есть больше чем на 300 языках. В английском разделе около семи миллионов статей.
+Роботы убирают хулиганские правки, часто за секунды. А программа шведского лингвиста, Lsjbot, сама написала миллионы коротких статей о животных, растениях и местах.
+# 46
+CAPTCHAs helped to digitise old books
+The test asks for something that people do easily and machines do not. Luis von Ahn, one of its inventors, was sorry about the wasted seconds.
+From 2007 reCAPTCHA showed words from old newspapers that computers could not read. Later people marked traffic lights, and so machines learned to see.
+Проверка «я не робот» помогла оцифровать старые книги
+Она просит о том, что человеку легко, а машине трудно. Одному из создателей, Луису фон Ану, было жаль потерянных секунд.
+С 2007 года reCAPTCHA показывала слова из старых газет, которые компьютер не смог прочесть. Позже люди отмечали светофоры, и на этом машины учились видеть.
+# 47
+The most used passwords are still 123456 and password
+Lists of stolen data show this every year. Length helps more than strange signs: every extra character multiplies the number of possibilities.
+Four random words are easy to remember and hard to guess. The man who had recommended frequent changes and special signs in 2003, Bill Burr, later regretted it.
+Самым частым паролем остаётся 123456
+Это каждый год показывают списки украденных данных. Длина помогает больше, чем хитрые знаки: каждый лишний символ умножает число вариантов.
+Четыре случайных слова легко запомнить и трудно угадать. А Билл Бёрр, который в 2003 году советовал часто менять пароли и вставлять спецзнаки, потом об этом пожалел.
+# 48
+A wall of lava lamps helps to protect the internet
+The company Cloudflare films about a hundred of them in its San Francisco lobby. The blobs never move in the same way twice.
+Computers on their own produce only seemingly random numbers, but secret keys need real chance. In London the firm uses swinging double pendulums.
+Интернет помогает защищать стена лавовых ламп
+Компания «Клаудфлэр» снимает на камеру около сотни таких ламп в своём вестибюле в Сан-Франциско. Капли в них никогда не движутся одинаково.
+Сами по себе компьютеры выдают лишь будто бы случайные числа, а секретным ключам нужна настоящая случайность. В Лондоне фирма использует двойные маятники.
+# 49
+Secret messages can be sent without a common secret
+In the 1970s Whitfield Diffie and Martin Hellman showed how two strangers can agree on a key in public. With RSA everyone has an open lock and a private key.
+It rests on the fact that multiplying two large primes is easy and splitting the result is terribly hard. The little padlock in the browser works like this.
+Тайное письмо можно послать, не условившись о секрете заранее
+В 1970-х Уитфилд Диффи и Мартин Хеллман показали, как двое незнакомцев могут договориться о ключе на виду у всех. А в системе RSA у каждого есть открытый замок и личный ключ.
+Всё держится на том, что перемножить два больших простых числа легко, а разложить результат страшно трудно. Так работает и замочек в браузере.
+# 50
+Quantum computers calculate with uncertain bits
+An ordinary bit is 0 or 1, and a qubit can be in a mixture of both until it is measured. Certain tasks could be solved much faster, though by no means all.
+Many need temperatures close to absolute zero. The smallest disturbance causes mistakes, and so a large part of the work is correcting errors.
+Квантовые компьютеры считают неопределёнными битами
+Обычный бит — это 0 или 1, а кубит, пока его не измерили, может быть смесью обоих. Некоторые задачи так решались бы намного быстрее, но далеко не все.
+Многим из них нужен холод близ абсолютного нуля. Малейшая помеха даёт ошибки, и большая часть труда уходит на их исправление.
+# 51
+A chess computer once made a move because of a bug
+In the first game against Garry Kasparov in 1997 Deep Blue could not decide and played a random move. Kasparov supposed a deep plan behind it.
+That is how one of its programmers told it later. The machine won the match by three and a half to two and a half; it could check 200 million positions a second.
+Шахматный компьютер однажды сделал ход из-за сбоя
+В первой партии с Гарри Каспаровым в 1997 году «Дип Блю» не смог выбрать и пошёл наугад. Каспаров же заподозрил глубокий замысел.
+Так позже рассказал один из программистов. Матч машина выиграла со счётом три с половиной на два с половиной; она проверяла 200 миллионов позиций в секунду.
+# 52
+A machine found a move in Go that no human would have played
+In 2016 AlphaGo played against Lee Sedol in Seoul. The chance of a person choosing move 37 was one in ten thousand, and commentators first took it for a mistake.
+In the fourth game Lee found an equally surprising move and won. It remained the only defeat of the program in the match.
+Машина сделала в го ход, который не пришёл бы в голову человеку
+В 2016 году в Сеуле «АльфаГо» играла с Ли Седолем. Вероятность, что человек сделает ход 37, была один к десяти тысячам, и комментаторы сочли его ошибкой.
+В четвёртой партии Ли нашёл столь же удивительный ответ и победил. Других поражений в матче у программы не было.
+# 53
+People poured out their hearts to a simple program in 1966
+ELIZA by Joseph Weizenbaum mostly turned sentences round into questions: You say you are sad? She was meant to parody a therapist.
+His secretary asked him to leave the room so that she could talk to it alone. Weizenbaum was shocked and became a critic of blind faith in computers.
+Простой программе люди изливали душу ещё в 1966 году
+«Элиза» Джозефа Вейценбаума в основном превращала фразы в вопросы: «Вы говорите, вам грустно?» Она пародировала психотерапевта.
+Секретарша попросила его выйти, чтобы поговорить с ней наедине. Вейценбаума это потрясло, и он стал критиком слепой веры в компьютеры.
+# 54
+Large language models guess the next word
+They are trained on huge amounts of text and calculate which piece of a word would fit best. From this simple task the ability arises to answer questions, translate and write programs.
+They can state wrong things with great confidence. The architecture used today, the transformer, was described in 2017 in the article Attention Is All You Need.
+Большие языковые модели угадывают следующее слово
+Их обучают на огромных массивах текста, и они вычисляют, какой кусочек слова подойдёт лучше. Из этой простой задачи вырастает умение отвечать на вопросы, переводить и писать программы.
+При этом они могут уверенно утверждать неверное. Нынешнее их устройство, «трансформер», описали в 2017 году.
+# 55
+A program predicted the shape of 200 million proteins
+How a chain of building blocks folds had occupied biologists for 50 years. In the laboratory a single structure could take months or years.
+AlphaFold learned from known examples, and in 2022 almost all known proteins could be looked up free of charge. Demis Hassabis and John Jumper received a Nobel Prize in 2024.
+Программа предсказала форму 200 миллионов белков
+Как складывается цепочка белка, биологи бились понять 50 лет. В лаборатории на одну структуру порой уходили месяцы и годы.
+«АльфаФолд» выучился на известных примерах, и в 2022 году почти все белки, известные науке, выложили бесплатно. В 2024-м Демис Хассабис и Джон Джампер получили Нобелевскую премию.
+# 56
+What is easy for us is hard for robots
+A computer can beat the world champion in chess but has trouble folding laundry. The researcher Hans Moravec pointed this out in the 1980s.
+Evolution has practised seeing and moving for hundreds of millions of years, and logical thinking only for a short time. So a one-year-old is a master where a machine is a beginner.
+Что легко нам, трудно роботам
+Компьютер обыграет чемпиона мира в шахматы, а сложить бельё ему нелегко. На это в 1980-х обратил внимание Ханс Моравек.
+Видеть и двигаться эволюция училась сотни миллионов лет, а рассуждать логически — совсем недолго. Поэтому годовалый малыш — мастер там, где машина новичок.
+# 57
+The first industrial robot appeared on television
+Unimate, thought up by George Devol, began lifting hot castings at a General Motors works in 1961. In 1966 it putted a golf ball, poured beer and conducted a band on the Tonight Show.
+There are now more than four million in factories. South Korea has the most in proportion to its workers.
+Первый промышленный робот выступал по телевизору
+«Юнимейт», придуманный Джорджем Деволом, в 1961 году стал поднимать горячие отливки на заводе «Дженерал моторс». А в 1966-м в вечернем шоу загнал мяч в лунку, налил пиво и продирижировал оркестром.
+Теперь на заводах больше четырёх миллионов роботов. Если считать на число рабочих, больше всего их в Южной Корее.
+# 58
+A robot vacuum cleaner bumps into things on purpose
+Early models drove in spirals and random lines and changed direction at every knock. In time they covered nearly the whole floor.
+Newer ones measure the room with lasers or cameras and draw a map. People give them names: in a survey a large share of owners had christened theirs.
+Первые роботы-пылесосы натыкались на мебель нарочно
+Они ездили спиралями и наугад и при каждом толчке меняли направление. Со временем так покрывался почти весь пол.
+Новые измеряют комнату лазером или камерой и рисуют карту. А люди дают им имена: в опросах в этом признавалась большая часть хозяев.
+# 59
+The word bit is short for binary digit
+It was printed for the first time in 1948 in an article by Claude Shannon, who thanked John Tukey for the idea. Eight bits make a byte.
+Shannon showed that any message can be measured in bits. At home he rode a unicycle while juggling and built a machine whose only task was to switch itself off.
+Слово «бит» сложено из «двоичная цифра»
+Впервые оно напечатано в 1948 году в статье Клода Шеннона, который поблагодарил за идею Джона Тьюки. Восемь бит составляют байт.
+Шеннон показал, что в битах можно измерить любое сообщение. А дома он жонглировал, катаясь на одноколёсном велосипеде, и собрал машинку, умевшую лишь выключать саму себя.
+# 60
+Alan Turing described the computer before one existed
+In 1936 he imagined a machine that reads signs on an endless tape, writes and moves on. Everything that can be computed at all can be done by it in principle.
+He also asked in 1950 whether machines can think, and suggested a test in conversation. In his spare time he ran the marathon in 2 hours 46 minutes.
+Алан Тьюринг описал компьютер, когда его ещё не было
+В 1936 году он вообразил машину, которая читает знаки на бесконечной ленте, пишет и движется дальше. В принципе ей по силам всё, что вообще можно вычислить.
+А в 1950-м он спросил, могут ли машины мыслить, и предложил проверять это в беседе. На досуге он бегал марафон за 2 часа 46 минут.
+# 61
+Languages for computers are named after coffee, snakes and people
+Java got its name from coffee, and Python from the comedians of Monty Python. Pascal and Ada honour a mathematician and the first woman programmer.
+There are several hundred in use and thousands in all. One, called Whitespace, consists only of spaces, tabs and line breaks.
+Языки программирования называют в честь кофе, комиков и учёных
+Java — это сорт кофе, а Python — вовсе не змея, а комики из «Монти Пайтон». Паскаль и Ада — математик и первая женщина-программист.
+Их тысячи, а в ходу несколько сотен. Есть и такой, Whitespace, где программа состоит только из пробелов, табуляций и переводов строки.
+# 62
+Grace Hopper taught computers to understand words
+In 1952 she presented one of the first compilers, a program that translates commands into machine code. People told her that computers could only do arithmetic.
+On her ideas COBOL was based, which still works in many banks. She used to hand out wires of 30 centimetres: so far does light travel in a billionth of a second.
+Грейс Хоппер научила компьютеры понимать слова
+В 1952 году она представила один из первых компиляторов — программу, переводящую команды в машинный код. Ей говорили, что компьютеры умеют только считать.
+На её идеях построен КОБОЛ, до сих пор работающий во многих банках. На лекциях она раздавала кусочки провода по 30 сантиметров: столько проходит свет за миллиардную долю секунды.
+# 63
+The cloud is a building full of fans
+Photos in the cloud lie on hard disks in halls as large as several football fields. Usually there are copies in at least two places.
+Data centres use around one and a half percent of the world's electricity, much of it for cooling. In Finland and Sweden their warmth heats homes.
+«Облако» — это здание, полное вентиляторов
+Фотографии из облака лежат на дисках в залах размером с несколько футбольных полей. Обычно копии есть хотя бы в двух местах.
+Дата-центры берут около полутора процентов всей электроэнергии мира, и немало уходит на охлаждение. В Финляндии и Швеции их теплом греют дома.
+# 64
+Microsoft sank a data centre in the sea
+In 2018 a steel tube with 855 servers was lowered to the seabed off the Orkney Islands. The cold water cooled it, and the air inside was replaced by nitrogen.
+After two years only an eighth as many computers had failed as on land. Nobody had bumped into them, and there was no oxygen to cause rust.
+«Майкрософт» утопила дата-центр в море
+В 2018 году стальную трубу с 855 серверами опустили на дно у Оркнейских островов. Охлаждала её холодная вода, а воздух внутри заменили азотом.
+За два года вышло из строя в восемь раз меньше машин, чем на суше. Никто их не задевал, и не было кислорода, от которого всё ржавеет.
+# 65
+The barcode was drawn in the sand
+In 1949 Joseph Woodland sat on the beach in Miami and thought of Morse code. He pulled dots and dashes downwards with four fingers and had thin and thick lines.
+The first article scanned in a shop was a packet of chewing gum, on 26 June 1974 in Troy, Ohio. Before that there had been a round version like a target.
+Штрихкод нарисовали на песке
+В 1949 году Джозеф Вудленд сидел на пляже в Майами и думал об азбуке Морзе. Он протянул точки и тире вниз четырьмя пальцами, и вышли тонкие и толстые линии.
+Первым товаром, просканированным в магазине, стала пачка жвачки — 26 июня 1974 года в городе Трой, Огайо. А ещё раньше придумали круглый вариант, похожий на мишень.
+# 66
+A QR code can be read even if part of it is missing
+Up to 30 percent may be dirty or covered, because the information is stored with corrections. That is why there is often room for a logo in the middle.
+Masahiro Hara developed it in Japan in 1994 for car parts. He got ideas from the board game Go, and the three squares tell the camera which way up it is.
+QR-код читается, даже если часть его испорчена
+Можно запачкать или закрыть до 30 процентов: данные записаны с запасом. Поэтому в середину часто ставят логотип.
+Разработал его в 1994 году японец Масахиро Хара для автомобильных деталей. Подсказала идею доска для игры го, а три квадрата по углам говорят камере, где верх.
+# 67
+The magnetic strip on bank cards was attached with an iron
+In the 1960s Forrest Parry of IBM could not get a piece of tape to stick to plastic. His wife Dorothea was ironing and offered him the iron.
+Chips have since proved much safer, because they answer a new question every time. The number on the card contains a check digit against typing mistakes.
+Магнитную полосу на карту приклеили утюгом
+В 1960-х Форресту Парри из IBM никак не удавалось закрепить ленту на пластике. Его жена Доротея как раз гладила и предложила утюг.
+Чип оказался гораздо надёжнее полосы: он каждый раз отвечает на новый вопрос. А в номере карты есть проверочная цифра от опечаток.
+# 68
+Contactless cards have no battery
+The reader sends out a magnetic field, and a coil in the card draws a little electricity from it. That is enough for the chip to answer.
+It works only over a few centimetres. Pets have similar chips under the skin the size of a grain of rice, and library books have them too.
+В бесконтактной карте нет батарейки
+Терминал создаёт магнитное поле, а катушка в карте добывает из него немного электричества. Чипу этого хватает, чтобы ответить.
+Работает это лишь на расстоянии нескольких сантиметров. Такие же чипы размером с рисинку вживляют под кожу домашним питомцам, есть они и в библиотечных книгах.
+# 69
+Wi-Fi and microwave ovens share the same waves
+Both work at about 2.4 gigahertz, a range that anyone may use without a licence. An oven that leaks a little can slow down the connection next to it.
+The difference is in power: an oven has around 800 watts, a router a tenth of a watt. In Australia mysterious signals from a telescope turned out in 2015 to come from the staff's microwave.
+У вайфая и микроволновки одни и те же волны
+Обе работают на частоте около 2,4 гигагерца, которой можно пользоваться без разрешения. Если печь чуть «протекает», связь рядом может замедлиться.
+Разница в мощности: у печи около 800 ватт, у роутера десятая доля ватта. А в Австралии загадочные сигналы телескопа в 2015 году оказались от микроволновки на кухне сотрудников.
+# 70
+Speech recognition began with ten figures
+In 1952 Audrey at Bell Labs understood the digits from zero to nine if its inventor spoke them slowly. It filled a rack almost two metres high.
+A toy dog of the 1920s, Radio Rex, had already jumped out of its kennel when it heard its name. It reacted to the vowel, so many other words worked as well.
+Распознавание речи начиналось с десяти цифр
+В 1952 году «Одри» из «Лабораторий Белла» понимала цифры от нуля до девяти, если их медленно произносил её создатель. Занимала она стойку почти в два метра.
+А игрушечная собачка 1920-х «Радио Рекс» выскакивала из будки, услышав своё имя. Реагировала она на гласный, так что годились и многие другие слова.
+# 71
+The voice of Siri did not know that she was Siri
+In 2005 Susan Bennett read meaningless sentences in her home studio for a month, four hours a day. In 2011 friends told her that she was speaking from a telephone.
+The words are cut into tiny pieces and joined anew. Modern systems need only a few minutes of a voice and create the sound with neural networks.
+Голос Siri не знал, что станет голосом Siri
+В 2005 году Сьюзан Беннетт месяц по четыре часа в день читала в домашней студии бессмысленные фразы. А в 2011-м друзья сообщили ей, что она говорит из телефона.
+Записи режут на крошечные кусочки и складывают заново. Нынешним системам хватает нескольких минут голоса, а звук создают нейросети.
+# 72
+A phone camera can show the light of a remote control
+Point the remote at the lens and press a button: often a violet flicker appears. Our eyes do not see infrared, but the sensor does.
+Some phones filter it out, so the front camera is usually better for the trick. The remote sends its commands as quick flashes, a different pattern for each button.
+Камера телефона видит невидимый свет пульта
+Направьте пульт в объектив и нажмите кнопку: часто появится фиолетовое мерцание. Глаз не видит инфракрасного света, а матрица видит.
+Некоторые телефоны его отсекают, и для фокуса лучше подходит фронтальная камера. Команды пульт передаёт быстрыми вспышками, для каждой кнопки свой узор.
+# 73
+A phone photo is put together from many pictures
+The camera is already recording before you press the button. A program chooses the sharpest parts from up to a dozen or more frames and joins them.
+So bright sky and dark shadow can be seen together, and night becomes day. The colours are partly guessed, since each point of the sensor measures only one of three.
+Фото в телефоне складывается из множества снимков
+Камера снимает ещё до того, как вы нажмёте кнопку. Программа берёт из десятка кадров самые резкие и удачные части и соединяет их.
+Поэтому видны сразу и яркое небо, и тёмные тени, а ночь превращается в день. Цвета же отчасти угаданы: каждая точка матрицы измеряет лишь один из трёх.
+# 74
+A phone knows which way up it is because of tiny weights
+Inside a chip a comb of silicon hangs on springs thinner than a hair. If the phone is tilted, it bends, and the electrical charge changes.
+The same part counts steps and opens the airbag in cars. Phones all over the world use it to warn of earthquakes a few seconds in advance.
+Телефон знает, где верх, благодаря крошечным грузикам
+Внутри чипа на пружинках тоньше волоса висит кремниевая гребёнка. При наклоне она прогибается, и меняется электрический заряд.
+Такая же деталь считает шаги и раскрывает подушку безопасности в машине. А ещё телефоны по всему миру с её помощью за несколько секунд предупреждают о землетрясениях.
+# 75
+Computers are recycled for gold
+A tonne of old circuit boards holds more gold than a tonne of ore, often ten times as much or more. Copper, silver and palladium are in it too.
+The medals for the Olympic Games in Tokyo were made of metal from old telephones and laptops. About six million telephones were collected.
+Из старых компьютеров добывают золото
+В тонне старых плат золота больше, чем в тонне руды, часто раз в десять и даже сильнее. Есть там и медь, и серебро, и палладий.
+Медали Олимпиады в Токио отлили из металла старых телефонов и ноутбуков. Одних телефонов собрали около шести миллионов.
+# 76
+The Antikythera mechanism is a computer about 2,000 years old
+In 1901 divers brought up a lump of bronze from a wreck off a Greek island. X-rays showed at least 30 gears inside.
+By turning a handle one could see the positions of the Sun and Moon, eclipses and the dates of the games. Nothing so complicated is known for more than a thousand years afterwards.
+Антикитерскому механизму, древнему «компьютеру», около 2000 лет
+В 1901 году у греческого острова водолазы подняли с затонувшего корабля комок бронзы. Рентген показал внутри не меньше 30 шестерёнок.
+Повернув ручку, можно было узнать положение Солнца и Луны, затмения и даты игр. Ничего столь же сложного не известно ещё больше тысячи лет.
+# 77
+Punched cards controlled looms before they controlled computers
+In 1804 Joseph-Marie Jacquard in Lyon had patterns woven according to holes in cardboard. A portrait of him in silk needed about 24,000 cards.
+Herman Hollerith counted the American census of 1890 with cards. His company later became part of IBM.
+Перфокарты управляли станками раньше, чем компьютерами
+В 1804 году лионский ткач Жозеф Мари Жаккар стал задавать узоры дырочками в картоне. На его собственный шёлковый портрет ушло около 24 000 карт.
+Герман Холлерит обработал с помощью карт американскую перепись 1890 года. Его фирма позже вошла в состав IBM.
+# 78
+A calculating engine of the nineteenth century was built only in 1991
+Charles Babbage had planned an engine of brass wheels that calculates without mistakes. For lack of money and patience it was never finished.
+For his 200th birthday the Science Museum in London built his Difference Engine No. 2 with the precision of his time. It weighs about five tonnes and works perfectly.
+Вычислительную машину XIX века построили только в 1991 году
+Чарлз Бэббидж задумал механизм из латунных колёс, считающий без ошибок. Но денег и терпения не хватило, и он остался на бумаге.
+К двухсотлетию изобретателя лондонский Музей науки собрал его «Разностную машину № 2» с точностью той эпохи. Весит она около пяти тонн и работает безупречно.
+# 79
+One of the first computers was begun in a parents' living room
+Konrad Zuse said that he was simply too lazy to calculate. In 1941 in Berlin he finished the Z3 with 2,600 telephone relays.
+The programs were fed in on punched film. Hardly anyone abroad knew of the machine, and it was destroyed in 1943.
+Один из первых компьютеров начинался в родительской гостиной
+Конрад Цузе говорил, что ему просто лень было считать. В 1941 году в Берлине он закончил Z3 из 2600 телефонных реле.
+Программы вводили на перфорированной киноплёнке. За границей о машине почти никто не знал, а в 1943 году она погибла.
+# 80
+A Soviet computer counted in threes
+Setun, built at Moscow University in 1958 under Nikolay Brusentsov, used minus one, zero and one instead of only two digits. It needed fewer parts and was reliable.
+About fifty were made. Then binary machines won, but the ternary logic is still admired for its elegance.
+Советский компьютер считал тройками
+«Сетунь», построенная в Московском университете в 1958 году под руководством Николая Брусенцова, работала с минус единицей, нулём и единицей. Деталей ей требовалось меньше, и была она надёжной.
+Сделали таких около пятидесяти. Потом победили двоичные машины, но троичной логикой восхищаются до сих пор.
+# 81
+Linux began as a hobby
+In August 1991 the student Linus Torvalds in Helsinki wrote that he was making a free operating system, just a hobby, nothing big and professional. Today it runs on all of the 500 fastest computers in the world.
+Android phones and most servers are based on it as well. The penguin was chosen because one had once nibbled at him, he says.
+Linux начинался как хобби
+В августе 1991 года хельсинкский студент Линус Торвальдс написал, что делает свободную операционную систему: «просто хобби, ничего большого». Теперь она на всех 500 самых быстрых компьютерах мира.
+На ней основаны и «Андроид», и большинство серверов. А пингвина выбрали потому, что один такой, по словам Линуса, его когда-то клюнул.
+# 82
+Eleven lines of code stopped thousands of programs
+In 2016 a programmer angrily removed his small packages from a public library. One, left-pad, only added spaces to the beginning of a text.
+Countless projects depended on it without knowing, and suddenly nothing could be built. After about two hours it was put back.
+Одиннадцать строк кода остановили тысячи программ
+В 2016 году рассерженный программист удалил свои маленькие пакеты из общей библиотеки. Один из них, left-pad, всего лишь добавлял пробелы в начало текста.
+От него, сами того не зная, зависели бесчисленные проекты, и вдруг ничего не собиралось. Часа через два его вернули.
+# 83
+Programs almost always contain mistakes
+Experienced teams reckon with a few errors per thousand lines. A modern car has around 100 million lines of code, more than a passenger jet.
+Donald Knuth paid a cheque of 2.56 dollars to everyone who found a mistake in his books. Most people framed it rather than cash it.
+Ошибки есть почти в любой программе
+Опытные команды считают, что на тысячу строк их приходится несколько. А в современном автомобиле около 100 миллионов строк кода — больше, чем в пассажирском самолёте.
+Дональд Кнут платил чек на 2,56 доллара каждому, кто нашёл ошибку в его книгах. Чеки обычно не обналичивали, а вешали в рамку.
+# 84
+The best way to find an error may be to tell a duck
+Programmers put a rubber duck on the desk and explain the program to it line by line. While speaking they often notice for themselves what is wrong.
+The method was made known by the book The Pragmatic Programmer of 1999. It works with teddy bears and patient colleagues too.
+Найти ошибку помогает резиновая уточка
+Программист ставит её на стол и строка за строкой объясняет, что делает программа. Нередко, проговаривая, он сам замечает, что не так.
+Способ прославила книга «Программист-прагматик» 1999 года. Годятся и плюшевый мишка, и терпеливый коллега.
+# 85
+Writing can be stored in DNA
+Four building blocks stand for zeros and ones. In 2012 George Church's team at Harvard put a whole book into it, and others have stored music and pictures.
+A gram could in theory hold hundreds of millions of gigabytes and last for thousands of years if kept cool. Writing and reading are still slow and very expensive.
+Книгу можно записать в ДНК
+Четыре её «буквы» обозначают нули и единицы. В 2012 году группа Джорджа Чёрча из Гарварда поместила туда целую книгу, другие записывали музыку и картинки.
+Грамм теоретически вместит сотни миллионов гигабайт и в прохладе сохранит их тысячи лет. Но писать и читать пока медленно и очень дорого.
+# 86
+Old tapes are used by the most modern companies
+A cassette with a kilometre of magnetic tape holds many terabytes and needs no electricity on the shelf. It is cheaper than a hard disk and safe from hackers when it is taken out.
+CERN and film studios keep their archives in this way. In 2011 Google restored lost e-mails from tape.
+Самые современные компании хранят данные на магнитной ленте
+В кассете с километром ленты помещаются десятки терабайт, и на полке ей не нужно электричество. Это дешевле дисков, а вынутую кассету не взломать.
+Так держат архивы ЦЕРН и киностудии. А «Гугл» в 2011 году восстановил с лент пропавшие письма пользователей.
+# 87
+Digital files can be less durable than parchment
+Hard disks last some five to ten years, and burned discs a few decades at best. Then there is the problem that nobody has the right device or program any more.
+In 1986 the BBC stored a picture of Britain on laser discs. After about fifteen years they could hardly be read, unlike the Domesday Book of 1086.
+Цифровые записи могут быть недолговечнее пергамента
+Жёсткий диск служит лет пять-десять, записанный компакт-диск — в лучшем случае несколько десятилетий. А потом уже ни у кого нет нужного устройства или программы.
+В 1986 году Би-би-си записала портрет Британии на лазерные диски. Лет через пятнадцать их едва могли прочесть, а книга 1086 года читается до сих пор.
+# 88
+A vault in the Arctic keeps computer programs
+In an old coal mine on Spitsbergen rolls of film lie in the permafrost. In 2020 GitHub stored the code of thousands of public projects there as tiny black and white patterns.
+It should last for 1,000 years. A guide explains in several languages how to decode it, in case nobody knows what a computer is.
+В Арктике хранят компьютерные программы на тысячу лет
+В старой угольной шахте на Шпицбергене в вечной мерзлоте лежат катушки плёнки. В 2020 году «Гитхаб» поместил туда код множества открытых проектов в виде крошечных чёрно-белых узоров.
+К ним приложено руководство на нескольких языках — на случай, если потомки не будут знать, что такое компьютер.
+# 89
+Sending a letter by pigeon can be faster than the internet
+In 2009 a South African company let a pigeon named Winston carry a memory card over about 80 kilometres. With loading, it took some two hours; in that time only four percent had gone through the line.
+For enormous amounts of data lorries full of hard disks are used even now. An April joke of 1990 described the rules for internet by pigeon.
+Голубь с картой памяти может обогнать интернет
+В 2009 году южноафриканская компания послала голубя Уинстона с картой памяти километров за 80. Вместе с копированием ушло часа два; по линии за это время прошло четыре процента.
+Огромные массивы данных и теперь возят грузовиками с дисками. А правила «интернета через голубей» описала ещё первоапрельская шутка 1990 года.
+# 90
+Error 404 has nothing to do with a room at CERN
+It is told that the first web server stood in room 404. But the figures follow a system: 4 means that the request was faulty, and 04 that the page was not found.
+There is also the code 418, I'm a teapot. It comes from an April joke of 1998 about coffee pots on the internet, and programmers saved it from being deleted.
+Ошибка 404 не связана ни с какой комнатой в ЦЕРНе
+Рассказывают, что в комнате 404 стоял первый веб-сервер. На деле цифры — это система: 4 значит, что неверен запрос, а 04 — что страница не найдена.
+Есть и код 418: «Я — чайник». Он взят из первоапрельской шутки 1998 года о кофейниках в интернете, и программисты отстояли его от удаления.
+# 91
+A mobile network is divided like a honeycomb
+Every cell has its own mast, and neighbours use different frequencies. When you travel, your call is handed over from one to the next unnoticed.
+Hence the English name cell phone. The idea came from Bell Labs in 1947, but the technology for it was missing for decades.
+Мобильная сеть устроена как пчелиные соты
+В каждой ячейке своя вышка, а у соседних разные частоты. Когда вы едете, разговор незаметно передают от одной к другой.
+Отсюда и слово «сотовый». Мысль появилась в «Лабораториях Белла» в 1947 году, но нужной техники не было ещё десятилетиями.
+# 92
+Phones are switched off in aeroplanes mainly to spare the networks
+No crash is known to have been caused by a passenger's telephone. But from high above, a phone reaches hundreds of masts at once and searches with full power.
+Pilots sometimes hear a buzzing in their headphones. In many aircraft there is now a small station on board, and calls go by satellite.
+Режим полёта бережёт в основном наземные сети
+Ни одной катастрофы из-за телефона пассажира не известно. Но с высоты он достаёт сразу до сотен вышек и ищет связь на полной мощности.
+Пилоты иногда слышат в наушниках жужжание. Во многих самолётах уже есть своя маленькая станция, а связь идёт через спутник.
+# 93
+Emergency calls work even without a SIM card in many countries
+The number 112 is valid throughout the European Union and in many other countries, including Russia. The phone may use any network that it can reach.
+In Britain it is 999, chosen in 1937 because it was easy to find on the dial in the dark. Phones can also send the exact position automatically.
+Во многих странах 112 можно набрать и без сим-карты
+Номер действует во всём Евросоюзе, в России и ещё во многих странах. Телефон при этом вправе взять любую сеть, до какой дотянется.
+В Британии звонят 999: в 1937 году эти цифры выбрали потому, что их легко найти на диске в темноте. А телефон умеет сам передавать точное место.
+# 94
+A phone keyboard secretly changes the size of its keys
+When you type th, the area around e becomes larger, since an e probably follows. Nobody sees it, but one makes fewer mistakes.
+Ken Kocienda worked out the iPhone's keyboard, after early versions had often failed. Fingers usually land a little lower than intended, and the program reckons with that as well.
+Экранная клавиатура незаметно меняет размер клавиш
+Набрали «прив» — и область вокруг «е» становится больше: скорее всего, дальше будет она. Этого не видно, но опечаток меньше.
+Клавиатуру айфона после множества неудач придумал Кен Косьенда. Учитывает программа и то, что палец обычно попадает чуть ниже, чем метил.
+# 95
+The clock in a computer runs on a piece of quartz
+Quartz vibrates evenly when a voltage is applied. In a watch it does so 32,768 times a second, since halving this number fifteen times gives exactly one.
+Seiko sold the first quartz wristwatch at Christmas 1969 for the price of a small car. On the net computers compare their time with atomic clocks.
+Часы в компьютере идут благодаря кусочку кварца
+Под напряжением кварц равномерно колеблется. В часах он делает это 32 768 раз в секунду: если поделить это число пополам пятнадцать раз, выйдет ровно одна секунда.
+Первые кварцевые наручные часы «Сейко» продала под Рождество 1969 года по цене небольшого автомобиля. А через сеть компьютеры сверяются с атомными часами.
+# 96
+Google's first storage was housed in Lego
+In 1996 the students Larry Page and Sergey Brin needed much room for data and had little money. They put ten hard disks of four gigabytes each into a case built of toy bricks.
+It could easily be made larger. The original is at Stanford University. All 40 gigabytes would fit on a fingernail-sized card today.
+Первое хранилище «Гугла» собрали из «Лего»
+В 1996 году студентам Ларри Пейджу и Сергею Брину нужно было много места для данных, а денег было мало. Десять дисков по четыре гигабайта они поставили в корпус из детского конструктора.
+Его было легко расширить. Оригинал хранится в Стэнфорде. А все 40 гигабайт теперь уместились бы на карточке с ноготь.
+# 97
+A 3D printer can print another printer, at least partly
+In 2005 Adrian Bowyer in Bath started the RepRap project. In 2008 one of the machines made the plastic parts for a copy of itself.
+The first method, hardening liquid plastic with light, was patented by Chuck Hull in 1986. Now hearing aids, teeth and rocket engines are printed.
+3D-принтер может напечатать детали для другого принтера
+В 2005 году Адриан Боуэр из Бата начал проект RepRap. В 2008-м одна из машин изготовила пластиковые части для собственной копии.
+Первый способ, затвердевание жидкого пластика под светом, запатентовал в 1986 году Чак Халл. Теперь печатают слуховые аппараты, зубы и ракетные двигатели.
+# 98
+In virtual reality the brain believes what the eyes say
+If the picture follows the head late, one feels sick, because the eyes and the organ of balance contradict each other. So the delay has to be under about 20 thousandths of a second.
+Hospitals use such glasses to take patients' minds off pain. People with a fear of heights practise on virtual balconies.
+В виртуальной реальности мозг верит глазам
+Если картинка отстаёт от поворота головы, начинает мутить: глаза и орган равновесия противоречат друг другу. Поэтому задержка должна быть меньше примерно 20 тысячных секунды.
+В больницах такие очки отвлекают пациентов от боли. А боящиеся высоты тренируются на виртуальных балконах.
+# 99
+A telegram was long the fastest message in the world
+In 1844 Samuel Morse sent the words What hath God wrought from Washington to Baltimore. Before that news travelled hardly faster than a horse.
+Payment was by the word, so people wrote briefly. India closed its state telegram service only in 2013, and queues formed on the last day.
+Телеграмма долго была самым быстрым письмом в мире
+В 1844 году Сэмюэл Морзе передал из Вашингтона в Балтимор слова «Чудны дела твои, Господи». До этого новости ехали немногим быстрее лошади.
+Платили за каждое слово, и потому писали коротко. Индия закрыла государственный телеграф лишь в 2013 году, и в последний день выстроились очереди.
+# 100
+Voyager's computers have less memory than a digital photo
+Each of the two probes, launched in 1977, has around 70 kilobytes in all. They still answer, although a signal to Voyager 1 takes about a day each way.
+In 2023 Voyager 1 sent only nonsense because a memory chip had failed. Engineers moved the program to other places bit by bit, and in 2024 it spoke clearly again.
+Памяти у «Вояджеров» меньше, чем занимает одно фото
+У каждого из двух аппаратов, запущенных в 1977 году, всего около 70 килобайт. Они до сих пор отвечают, хотя сигнал до «Вояджера-1» идёт около суток в одну сторону.
+В 2023 году «Вояджер-1» стал слать бессмыслицу: отказала микросхема памяти. Инженеры по кускам перенесли программу в другие ячейки, и в 2024-м он заговорил понятно.

@@ -1,0 +1,197 @@
+# 01-01
+b|1879|E. M. Forster|English novelist, author of A Room with a View|Эдвард Форстер|английский писатель, автор «Комнаты с видом»
+b|1894|Satyendra Nath Bose|Indian physicist; the bosons are named after him|Шатьендранат Бозе|индийский физик, в честь которого названы бозоны
+b|1919|J. D. Salinger|American writer, author of The Catcher in the Rye|Джером Сэлинджер|американский писатель, автор «Над пропастью во ржи»
+e|1801|Giuseppe Piazzi in Palermo discovered Ceres, the first and largest body found in the asteroid belt.|Джузеппе Пиацци в Палермо открыл Цереру — первое и самое крупное тело в поясе астероидов.
+e|1818|Mary Shelley's Frankenstein came out without the author's name on it.|Вышел «Франкенштейн» Мэри Шелли — без имени автора на обложке.
+e|1983|The computers of the ARPANET switched to the TCP/IP rules on which the internet still runs.|Компьютеры сети ARPANET перешли на правила TCP/IP, по которым интернет работает до сих пор.
+# 01-02
+b|1822|Rudolf Clausius|German physicist who introduced the idea of entropy|Рудольф Клаузиус|немецкий физик, который ввёл понятие энтропии
+b|1920|Isaac Asimov|writer who thought up the three laws of robotics|Айзек Азимов|писатель, придумавший три закона робототехники
+e|1921|Karel Čapek's play R.U.R., which gave the world the word robot, had an early staging in Hradec Králové.|В Градец-Кралове сыграли пьесу Карела Чапека «R.U.R.» — из неё пришло слово «робот».
+e|1959|Luna 1 was launched. It missed the Moon and became the first spacecraft to orbit the Sun.|Стартовала «Луна-1». Она прошла мимо Луны и первой из аппаратов вышла на орбиту вокруг Солнца.
+e|2004|The Stardust probe flew past the comet Wild 2 and collected dust that it later brought to Earth.|Зонд «Стардаст» пролетел мимо кометы Вильда 2 и собрал пыль, которую потом доставил на Землю.
+e|1870|Work began on the Brooklyn Bridge in New York. It took more than 13 years.|В Нью-Йорке начали строить Бруклинский мост. Работа заняла больше 13 лет.
+# 01-03
+b|1892|J. R. R. Tolkien|author of The Hobbit and The Lord of the Rings|Джон Р. Р. Толкин|автор «Хоббита» и «Властелина колец»
+b|1929|Sergio Leone|Italian director who reinvented the western|Серджо Леоне|итальянский режиссёр, заново придумавший вестерн
+b|1969|Michael Schumacher|racing driver, seven times Formula One champion|Михаэль Шумахер|гонщик, семикратный чемпион «Формулы-1»
+e|1957|The Hamilton company presented the first electric wristwatch. It ran on a battery and never needed winding.|Компания «Гамильтон» показала первые электрические наручные часы: они шли от батарейки, и заводить их не требовалось.
+e|2019|China's Chang'e 4 made the first soft landing on the far side of the Moon.|Китайский аппарат «Чанъэ-4» впервые мягко сел на обратной стороне Луны.
+# 01-04
+b|1643|Isaac Newton|who described gravity and the laws of motion|Исаак Ньютон|описал тяготение и законы движения
+b|1785|Jacob Grimm|linguist who collected fairy tales with his brother|Якоб Гримм|языковед, собиравший с братом сказки
+b|1809|Louis Braille|who gave blind people an alphabet for the fingers|Луи Брайль|дал слепым азбуку, которую читают пальцами
+e|1958|Sputnik 1, the first artificial satellite, fell from orbit and burned up after three months in space.|Первый искусственный спутник сошёл с орбиты и сгорел, пробыв в космосе три месяца.
+e|2010|The Burj Khalifa in Dubai, 828 metres high, opened as the tallest building in the world.|В Дубае открылась Бурдж-Халифа высотой 828 метров — самое высокое здание мира.
+# 01-05
+b|1932|Umberto Eco|Italian scholar and author of The Name of the Rose|Умберто Эко|итальянский учёный, автор романа «Имя розы»
+b|1941|Hayao Miyazaki|director of Spirited Away and My Neighbor Totoro|Хаяо Миядзаки|режиссёр «Унесённых призраками» и «Моего соседа Тоторо»
+b|1946|Diane Keaton|American actress, star of Annie Hall|Дайан Китон|американская актриса, звезда «Энни Холл»
+e|1875|The Palais Garnier, the opera house with the famous grand staircase, was inaugurated in Paris.|В Париже торжественно открыли Оперу Гарнье со знаменитой парадной лестницей.
+e|1933|Construction of the Golden Gate Bridge began in San Francisco Bay.|В заливе Сан-Франциско начали строить мост «Золотые Ворота».
+e|2005|Astronomers at Palomar discovered Eris. Because of it Pluto was later no longer counted as a planet.|Астрономы Паломарской обсерватории открыли Эриду. Из-за неё Плутон потом перестали считать планетой.
+# 01-06
+b|1832|Gustave Doré|French artist who illustrated Dante and Don Quixote|Гюстав Доре|французский художник, иллюстратор Данте и «Дон Кихота»
+b|1872|Alexander Scriabin|Russian composer who wanted music to be seen as colour|Александр Скрябин|композитор, мечтавший соединить музыку с цветом
+b|1955|Rowan Atkinson|English actor, known everywhere as Mr Bean|Роуэн Аткинсон|английский актёр, известный всем как мистер Бин
+e|1838|Alfred Vail and his colleagues demonstrated a telegraph that worked with signals of dots and dashes.|Альфред Вейл с коллегами показал телеграф, передававший сигналы точками и тире.
+e|1912|Alfred Wegener first presented his theory that the continents move. Most geologists did not believe him.|Альфред Вегенер впервые рассказал о движении материков. Большинство геологов ему не поверило.
+# 01-07
+b|1964|Nicolas Cage|American actor, winner of an Oscar for Leaving Las Vegas|Николас Кейдж|американский актёр, «Оскар» за «Покидая Лас-Вегас»
+b|1858|Eliezer Ben-Yehuda|who made Hebrew an everyday language again|Элиэзер Бен-Йехуда|вернул ивриту жизнь разговорного языка
+e|1610|Galileo saw the large moons of Jupiter for the first time and at first took them for small stars.|Галилей впервые увидел большие спутники Юпитера и поначалу принял их за звёздочки.
+e|1785|Jean-Pierre Blanchard and John Jeffries flew across the English Channel in a balloon. To stay up, they threw almost everything overboard.|Жан-Пьер Бланшар и Джон Джеффрис перелетели Ла-Манш на воздушном шаре. Чтобы не упасть, они выбросили за борт почти всё.
+e|1954|In New York a computer translated Russian sentences into English in public for the first time.|В Нью-Йорке компьютер впервые на публике перевёл русские фразы на английский.
+# 01-08
+b|1823|Alfred Russel Wallace|naturalist who found natural selection independently of Darwin|Альфред Уоллес|натуралист, открывший естественный отбор независимо от Дарвина
+b|1935|Elvis Presley|American singer, the king of rock and roll|Элвис Пресли|американский певец, король рок-н-ролла
+b|1942|Stephen Hawking|physicist who studied black holes and wrote A Brief History of Time|Стивен Хокинг|физик, исследователь чёрных дыр, автор «Краткой истории времени»
+b|1947|David Bowie|English musician who kept changing his image|Дэвид Боуи|английский музыкант, всю жизнь менявший образы
+e|1889|Herman Hollerith received a patent for a machine that counted with punched cards. His firm later became part of IBM.|Герман Холлерит получил патент на машину, считавшую по перфокартам. Его фирма позже вошла в IBM.
+e|1994|Valeri Polyakov left for the space station Mir and stayed for 437 days, still the longest single space flight.|Валерий Поляков улетел на станцию «Мир» и провёл там 437 суток — это до сих пор самый долгий полёт.
+# 01-09
+b|1890|Karel Čapek|Czech writer whose play introduced the word robot|Карел Чапек|чешский писатель, в пьесе которого появилось слово «робот»
+b|1908|Simone de Beauvoir|French philosopher and novelist|Симона де Бовуар|французская писательница и философ
+b|1944|Jimmy Page|guitarist of Led Zeppelin|Джимми Пейдж|гитарист группы Led Zeppelin
+e|1793|Jean-Pierre Blanchard made the first balloon flight in America. It lasted about 45 minutes.|Жан-Пьер Бланшар совершил первый в Америке полёт на воздушном шаре. Он длился около 45 минут.
+e|1992|Aleksander Wolszczan and Dale Frail announced the first confirmed planets outside the solar system. They circle a pulsar.|Александр Вольщан и Дейл Фрейл объявили о первых подтверждённых планетах за пределами Солнечной системы. Они вращаются вокруг пульсара.
+e|2007|Steve Jobs showed the first iPhone in San Francisco.|Стив Джобс показал в Сан-Франциско первый айфон.
+# 01-10
+b|1883|Aleksey Tolstoy|Russian writer, author of Aelita and the Buratino story|Алексей Толстой|писатель, автор «Аэлиты» и «Золотого ключика»
+b|1938|Donald Knuth|computer scientist, author of The Art of Computer Programming|Дональд Кнут|учёный, автор «Искусства программирования»
+b|1945|Rod Stewart|British singer with an unmistakable husky voice|Род Стюарт|британский певец с узнаваемым хриплым голосом
+e|1863|The first underground railway in the world opened to passengers in London. The trains were pulled by steam engines.|В Лондоне пустила пассажиров первая в мире подземная железная дорога. Поезда тянули паровозы.
+e|1927|Fritz Lang's Metropolis, one of the first great science fiction films, had its premiere in Berlin.|В Берлине прошла премьера «Метрополиса» Фрица Ланга — одного из первых больших фантастических фильмов.
+# 01-11
+b|1842|William James|one of the founders of modern psychology|Уильям Джеймс|один из основателей современной психологии
+b|1906|Albert Hofmann|Swiss chemist, the first to make LSD|Альберт Хофман|швейцарский химик, первым получивший ЛСД
+e|1787|William Herschel discovered Titania and Oberon, two moons of Uranus. They are named after Shakespeare's fairies.|Уильям Гершель открыл Титанию и Оберон — спутники Урана, названные в честь волшебных героев Шекспира.
+e|1922|Leonard Thompson, aged 13, became the first person with diabetes to be given an injection of insulin.|Леонард Томпсон, 13 лет, первым из больных диабетом получил укол инсулина.
+e|1935|Amelia Earhart became the first person to fly alone from Hawaii to California.|Амелия Эрхарт первой в одиночку перелетела с Гавайев в Калифорнию.
+# 01-12
+b|1628|Charles Perrault|French author of Puss in Boots and Cinderella|Шарль Перро|французский сказочник, автор «Кота в сапогах» и «Золушки»
+b|1876|Jack London|American writer, author of White Fang and Martin Eden|Джек Лондон|американский писатель, автор «Белого Клыка» и «Мартина Идена»
+b|1949|Haruki Murakami|Japanese novelist and marathon runner|Харуки Мураками|японский писатель и марафонец
+e|1967|James Bedford, a retired psychology professor, became the first person to be frozen after death in the hope of being revived.|Джеймс Бедфорд, профессор психологии на пенсии, стал первым, кого после смерти заморозили в надежде оживить.
+e|2007|Comet McNaught was so bright around this day that it could be seen beside the Sun in daylight.|Комета Макнота в эти дни была так ярка, что её видели днём рядом с Солнцем.
+# 01-13
+b|1864|Wilhelm Wien|physicist who explained how colour shows the temperature of a hot body|Вильгельм Вин|физик, объяснивший, как цвет выдаёт температуру нагретого тела
+b|1927|Sydney Brenner|biologist who made a tiny worm famous in science|Сидней Бреннер|биолог, прославивший в науке крошечного червя
+b|1977|Orlando Bloom|English actor, Legolas in The Lord of the Rings|Орландо Блум|английский актёр, Леголас во «Властелине колец»
+e|1942|Henry Ford received a patent for a car with body panels of plastic, partly made from soybeans.|Генри Форд получил патент на автомобиль с кузовом из пластика, который делали в том числе из сои.
+e|1610|Galileo noticed a fourth moon of Jupiter, Ganymede. It is the largest in the solar system.|Галилей заметил у Юпитера четвёртый спутник — Ганимед. Он самый большой в Солнечной системе.
+# 01-14
+b|1841|Berthe Morisot|one of the leading painters of Impressionism|Берта Моризо|одна из главных художниц импрессионизма
+b|1875|Albert Schweitzer|doctor, organist and philosopher who ran a hospital in Africa|Альберт Швейцер|врач, органист и философ, основавший больницу в Африке
+b|1925|Yukio Mishima|Japanese writer, author of The Temple of the Golden Pavilion|Юкио Мисима|японский писатель, автор «Золотого храма»
+e|1900|Puccini's opera Tosca had its premiere in Rome.|В Риме прошла премьера оперы Пуччини «Тоска».
+e|2005|The Huygens probe landed on Titan, a moon of Saturn. No craft has ever landed farther from Earth.|Зонд «Гюйгенс» сел на Титан, спутник Сатурна. Дальше от Земли ещё никто не садился.
+# 01-15
+b|1622|Molière|baptised on this day; French author of comedies such as Tartuffe|Мольер|крещён в этот день; французский комедиограф, автор «Тартюфа»
+b|1850|Sofia Kovalevskaya|mathematician, professor in Stockholm|Софья Ковалевская|математик, профессор в Стокгольме
+b|1850|Mihai Eminescu|the best-loved Romanian poet|Михай Эминеску|самый любимый поэт Румынии
+e|1759|The British Museum opened to the public. Admission was free from the start.|Британский музей открылся для публики. Вход был бесплатным с самого начала.
+e|1892|James Naismith published the rules of a new game, basketball.|Джеймс Нейсмит опубликовал правила новой игры — баскетбола.
+e|2001|Wikipedia went online. Within the first year it had about 20,000 articles.|Заработала Википедия. За первый год в ней набралось около 20 000 статей.
+# 01-16
+b|1932|Dian Fossey|zoologist who lived among mountain gorillas|Дайан Фосси|зоолог, жившая среди горных горилл
+b|1933|Susan Sontag|American writer, author of On Photography|Сьюзен Зонтаг|американская писательница, автор книги «О фотографии»
+e|1605|The first part of Don Quixote by Miguel de Cervantes was published in Madrid.|В Мадриде вышла первая часть «Дон Кихота» Мигеля де Сервантеса.
+e|1909|Members of Ernest Shackleton's expedition reached the area of the magnetic South Pole.|Участники экспедиции Эрнеста Шеклтона добрались до района Южного магнитного полюса.
+e|1913|The clerk Srinivasa Ramanujan wrote from India to the Cambridge mathematician G. H. Hardy. The letter was full of astonishing formulas.|Индийский конторщик Сриниваса Рамануджан написал в Кембридж математику Харди. Письмо было полно поразительных формул.
+# 01-17
+b|1922|Betty White|American actress who worked in television for about 80 years|Бетти Уайт|американская актриса, работавшая на телевидении около 80 лет
+b|1942|Muhammad Ali|boxer, three times world heavyweight champion|Мухаммед Али|боксёр, трижды чемпион мира в тяжёлом весе
+b|1962|Jim Carrey|Canadian actor, star of The Mask and The Truman Show|Джим Керри|канадский актёр, звезда «Маски» и «Шоу Трумана»
+e|1773|James Cook's ship was the first known to cross the Antarctic Circle.|Корабль Джеймса Кука первым из известных пересёк Южный полярный круг.
+e|1904|Chekhov's The Cherry Orchard was first performed at the Moscow Art Theatre, on the author's birthday by the old calendar.|В Московском Художественном театре впервые сыграли «Вишнёвый сад» — в день рождения Чехова по старому стилю.
+e|1912|Robert Scott reached the South Pole and found Amundsen's tent there, five weeks old.|Роберт Скотт дошёл до Южного полюса и нашёл там палатку Амундсена, стоявшую пять недель.
+# 01-18
+b|1882|A. A. Milne|English author of Winnie-the-Pooh|Алан Милн|английский писатель, автор «Винни-Пуха»
+b|1904|Cary Grant|film star of Hitchcock's thrillers|Кэри Грант|звезда триллеров Хичкока
+b|1955|Kevin Costner|American actor, director of Dances with Wolves|Кевин Костнер|американский актёр, режиссёр «Танцующего с волками»
+e|1778|James Cook became the first European known to have reached the Hawaiian Islands.|Джеймс Кук первым из известных европейцев добрался до Гавайских островов.
+e|1911|Eugene Ely landed an aeroplane on the deck of a ship for the first time, in San Francisco Bay. Sandbags and ropes stopped it.|Юджин Эли впервые посадил самолёт на палубу корабля в заливе Сан-Франциско. Остановили машину верёвки с мешками песка.
+# 01-19
+b|1736|James Watt|Scottish engineer who greatly improved the steam engine|Джеймс Уатт|шотландский инженер, усовершенствовавший паровую машину
+b|1809|Edgar Allan Poe|American master of horror and father of the detective story|Эдгар Аллан По|американский мастер ужасов и отец детектива
+b|1839|Paul Cézanne|French painter who led the way to modern art|Поль Сезанн|французский художник, проложивший путь современному искусству
+e|1853|Verdi's opera Il trovatore was performed for the first time, in Rome.|В Риме впервые прозвучала опера Верди «Трубадур».
+e|1915|Georges Claude received an American patent for the neon tube. Soon it was lighting up advertisements everywhere.|Жорж Клод получил американский патент на неоновую трубку. Вскоре ею засветилась реклама по всему миру.
+e|2006|New Horizons set off for Pluto. The journey took nine and a half years.|К Плутону отправился зонд «Новые горизонты». Путь занял девять с половиной лет.
+# 01-20
+b|1775|André-Marie Ampère|French physicist; the unit of electric current bears his name|Андре-Мари Ампер|французский физик, чьим именем названа единица силы тока
+b|1920|Federico Fellini|Italian director of La Dolce Vita|Федерико Феллини|итальянский режиссёр «Сладкой жизни»
+b|1930|Buzz Aldrin|the second person to walk on the Moon|Базз Олдрин|второй человек, ступивший на Луну
+b|1946|David Lynch|director of Twin Peaks and Mulholland Drive|Дэвид Линч|режиссёр «Твин Пикса» и «Малхолланд Драйв»
+e|1401|The Taula de canvi, often called the first public bank in Europe, began work in Barcelona.|В Барселоне начала работу «Таула де канви» — её часто называют первым общественным банком Европы.
+e|1726|Johann Sebastian Bach led the first performance of his cantata My Sighs, My Tears in Leipzig.|Иоганн Себастьян Бах впервые исполнил в Лейпциге свою кантату «Мои вздохи, мои слёзы».
+# 01-21
+b|1905|Christian Dior|French designer who created the New Look|Кристиан Диор|французский модельер, создатель стиля «нью-лук»
+b|1941|Plácido Domingo|Spanish singer, one of the Three Tenors|Пласидо Доминго|испанский певец, один из «трёх теноров»
+b|1953|Paul Allen|founder of Microsoft together with Bill Gates|Пол Аллен|основал Microsoft вместе с Биллом Гейтсом
+e|1911|The first Monte Carlo Rally began. Cars set out from different cities of Europe and met in Monaco.|Стартовало первое ралли Монте-Карло: машины выехали из разных городов Европы и съехались в Монако.
+e|1976|Concorde began to carry passengers faster than sound, from London and Paris at the same time.|«Конкорд» начал возить пассажиров быстрее звука — одновременно из Лондона и Парижа.
+# 01-22
+b|1788|Lord Byron|English poet, author of Don Juan|Лорд Байрон|английский поэт, автор «Дон Жуана»
+b|1898|Sergei Eisenstein|Soviet director who changed the art of film editing|Сергей Эйзенштейн|режиссёр, изменивший искусство монтажа
+b|1908|Lev Landau|physicist who explained superfluid helium|Лев Ландау|физик, объяснивший сверхтекучесть гелия
+e|1927|Football was described live on British radio for the first time, during the match between Arsenal and Sheffield United.|Британское радио впервые вело репортаж с футбола — с матча «Арсенала» и «Шеффилд Юнайтед».
+e|1970|The Boeing 747 made its first scheduled flight, from New York to London.|«Боинг-747» выполнил первый рейс с пассажирами — из Нью-Йорка в Лондон.
+# 01-23
+b|1783|Stendhal|French author of The Red and the Black|Стендаль|французский писатель, автор «Красного и чёрного»
+b|1832|Édouard Manet|French painter of Olympia and A Bar at the Folies-Bergère|Эдуар Мане|французский художник, автор «Олимпии» и «Бара в „Фоли-Бержер“»
+b|1862|David Hilbert|mathematician who set 23 problems for the twentieth century|Давид Гильберт|математик, поставивший двадцатому веку 23 задачи
+e|1957|Walter Morrison sold his flying disc to the Wham-O company, which soon called it Frisbee.|Уолтер Моррисон продал свой летающий диск фирме Wham-O. Вскоре его назвали «фрисби».
+e|1960|Jacques Piccard and Don Walsh reached the bottom of the Mariana Trench, almost 11 kilometres down, in the bathyscaphe Trieste.|Жак Пикар и Дон Уолш на батискафе «Триест» опустились на дно Марианской впадины, почти на 11 километров.
+# 01-24
+b|1732|Pierre Beaumarchais|French author of The Marriage of Figaro, also a watchmaker|Пьер Бомарше|французский драматург, автор «Женитьбы Фигаро» и часовщик
+b|1776|E. T. A. Hoffmann|German author of The Nutcracker|Эрнст Теодор Амадей Гофман|немецкий писатель, автор «Щелкунчика»
+b|1862|Edith Wharton|American author of The Age of Innocence|Эдит Уортон|американская писательница, автор «Эпохи невинности»
+e|1935|The first beer in cans went on sale in the American city of Richmond.|В американском Ричмонде поступило в продажу первое пиво в банках.
+e|1986|Voyager 2 flew past Uranus. No other craft has been there to this day.|«Вояджер-2» пролетел мимо Урана. Ни один другой аппарат там до сих пор не бывал.
+# 01-25
+b|1759|Robert Burns|Scottish poet, author of Auld Lang Syne|Роберт Бёрнс|шотландский поэт, автор «Старой дружбы»
+b|1882|Virginia Woolf|English author of Mrs Dalloway|Вирджиния Вулф|английская писательница, автор «Миссис Дэллоуэй»
+b|1938|Vladimir Vysotsky|Russian singer, poet and actor|Владимир Высоцкий|поэт, певец и актёр
+e|1924|The first Winter Olympic Games opened in Chamonix in the French Alps.|В Шамони, во Французских Альпах, открылись первые зимние Олимпийские игры.
+e|1947|Thomas Goldsmith and Estle Ray Mann applied for a patent for an electronic game on a cathode-ray tube, one of the earliest known.|Томас Голдсмит и Эстл Рэй Манн подали заявку на электронную игру с электронно-лучевой трубкой — одну из самых ранних.
+e|1961|Disney's One Hundred and One Dalmatians reached the cinemas.|На экраны вышел диснеевский «101 далматинец».
+# 01-26
+b|1925|Paul Newman|American actor and racing driver|Пол Ньюман|американский актёр и автогонщик
+b|1961|Wayne Gretzky|Canadian hockey player, the leading scorer of the NHL in points|Уэйн Гретцки|канадский хоккеист, рекордсмен НХЛ по очкам
+b|1963|José Mourinho|Portuguese football coach|Жозе Моуриньо|португальский футбольный тренер
+e|1905|The Cullinan was found in South Africa. At 621 grams it is the largest rough gem diamond known.|В Южной Африке нашли «Куллинан» — самый большой известный ювелирный алмаз, весом 621 грамм.
+e|1926|John Logie Baird showed his television to members of the Royal Institution in London.|Джон Лоуги Бэрд показал свой телевизор членам Королевского института в Лондоне.
+# 01-27
+b|1756|Wolfgang Amadeus Mozart|composer who wrote his first pieces at the age of five|Вольфганг Амадей Моцарт|композитор, сочинявший с пяти лет
+b|1826|Mikhail Saltykov-Shchedrin|Russian satirist|Михаил Салтыков-Щедрин|русский сатирик
+b|1832|Lewis Carroll|mathematician and author of Alice in Wonderland|Льюис Кэрролл|математик и автор «Алисы в Стране чудес»
+e|1820|The expedition of Bellingshausen and Lazarev saw the ice shelf at the edge of Antarctica.|Экспедиция Беллинсгаузена и Лазарева увидела ледяной берег Антарктиды.
+e|1880|Thomas Edison received a patent for his electric lamp.|Томас Эдисон получил патент на свою электрическую лампу.
+# 01-28
+b|1873|Colette|French writer, author of Gigi|Колетт|французская писательница, автор «Жижи»
+b|1912|Jackson Pollock|American painter who dripped paint on canvas|Джексон Поллок|американский художник, разбрызгивавший краску по холсту
+b|1978|Gianluigi Buffon|Italian goalkeeper, world champion of 2006|Джанлуиджи Буффон|итальянский вратарь, чемпион мира 2006 года
+e|1754|Horace Walpole invented the word serendipity in a letter. It means a happy discovery made by chance.|Хорас Уолпол придумал в письме слово serendipity — счастливая случайная находка.
+e|1813|Jane Austen's Pride and Prejudice was published in London.|В Лондоне вышел роман Джейн Остин «Гордость и предубеждение».
+e|1958|Lego applied for a patent for its brick. Bricks from that year still fit the ones made today.|Фирма Lego подала заявку на патент своего кубика. Детали того года подходят к нынешним.
+# 01-29
+b|1860|Anton Chekhov|Russian writer, playwright and doctor|Антон Чехов|писатель, драматург и врач
+b|1866|Romain Rolland|French author of Jean-Christophe|Ромен Роллан|французский писатель, автор «Жана-Кристофа»
+b|1954|Oprah Winfrey|American television presenter|Опра Уинфри|американская телеведущая
+e|1845|Edgar Allan Poe's The Raven was printed in a New York newspaper and made him famous at once.|Нью-йоркская газета напечатала «Ворона» Эдгара По, и поэт сразу стал знаменит.
+e|1886|Karl Benz applied for a patent for his three-wheeled motor car. This is often called the birthday of the automobile.|Карл Бенц подал заявку на патент трёхколёсной машины с мотором. Этот день часто зовут днём рождения автомобиля.
+# 01-30
+b|1925|Douglas Engelbart|inventor of the computer mouse|Дуглас Энгельбарт|изобретатель компьютерной мыши
+b|1937|Boris Spassky|the tenth world chess champion|Борис Спасский|десятый чемпион мира по шахматам
+b|1974|Christian Bale|English actor, Batman in The Dark Knight|Кристиан Бейл|английский актёр, Бэтмен в «Тёмном рыцаре»
+e|1826|The Menai Bridge opened between Wales and the island of Anglesey, one of the first great suspension bridges.|Между Уэльсом и островом Англси открылся мост Менай — один из первых больших висячих мостов.
+e|1969|The Beatles played on the roof of their office in London. It was their last public concert.|«Битлз» сыграли на крыше своей конторы в Лондоне. Это был их последний концерт на публике.
+# 01-31
+b|1797|Franz Schubert|Austrian composer of more than 600 songs|Франц Шуберт|австрийский композитор, автор более 600 песен
+b|1881|Irving Langmuir|chemist who improved the light bulb|Ирвинг Ленгмюр|химик, улучшивший лампу накаливания
+b|1935|Kenzaburō Ōe|Japanese writer, winner of the Nobel Prize|Кэндзабуро Оэ|японский писатель, лауреат Нобелевской премии
+e|1901|Chekhov's Three Sisters had its premiere at the Moscow Art Theatre.|В Московском Художественном театре состоялась премьера «Трёх сестёр» Чехова.
+e|1961|The chimpanzee Ham flew into space, pulled the right levers there and came back alive.|Шимпанзе Хэм слетал в космос, верно нажимал там рычаги и вернулся живым.

@@ -1,0 +1,700 @@
+# 1
+Pac-Man's ghosts each have their own way of hunting
+The four ghosts do not move at random. The red one follows Pac-Man directly, the pink one aims for a point ahead of him, the blue one uses both Pac-Man's and the red ghost's position, and the orange one chases but retreats when he gets close.
+Designer Toru Iwatani wanted each to have a character, so that the game would feel lively rather than stressful. Pac-Man appeared in 1980 and was meant to attract people who did not enjoy shooting games.
+Призраки в Pac-Man охотятся каждый по-своему
+Четыре призрака двигаются не случайно. Красный идёт прямо за Пакманом, розовый метит в точку перед ним, голубой учитывает положение и Пакмана, и красного призрака, а оранжевый преследует, но вблизи отступает.
+Создатель игры Тору Иватани хотел дать каждому характер, чтобы игра была живой, а не изматывающей. Pac-Man вышел в 1980 году и должен был привлечь тех, кому не нравились стрелялки.
+# 2
+Tetris was created by a programmer in Moscow
+Alexey Pajitnov wrote the game in 1984 on an Elektronika 60 computer at the Academy of Sciences in Moscow. The machine had no graphics, so the pieces were drawn with brackets.
+The name combines tetra, the Greek for four, because every piece has four squares, with tennis, his favourite sport. The game spread on copied floppy disks and became a worldwide hit when it was included with the Nintendo Game Boy in 1989.
+«Тетрис» придумал программист из Москвы
+Алексей Пажитнов написал игру в 1984 году на компьютере «Электроника-60» в московской Академии наук. Графики у машины не было, поэтому фигуры рисовались скобками.
+Название сложено из греческого «тетра» — «четыре», ведь каждая фигура состоит из четырёх квадратов, и слова «теннис», любимого спорта автора. Игра расходилась на переписанных дискетах, а мировым хитом стала в 1989 году, когда её начали продавать вместе с Nintendo Game Boy.
+# 3
+One of the first video games was shown at an open day
+In 1958 the physicist William Higinbotham wanted to amuse visitors to a laboratory near New York. On the round screen of an oscilloscope two people played tennis, seen from the side.
+Hundreds queued for it. He did not think it important, and after the next year it was taken apart for its pieces.
+Одну из первых видеоигр показали на дне открытых дверей
+В 1958 году физик Уильям Хигинботам хотел развлечь гостей лаборатории под Нью-Йорком. На круглом экране осциллографа двое играли в теннис, вид сбоку.
+Стояла очередь из сотен людей. Сам он не придал игре значения, и через год её разобрали на детали.
+# 4
+Spacewar! was written by students for a computer as big as a cupboard
+In 1962 Steve Russell and friends at MIT let two spaceships fight round a star with its gravity. The star field behind them corresponded to the real sky.
+The PDP-1 cost over 100,000 dollars, so nobody could sell the game. It was copied to nearly every such machine, and the maker used it to test them.
+Космический бой студенты написали для компьютера размером со шкаф
+В 1962 году Стив Расселл с друзьями в Массачусетском технологическом заставил два корабля сражаться у звезды с её притяжением. Звёздный фон соответствовал настоящему небу.
+Компьютер PDP-1 стоил больше 100 000 долларов, так что продавать игру было некому. Её копировали почти на каждую такую машину, а изготовитель проверял ею технику.
+# 5
+The first Pong machine broke down because it was full of coins
+In 1972 Atari put a trial model in a bar in Sunnyvale in California. After some days the owner complained that it no longer worked.
+Al Alcorn opened it and found that the milk carton for the coins had overflowed. The game had been intended only as an exercise for him.
+Первый автомат с игрой Pong сломался от избытка монет
+В 1972 году «Атари» поставила пробный экземпляр в баре калифорнийского Саннивейла. Через несколько дней хозяин пожаловался, что машина не работает.
+Аллан Алкорн открыл её и увидел, что ёмкость для монет переполнена. А задумывали игру лишь как упражнение для него.
+# 6
+The first games console came with stickers for the television
+The Magnavox Odyssey of 1972 could show only three dots and a line. Players stuck coloured foils on the screen, for a tennis court or a haunted house.
+Ralph Baer had begun with a brown box of wires. Many buyers thought wrongly that it worked only with a television of the same brand.
+К первой игровой приставке прилагались плёнки на экран
+«Магнавокс Одиссей» 1972 года умела показывать лишь три точки и линию. Игроки клеили на телевизор цветные плёнки — теннисный корт или дом с привидениями.
+Ральф Баер начинал с коричневой коробки, полной проводов. А многие покупатели ошибочно думали, что приставка работает только с телевизором той же марки.
+# 7
+Nintendo began with playing cards in 1889
+Fusajiro Yamauchi painted flower cards by hand in Kyoto. Later the company tried a taxi service, instant rice and a love-tester toy.
+In the 1970s it turned to electronics. A telescopic toy hand by Gunpei Yokoi, who had been employed to repair machines, had sold over a million before that.
+«Нинтендо» началась с игральных карт в 1889 году
+Фусадзиро Ямаути в Киото вручную расписывал карты с цветами. Позже компания пробовала такси, быстрорастворимый рис и игрушку для «проверки любви».
+К электронике она обратилась в 1970-х. А до того больше миллиона раз продали выдвижную руку-хваталку, которую придумал Гумпэй Ёкои, нанятый чинить станки.
+# 8
+Mario was named after a landlord
+In 1981 the hero of Donkey Kong was simply called Jumpman, and he was a carpenter. The owner of Nintendo's warehouse near Seattle, Mario Segale, is said to have burst in to demand the rent.
+He wears a cap because hair was hard to draw with so few dots, and a moustache because a mouth would not have been visible.
+Марио назвали в честь домовладельца
+В 1981 году героя Donkey Kong звали просто Прыгуном, и был он плотником. А хозяин склада «Нинтендо» под Сиэтлом, Марио Сегале, как рассказывают, ворвался требовать плату.
+Кепка у Марио потому, что волосы из нескольких точек не нарисовать, а усы — потому, что рта было бы не видно.
+# 9
+The clouds and the bushes in Super Mario Bros. are the same picture
+In 1985 the whole game had to fit into about 40 kilobytes, less than one photo from a phone. So the designers used the same shape twice, once in white and once in green.
+Levels were drawn on squared paper. The first one teaches the player everything without a word: the first mushroom can hardly be missed.
+Облака и кусты в Super Mario Bros. — одна и та же картинка
+В 1985 году вся игра должна была уместиться примерно в 40 килобайт — меньше одного фото из телефона. Поэтому одну форму взяли дважды: белую и зелёную.
+Уровни рисовали на клетчатой бумаге. А первый без единого слова учит всему: первый гриб почти невозможно пропустить.
+# 10
+Super Mario Bros. 2 was a different game
+The Japanese second part seemed too hard for Americans. So in 1988 Nintendo took a game named Doki Doki Panic and replaced the four heroes with Mario, Luigi, the Princess and Toad.
+That is why they pull vegetables out of the ground and throw them. Some of its figures, such as the Shy Guys, remained in the series.
+Вторая часть Super Mario для Америки была другой игрой
+Японское продолжение показалось слишком трудным для американцев. Поэтому в 1988 году «Нинтендо» взяла игру Doki Doki Panic и заменила четырёх героев на Марио, Луиджи, Принцессу и Тоада.
+Вот почему там выдёргивают из земли овощи и бросаются ими. А некоторые персонажи так и остались в серии.
+# 11
+Space Invaders speeds up because of a weakness of the computer
+Tomohiro Nishikado noticed in 1978 that the aliens moved faster the fewer of them were left to draw. He kept this, since it made the game exciting.
+He built much of the hardware himself. That the game caused a shortage of 100-yen coins in Japan is often told but probably untrue.
+Space Invaders ускоряется из-за слабости компьютера
+Томохиро Нисикадо в 1978 году заметил: чем меньше пришельцев осталось рисовать, тем быстрее они движутся. Он оставил это: так игра увлекательнее.
+Немалую часть «железа» он собрал сам. А рассказ, будто из-за игры в Японии не хватало монет в 100 иен, скорее всего, неправда.
+# 12
+Pac-Man ends at level 256 with half a screen of rubbish
+The counter for the levels has room only for numbers up to 255. After that the machine tries to draw 256 fruits, and the right half fills with letters and signs.
+In 1999 Billy Mitchell presented the first officially recognised perfect game with 3,333,360 points. It takes several hours.
+Pac-Man заканчивается на 256-м уровне мусором на пол-экрана
+Счётчику уровней хватает места лишь до 255. Дальше автомат пытается нарисовать 256 фруктов, и правая половина забивается буквами и знаками.
+В 1999 году Билли Митчелл показал первую официально признанную идеальную партию: 3 333 360 очков. Она длится несколько часов.
+# 13
+A pizza is said to have inspired Pac-Man
+Toru Iwatani told that a slice was missing from the pizza in front of him in 1980. He also thought of the round Japanese character for mouth and wanted a game that women would enjoy too.
+In Japan it was called Puck Man. For America the P was changed to Pac, so that nobody could scratch the first letter into something rude.
+Pac-Man, говорят, придуман за пиццей
+Тору Иватани рассказывал, что увидел перед собой пиццу без одного куска. Думал он и о японском иероглифе «рот» и хотел игру, которая понравится и женщинам.
+В Японии она называлась Puck Man. Для Америки слово изменили, чтобы никто не подправил первую букву и не вышло ругательство.
+# 14
+The first Easter egg hid the name of an angry programmer
+Atari did not print the names of its developers on the boxes. So in 1980 Warren Robinett built a secret room into Adventure in which Created by Warren Robinett flashes.
+He had already left when a 15-year-old found it. The company decided to leave it in and gave such surprises their name. There had been a few hidden messages before.
+Одно из первых «пасхальных яиц» прятало имя программиста
+«Атари» не писала на коробках имён разработчиков. Поэтому в Adventure 1980 года Уоррен Робинетт устроил тайную комнату, где мигает надпись «Создал Уоррен Робинетт».
+Нашёл её подросток, когда автор уже уволился. Компания решила оставить сюрприз и дала таким находкам имя.
+# 15
+Unsold video games were really buried in the desert
+In 1983 Atari took lorry-loads of cartridges to a rubbish dump at Alamogordo in New Mexico. For decades people were unsure whether the story was true.
+In 2014 a film team dug and found among others E.T., written by Howard Scott Warshaw in only five weeks. Some of the finds were sold, and one is in a museum.
+Непроданные видеоигры и правда закопали в пустыне
+В 1983 году «Атари» грузовиками свезла картриджи на свалку в Аламогордо, Нью-Мексико. Десятилетиями сомневались, правда ли это.
+В 2014-м киногруппа раскопала их и нашла среди прочего «Инопланетянина», которого Говард Скотт Уоршоу написал всего за пять недель. Часть находок продали, а кое-что попало в музей.
+# 16
+The Konami code was a programmer's crutch
+Kazuhisa Hashimoto was to adapt Gradius for the Nintendo console in 1986 and found it too hard to test. So he built in up, up, down, down, left, right, left, right, B, A.
+He forgot to take it out. In Contra it gave 30 lives, and since then it has been hidden in hundreds of games and websites.
+Знаменитый код «Конами» программист сделал для себя
+Кадзухиса Хасимото в 1986 году переносил Gradius на приставку «Нинтендо», и пройти игру для проверки ему было слишком трудно. Он встроил: вверх, вверх, вниз, вниз, влево, вправо, влево, вправо, B, A.
+Убрать код забыли. В Contra он давал 30 жизней, а с тех пор спрятан в сотнях игр и сайтов.
+# 17
+Zelda is named after a writer's wife
+Shigeru Miyamoto liked the name of Zelda Fitzgerald, wife of the author of The Great Gatsby. The hero is called Link and the princess Zelda, which many people mix up.
+As a child near Kyoto Miyamoto had discovered a cave and explored it with a lantern. He wanted to put this feeling into the game of 1986.
+«Зельда» названа в честь жены писателя
+Сигэру Миямото понравилось имя Зельды Фицджеральд, жены автора «Великого Гэтсби». Героя же зовут Линк, а Зельда — принцесса, и многие их путают.
+В детстве под Киото Миямото нашёл пещеру и исследовал её с фонарём. Это чувство он и хотел передать в игре 1986 года.
+# 18
+Pokémon grew out of collecting insects
+Satoshi Tajiri caught beetles as a boy in the suburbs of Tokyo until houses covered the meadows. When he saw the cable between two Game Boys, he imagined insects crawling along it.
+The work took six years, and the studio was nearly bankrupt. The first games came out in 1996. It has become the most valuable media brand in the world.
+Покемоны выросли из коллекции жуков
+Сатоси Тадзири мальчиком ловил их в пригороде Токио, пока луга не застроили. Увидев кабель между двумя «Геймбоями», он представил, как по нему ползают насекомые.
+Работа заняла шесть лет, и студия чуть не разорилась. Первые игры вышли в 1996 году, а теперь это самая дорогая медиамарка в мире.
+# 19
+Pikachu's name does not come from a mouse
+Pika is the sound of an electric spark in Japanese and chu that of a squeak. Atsuko Nishida first imagined it with a body like a rice cake with ears.
+The likeness to the pika, a real small relative of the hare, is chance. In 2008 Japanese researchers named a protein of the eye pikachurin.
+Имя Пикачу — это искра и писк
+«Пика» по-японски — звук электрического разряда, «тю» — мышиный писк. Ацуко Нисида сначала представляла его в виде рисового пирожка с ушками.
+Сходство с пикой, то есть пищухой, маленькой родственницей зайца, случайно. А в 2008 году японские учёные назвали пикачурином белок глаза.
+# 20
+Hundreds of thousands of people played one Pokémon together
+In 2014 Twitch Plays Pokémon let every viewer type commands to the same figure. It ran in circles, dropped important things and threw away good creatures.
+All the same the crowd finished the game after 16 days. About 1.1 million people had taken part.
+Одного и того же персонажа «Покемонов» вели сотни тысяч человек
+В 2014 году в Twitch Plays Pokémon любой зритель мог набрать команду общему герою. Он ходил кругами, выбрасывал важные вещи и отпускал хороших покемонов.
+И всё же толпа прошла игру за 16 дней. Команды отправили около 1,1 миллиона человек.
+# 21
+Pokémon Go sent people walking
+In the summer of 2016 crowds in many cities looked for creatures that existed only on the screen. In a study keen players took around 1,500 more steps a day.
+After six weeks the effect had mostly faded in another investigation. Signs in museums and cemeteries asked people not to hunt there.
+Pokémon Go заставила людей ходить пешком
+Летом 2016 года толпы во многих городах искали существ, живших только на экране. По одному исследованию, увлечённые игроки проходили в день примерно на 1500 шагов больше.
+По другому, недель через шесть эффект почти исчезал. А на кладбищах и в музеях просили там не охотиться.
+# 22
+Minecraft's Creeper was a mistake
+Markus Persson wanted to make a pig and mixed up height and length in the program. The result was a tall thing with four little legs, which he coloured green and let explode.
+The first version was put together within about six days in May 2009. With over 300 million copies it is the best-selling game of all.
+Крипер из Minecraft получился по ошибке
+Маркус Перссон делал свинью и перепутал в программе высоту с длиной. Вышло нечто высокое на четырёх ножках; он сделал его зелёным и научил взрываться.
+Первую версию игры он собрал дней за шесть в мае 2009 года. А продано её больше 300 миллионов копий — рекорд среди всех игр.
+# 23
+Players have built whole countries in Minecraft
+In 2014 the Danish mapping agency put its entire country into the game at a scale of one to one. Children were to use it at school.
+Others have recreated Hogwarts, the Earth and a working computer made of blocks. On this computer a tiny Minecraft can even be played, though very slowly.
+В Minecraft строят целые страны
+В 2014 году датское картографическое ведомство перенесло туда всю Данию в масштабе один к одному. Задумали это для уроков в школе.
+Другие воссоздали Хогвартс и земной шар, а кто-то собрал из блоков работающий компьютер. На нём даже идёт крошечный Minecraft, правда, очень медленно.
+# 24
+A library in Minecraft holds forbidden articles
+Reporters Without Borders opened it in 2020. In many countries websites are blocked, but the game can still be played.
+In halls with columns lie virtual books with articles by journalists who may not publish at home. The building consists of over 12 million blocks.
+В Minecraft есть библиотека запрещённых статей
+Открыла её в 2020 году организация «Репортёры без границ». Во многих странах блокируют сайты, а сама игра доступна.
+В залах с колоннами лежат виртуальные книги со статьями журналистов, которым нельзя печататься на родине. Здание сложено больше чем из 12 миллионов блоков.
+# 25
+The Sims grew out of a house fire
+In 1991 Will Wright lost his home in a fire near Oakland and had to buy everything anew. He wondered what one really needs, and planned a game about building houses.
+The little people were at first only to judge the rooms. Their language, Simlish, was invented by actors in the studio so that it would never become boring.
+Игра The Sims началась с пожара
+В 1991 году у Уилла Райта сгорел дом под Оклендом, и покупать пришлось всё заново. Он задумался, что человеку и правда нужно, и решил сделать игру о постройке домов.
+Человечки поначалу должны были лишь оценивать комнаты. А их язык, симлиш, актёры придумали на записи, чтобы он не надоедал.
+# 26
+SimCity grew out of a helicopter game
+In 1984 Will Wright was writing it and noticed that he preferred drawing the islands to bombing them. He gave them traffic and inhabitants.
+Publishers asked where one could win. SimCity came out in 1989 and later served in town-planning courses.
+SimCity родилась из игры про вертолёт
+В 1984 году Уилл Райт писал её и заметил, что рисовать острова ему интереснее, чем их бомбить. Он добавил на них движение и жителей.
+Издатели спрашивали, как же тут выиграть. SimCity вышла в 1989 году, и потом по ней даже учили градостроителей.
+# 27
+A plague in World of Warcraft interested real epidemiologists
+In September 2005 a boss infected players with Corrupted Blood that should have stayed in one place. Pets carried it into the cities, and the streets were full of skeletons.
+Some helped others, some fled, and some spread it on purpose. Researchers wrote about it in medical journals, for one can hardly observe this in reality.
+Эпидемия в World of Warcraft заинтересовала настоящих врачей
+В сентябре 2005 года босс заражал игроков «порченой кровью», которая не должна была выйти из подземелья. Но её разнесли питомцы, и улицы городов завалило скелетами.
+Одни лечили, другие бежали, третьи нарочно заражали. Учёные писали об этом в медицинских журналах: в жизни такое не понаблюдаешь.
+# 28
+In EVE Online a battle destroyed things worth 300,000 dollars
+On 27 and 28 January 2014 over 7,500 players fought for some 21 hours. It is said that somebody had forgotten to pay for a base.
+The game slows down time in great battles so that the computers can follow. The players elect a council, which is flown to Iceland to advise the developers.
+В одной битве EVE Online погибло кораблей на 300 000 долларов
+27–28 января 2014 года больше 7500 игроков сражались около 21 часа. Началось всё, как считают, с того, что кто-то не оплатил базу.
+В больших боях игра замедляет время, чтобы успевали компьютеры. А ещё игроки выбирают совет, который летает в Исландию давать советы разработчикам.
+# 29
+Players solved in weeks what scientists had tried for years
+Foldit from the University of Washington asks people to fold proteins as neatly as possible. In 2011 they found the structure of an enzyme from a monkey virus.
+Specialists had been working on it for more than ten years, and the players needed about three weeks. Hardly any of them had studied biology.
+Игроки за три недели решили загадку, над которой учёные бились годы
+В игре Foldit из Вашингтонского университета нужно как можно удачнее складывать белки. В 2011 году игроки нашли строение фермента одного обезьяньего вируса.
+Специалисты занимались им больше десяти лет. А биологов среди игроков почти не было.
+# 30
+Tetris has been played in space
+In 1993 the cosmonaut Aleksandr Serebrov took a Game Boy and the game to the station Mir. The cartridge went round the Earth about 3,000 times.
+In 2011 it was sold at an auction for 1,220 dollars. At home the game was also played on the front of high buildings, with windows as squares.
+В «Тетрис» играли в космосе
+В 1993 году космонавт Александр Серебров взял на станцию «Мир» «Геймбой» с этой игрой. Картридж облетел Землю около 3000 раз.
+В 2011 году его продали на аукционе за 1220 долларов. А на Земле в «Тетрис» играли даже на фасадах высоток, где квадратиками служили окна.
+# 31
+Whoever plays Tetris for long sees blocks falling in sleep
+Robert Stickgold at Harvard let 27 people play in 2000. More than half saw the pieces when they were dozing off, even some with severe memory loss who could not remember the game.
+This is called the Tetris effect. Other experiments suggest that playing soon after a frightening event weakens the troubling pictures.
+Кто долго играет в «Тетрис», видит фигурки во сне
+В 2000 году Роберт Стикголд из Гарварда усадил за игру 27 человек. Больше половины, засыпая, видели фигурки, даже больные с потерей памяти, не помнившие самой игры.
+Это назвали эффектом «Тетриса». Другие опыты говорят, что игра вскоре после испуга ослабляет навязчивые картины.
+# 32
+A thirteen-year-old was the first to beat Tetris
+In the NES version nobody was supposed to come to the end. In December 2023 Willis Gibson from Oklahoma reached level 157, and the program crashed.
+He had played for about 38 minutes and could hardly feel his hands. Until around 2010 level 29 was considered the limit, since the blocks fall too fast there.
+«Тетрис» первым победил тринадцатилетний мальчик
+В версии для приставки NES конца не предполагалось. Но в декабре 2023 года Уиллис Гибсон из Оклахомы дошёл до 157-го уровня, и программа зависла.
+Играл он около 38 минут и уже почти не чувствовал рук. А когда-то пределом считали 29-й уровень: фигуры там падают слишком быстро.
+# 33
+The Game Boy won with weaker technology
+In 1989 its rivals had colour screens. But they ate up batteries in a few hours, while the grey Nintendo lasted for ten or more and was cheaper.
+Gunpei Yokoi called this lateral thinking with withered technology: using old, reliable parts in a new way. Together with its colour version it was sold almost 119 million times.
+«Геймбой» победил более слабой техникой
+В 1989 году у соперников были цветные экраны. Но батарейки они съедали за несколько часов, а серая «Нинтендо» работала часов десять и больше и стоила дешевле.
+Гумпэй Ёкои советовал брать старые, проверенные детали и применять их по-новому. Вместе с цветной версией приставку продали почти 119 миллионов раз.
+# 34
+The PlayStation exists because of a broken agreement
+Sony was to build a CD drive for Nintendo. In 1991, a day after Sony had presented the joint machine, Nintendo announced that it would work with Philips.
+Ken Kutaragi persuaded Sony to make a console of its own. The second PlayStation, with around 160 million sold, is the most successful ever.
+PlayStation появилась из-за расторгнутого договора
+«Сони» должна была сделать для «Нинтендо» дисковод. Но в 1991 году, на другой день после показа общей приставки, «Нинтендо» объявила, что будет работать с «Филипс».
+Кэн Кутараги убедил «Сони» выпустить собственную приставку. Вторая PlayStation, около 160 миллионов штук, — самая успешная в истории.
+# 35
+The PlayStation buttons have a meaning
+The designer Teiyu Goto thought of the circle as yes and the cross as no, as is usual in Japan. The triangle stands for the point of view and the square for a sheet with a menu.
+Outside Japan the cross became the button for yes. In 2020 this was made the same everywhere, to the surprise of many Japanese players.
+Значки на кнопках PlayStation имеют смысл
+Дизайнер Тэйю Гото задумал кружок как «да», а крестик как «нет», как принято в Японии. Треугольник — это точка зрения, квадрат — лист с меню.
+За пределами Японии «да» стал крестик. В 2020 году так сделали повсюду, и многие японские игроки удивились.
+# 36
+Sonic was meant to be a rabbit
+Sega needed a hero for 1991 who could compete with Mario. First he had ears for grabbing things, then came an armadillo, a dog and a man with a moustache.
+The hedgehog won because he can roll into a ball. Naoto Ohshima asked passers-by in New York which sketch they liked. A gene is called sonic hedgehog as well.
+Соник мог стать кроликом
+В 1991 году «Сега» понадобился герой, способный соперничать с Марио. Сначала он хватал вещи ушами, потом были броненосец, собака и усатый мужчина.
+Ёж победил потому, что умеет сворачиваться в шар. Наото Осима спрашивал прохожих в Нью-Йорке, какой рисунок нравится. А ещё в честь Соника назван ген.
+# 37
+Lara Croft was first called Laura Cruz
+In 1996 a small studio in Derby wanted a heroine who was not waiting to be rescued. The publisher asked for a name that sounded more British.
+Toby Gard, who had drawn her, soon left because he did not like the way she was advertised. A road in Derby has been called Lara Croft Way since 2010.
+Лару Крофт сначала звали Лаурой Крус
+В 1996 году маленькая студия в Дерби захотела героиню, которая не ждёт спасения. Издатель попросил имя, звучащее более по-британски.
+Нарисовавший её Тоби Гард вскоре ушёл: ему не нравилось, как её рекламируют. А в Дерби с 2010 года есть улица Лары Крофт.
+# 38
+Doom has been made to run on nearly everything
+Since its program code was published in 1997, hobbyists have played it on cameras, a cash machine and a tractor. There is a version on the tiny screen of a pregnancy test, though its inside was replaced.
+In 2024 it ran as a demonstration on a satellite of the European Space Agency. Can it run Doom has become a saying.
+Игру Doom запускают почти на всём, где есть экран
+С 1997 года, когда открыли её код, любители играли на фотоаппаратах, банкомате и тракторе. Есть даже версия на экранчике теста на беременность, правда, начинку заменили.
+А ещё её запускали на спутнике Европейского космического агентства. Вопрос «А Doom на нём пойдёт?» стал поговоркой.
+# 39
+Whole kinds of games were created by fans
+Counter-Strike began in 1999 as a free alteration of Half-Life by two students. Dota was a map for Warcraft III, and League of Legends grew out of it.
+Fan maps for Arma led to the battle royale games. Companies then hired the inventors or bought the names.
+Целые жанры игр придумали сами игроки
+Counter-Strike началась в 1999 году как бесплатная переделка Half-Life двумя студентами. Dota была картой для Warcraft III, а из неё выросла и League of Legends.
+Из любительских переделок Arma вышла и «королевская битва». А компании потом нанимали изобретателей или покупали названия.
+# 40
+Prince of Persia moves like the author's little brother
+Jordan Mechner filmed David running and jumping in white clothes on a car park in 1985. He copied the pictures frame by frame onto the screen.
+The game came out in 1989 for the Apple II. The sword fight was taken from an old Robin Hood film. In 2012 his father found the lost program code in a cupboard.
+Принц Персии двигается как младший брат автора
+В 1985 году Джордан Мехнер снял, как Дэвид в белой одежде бегает и прыгает на автостоянке. Потом кадр за кадром перенёс движения на экран.
+Игра вышла в 1989 году. Поединок на мечах взяли из старого фильма о Робин Гуде. А в 2012-м отец автора нашёл пропавший код в шкафу.
+# 41
+Myst was the best-selling computer game of the 1990s without a single enemy
+Two brothers, Rand and Robyn Miller, built the lonely island in 1993 in a garage in the state of Washington. There is no time limit and nobody dies.
+It came on CD, and many people bought a drive for its sake. The brothers play almost all the parts in the short films themselves.
+Главным компьютерным хитом 1990-х была игра без единого врага
+Необитаемый остров Myst в 1993 году создали в штате Вашингтон братья Рэнд и Робин Миллеры, начинавшие в гараже. Там никто не торопит и никто не погибает.
+Игра выходила на компакт-диске, и ради неё многие купили дисковод. Почти все роли в роликах сыграли сами братья.
+# 42
+A whole farm was built by one man in four years
+Eric Barone could not find work after his studies, and so he began Stardew Valley in Seattle. He did the programming, drawings, music and texts by himself, often twelve hours a day.
+His girlfriend supported them both. Since 2016 more than 40 million copies have been sold.
+Целую ферму за четыре с лишним года создал один человек
+Эрик Барон не нашёл работы после учёбы и взялся в Сиэтле за Stardew Valley. Он сам писал код, рисовал, сочинял музыку и тексты, часто по двенадцать часов в день.
+Содержала их обоих его девушка. С 2016 года продано больше 40 миллионов копий.
+# 43
+The author of Flappy Bird took his success away
+In early 2014 the simple game by Dong Nguyen from Hanoi brought in about 50,000 dollars a day. He wrote that he could no longer sleep and removed it.
+Telephones with the game installed were offered for thousands of dollars. He had put it together in two or three evenings.
+Автор Flappy Bird сам отказался от успеха
+В начале 2014 года простенькая игра Донга Нгуена из Ханоя приносила около 50 000 долларов в день. Он написал, что больше не может спать, и удалил её.
+Телефоны с установленной игрой предлагали за тысячи долларов. А сделал он её за два-три вечера.
+# 44
+Angry Birds was the studio's 52nd game
+In 2009 Rovio in Finland was close to bankruptcy. A sketch showed grumpy birds without legs or wings, and the staff liked them at once.
+The pigs are green because swine flu was in the news at the time. One of the employees noticed success when his mother burned the Christmas turkey while playing.
+Angry Birds была 52-й игрой студии
+В 2009 году финская «Ровио» была близка к банкротству. На эскизе были сердитые птицы без ног и крыльев, и всем они сразу понравились.
+Свиньи зелёные потому, что тогда все говорили о свином гриппе. А одна из мам, заигравшись, сожгла рождественскую индейку, и авторы поняли: это успех.
+# 45
+Video games earn more than cinema and music together
+They bring in around 180 billion dollars a year, about half of it on phones. Some three billion people play now and then.
+The average player is over 30 years old, and almost half are women. The most expensive games now cost several hundred million dollars to make.
+Видеоигры зарабатывают больше, чем кино и музыка вместе
+Они приносят около 180 миллиардов долларов в год, примерно половину — на телефонах. Время от времени играют миллиарда три человек.
+Среднему игроку больше 30 лет, и почти половина — женщины. А создание самых дорогих игр обходится в сотни миллионов долларов.
+# 46
+Grand Theft Auto V earned a billion dollars in three days
+In September 2013 no film, book or record had ever managed that so quickly. It has since been sold over 200 million times.
+The first part of 1997 was to be a racing game called Race'n'Chase. Because of a mistake the police cars drove aggressively into the player, and testers liked that best.
+GTA V заработала миллиард долларов за три дня
+В сентябре 2013 года так быстро этого не удавалось ни фильму, ни книге, ни пластинке. С тех пор продано больше 200 миллионов копий.
+А первая часть 1997 года задумывалась как гонки. Из-за ошибки полицейские машины яростно таранили игрока, и испытателям это понравилось больше всего.
+# 47
+A bug in Street Fighter II became the basis of all fighting games
+In 1991 the producer Noritaka Funamizu noticed that one could start the next blow before the first had ended. He thought it was too difficult to be used.
+Players quickly discovered these combinations, and since then combos have been planned. The names of three fighters were exchanged for the export version.
+Ошибка в Street Fighter II стала основой всех драк на экране
+В 1991 году продюсер Норитака Фунамидзу заметил, что новый удар можно начать, пока не закончился прежний. Он решил, что для игроков это слишком сложно.
+Но те быстро освоили такие связки, и с тех пор «комбо» задумывают нарочно. А троим бойцам в экспортной версии поменяли имена.
+# 48
+Speedrunners finish long games in minutes
+They know every mistake in the program and slip through walls. Super Mario Bros. has been completed in less than 4 minutes and 55 seconds, and the best people are separated by a few single frames.
+Twice a year they play for charity for a week. The event Games Done Quick has collected more than 50 million dollars.
+Спидраннеры проходят долгие игры за минуты
+Они знают каждую ошибку программы и проскальзывают сквозь стены. Super Mario Bros. проходят быстрее чем за 4 минуты 55 секунд, и лучших разделяют считаные кадры.
+Дважды в год они неделю играют ради благотворительности. Марафон Games Done Quick собрал больше 50 миллионов долларов.
+# 49
+A cosmic ray may have helped a Mario player
+In 2013 a player of Super Mario 64 was suddenly thrown up onto a higher platform. Somebody offered 1,000 dollars for an explanation.
+The jump can be reproduced exactly if a single bit in the memory flips. A particle from space can do that, but a worn contact is possible as well.
+Игроку в Mario, возможно, помогла частица из космоса
+В 2013 году героя Super Mario 64 вдруг подбросило на платформу выше. За объяснение кто-то предложил 1000 долларов.
+Прыжок в точности повторяется, если в памяти перевернуть один-единственный бит. Это могла сделать частица из космоса, но возможен и плохой контакт.
+# 50
+In Animal Crossing the time is the same as outside
+If it is evening in your room, the shops in the village close, and in winter it snows. The villagers complain if one has not come for a long time.
+Katsuya Eguchi had moved to Kyoto for his work and missed his family. The part of 2020 appeared at the beginning of the pandemic, and people held birthday parties and weddings in it.
+В Animal Crossing время идёт как за окном
+Если в комнате вечер, магазины в деревне закрываются, а зимой там идёт снег. Жители обижаются, если вас долго не было.
+Кацуя Эгути переехал ради работы в Киото и скучал по семье. А часть 2020 года вышла в начале пандемии, и в ней отмечали дни рождения и свадьбы.
+# 51
+Wii Sports was played in old people's homes
+In 2006 Nintendo put a remote control into people's hands that felt movement. Whoever wanted to bowl simply swung an arm, and needed no practice.
+There were championships for senior citizens. In the first weeks some remotes flew into televisions, and Nintendo sent out stronger straps.
+В Wii Sports играли в домах престарелых
+В 2006 году «Нинтендо» дала людям в руки пульт, чувствующий движения. Хочешь в боулинг — просто взмахни рукой, учиться не надо.
+Устраивали даже чемпионаты для пожилых. А в первые недели пульты порой улетали в телевизоры, и «Нинтендо» разослала ремешки покрепче.
+# 52
+A dance game was used in school sport
+In Dance Dance Revolution of 1998 one steps on arrows in time to the music. In Japanese arcades crowds formed round good dancers.
+The American state of West Virginia put it into its schools in the 2000s, to fight overweight. A lively round uses about as much energy as a brisk run or fast walk.
+Танцевальная игра попала на школьную физкультуру
+В Dance Dance Revolution 1998 года нужно в такт музыке наступать на стрелки. Вокруг хороших танцоров в японских залах собирались толпы.
+Американский штат Западная Виргиния в 2000-х ввёл игру в школах, чтобы бороться с лишним весом. На быстрый танец уходит примерно столько же сил, сколько на бодрую пробежку.
+# 53
+The highest prize at a tournament was over 18 million dollars
+In 2021 the winners of The International in Dota 2 shared this sum, and 40 million were awarded in all. Most of it came from the players, who had bought extras.
+The first known championship was held at Stanford in 1972 with Spacewar! The first prize was a year's subscription to the magazine Rolling Stone.
+Победители турнира по Dota 2 получили больше 18 миллионов долларов
+Это было в 2021 году, а всего разыграли 40 миллионов. Почти всё собрали сами игроки, покупая дополнения.
+Первый известный чемпионат прошёл в Стэнфорде в 1972 году по игре Spacewar! Наградой была годовая подписка на журнал «Роллинг стоун».
+# 54
+StarCraft was shown on Korean television every day
+From about 2000 there were special channels for it in South Korea. In 2004 tens of thousands of people came to the beach in Busan for a final.
+Good players make 300 commands a minute and more. The internet cafés, called PC bangs, had helped to spread the game after 1998.
+StarCraft в Корее показывали по телевизору каждый день
+Примерно с 2000 года для неё в Южной Корее были особые каналы. А в 2004-м на финал на пляже в Пусане пришли десятки тысяч человек.
+Хорошие игроки отдают 300 команд в минуту и больше. Распространиться игре помогли компьютерные клубы, «писи-баны».
+# 55
+A driver from a video game became a real racing driver
+In 2008 Lucas Ordóñez won a competition in Gran Turismo with tens of thousands of participants. The prize was training and a real race, and in 2011 he was on the podium at Le Mans in his class.
+Jann Mardenborough followed him in 2011; a film was made about him.
+Игрок в гоночный симулятор стал настоящим гонщиком
+В 2008 году Лукас Ордоньес победил в конкурсе по Gran Turismo среди десятков тысяч участников. Призом были обучение и настоящая гонка, а в 2011-м он поднялся на подиум в своём классе в Ле-Мане.
+За ним последовал Янн Марденборо, о котором сняли фильм.
+# 56
+Football clubs look for players in a computer game
+Football Manager has data on hundreds of thousands of players, gathered by over 1,000 observers. Everton signed an agreement in 2008 to use them.
+In 2012 the student Vugar Huseynzade was given a post with a club in Baku; he had thousands of hours of the game behind him. Some coaches admit that they play it.
+Футбольные клубы искали игроков в компьютерной игре
+В Football Manager есть данные о сотнях тысяч футболистов, их собирают больше 1000 наблюдателей. В 2008 году пользоваться ими договорился «Эвертон».
+А в 2012-м студент Вугар Гусейнзаде получил должность в бакинском клубе, имея за плечами годы в этой игре.
+# 57
+Some blind people play fighting games by ear
+Each blow, step and jump has a sound of its own, and in stereo one hears where the enemy is. Sven van de Wege, who lost his sight as a child, has competed in Street Fighter tournaments.
+The Last of Us Part II of 2020 has over 60 aids. With them the game can be completed without seeing the picture.
+Некоторые незрячие играют в драки на слух
+У каждого удара, шага и прыжка свой звук, а в стерео слышно, где противник. Свен ван де Веге, потерявший зрение в детстве, выступал на турнирах по Street Fighter.
+А в The Last of Us Part II 2020 года больше 60 вспомогательных настроек. С ними игру можно пройти, не видя картинки.
+# 58
+Metal Gear made players hide because the computer was weak
+In 1987 Hideo Kojima was to make an action game for the MSX2. But the computer could show only a few enemies at the same time.
+So he turned it round: one has to hide and slip past. From this need came a whole kind of game, stealth.
+Прятки в Metal Gear придумали из-за слабого компьютера
+В 1987 году Хидэо Кодзима должен был сделать боевик для MSX2. Но компьютер мог показать одновременно лишь нескольких врагов.
+Тогда он всё перевернул: нужно прятаться и проскальзывать мимо. Из этой нужды вырос целый жанр — стелс.
+# 59
+In Metal Gear Solid the enemy reads your memory card
+In 1998 Psycho Mantis told players which other games they liked, since he looked at the saved data. He also moved the controller on the floor by making it vibrate.
+One could best defeat him by plugging the controller into the other socket. A number needed in the story was printed on the back of the box.
+В Metal Gear Solid враг читал вашу карту памяти
+В 1998 году Психо Мантис называл игроку его другие любимые игры: он заглядывал в сохранения. А положенный на пол контроллер двигал, включая вибрацию.
+Проще всего победить его было, переставив контроллер в другой разъём. А нужный по сюжету номер был напечатан на обороте коробки.
+# 60
+The slowly opening doors in Resident Evil hide loading
+In 1996 the next room had first to be read from the CD. So a creaking door was shown meanwhile, and that made people even more nervous.
+Lifts, narrow gaps and long corridors do the same work in newer games. The figures creep through while the computer prepares what lies behind.
+Медленные двери в Resident Evil скрывают загрузку
+В 1996 году следующую комнату приходилось сначала прочесть с компакт-диска. Тем временем показывали скрипучую дверь, и от этого становилось ещё страшнее.
+В новых играх так же работают лифты, узкие щели и длинные коридоры. Герой протискивается, а компьютер готовит то, что дальше.
+# 61
+The fog in Silent Hill is a trick
+The PlayStation of 1999 could not draw the whole town at once. The developers covered the distance with fog and darkness, and thus created one of the most frightening places in games.
+The radio crackles when a monster is near. For the new edition of 2012 the fog was thinned out, and fans complained.
+Туман в Silent Hill — это уловка
+Приставка 1999 года не могла нарисовать весь город сразу. Разработчики спрятали даль в туман и темноту — и создали одно из самых жутких мест в играх.
+Рядом с чудовищем трещит радиоприёмник. А когда в переиздании 2012 года туман поредел, поклонники возмутились.
+# 62
+Games secretly help the player
+In many of them the last bit of health lasts longer than the bar shows, so that one escapes by a hair. In Resident Evil 4 fewer enemies come if one dies often.
+Platform games often allow a jump for an instant after the edge has been passed. It is called coyote time, after the cartoon coyote who runs on in the air.
+Игры тайком помогают игроку
+Во многих последняя капля здоровья держится дольше, чем показывает полоска, — чтобы вы спаслись «чудом». А в Resident Evil 4 врагов становится меньше, если часто погибать.
+Прыгнуть нередко можно ещё мгновение после того, как сбежал с края. Это зовут «временем койота» — в честь мультяшного зверя, бегущего по воздуху.
+# 63
+In Mario Kart those behind get the better things
+Whoever leads mostly receives bananas, and the last one a rocket. So the race remains exciting for everybody, from the child to the expert.
+The first part of 1992 could show only eight karts because of the memory. At first there were overalls instead of Mario; he was added since he looked good from behind.
+В Mario Kart отстающим достаются лучшие предметы
+Лидеру чаще выпадают бананы, а последнему — ракета. Поэтому гонка интересна всем, от малыша до знатока.
+В первой части 1992 года из-за нехватки памяти было всего восемь картов. А за рулём сначала сидел человек в комбинезоне: Марио посадили потом, увидев, как хорошо он смотрится со спины.
+# 64
+The famous bug in Civilization never existed
+It was told that peaceful Gandhi threatened with atomic bombs because his aggression of 1 fell below zero and jumped to 255. Sid Meier wrote in 2020 that such an error was not possible in the first game.
+The joke arose on the internet around 2012. Later the developers built it in on purpose.
+Знаменитой ошибки с Ганди в Civilization не было
+Рассказывали, что миролюбивый Ганди грозил бомбами потому, что его агрессия, равная 1, упала ниже нуля и превратилась в 255. Но Сид Мейер в 2020 году написал, что в первой игре такая ошибка была невозможна.
+Шутка разошлась по интернету около 2012 года. А потом разработчики встроили её в новые части нарочно.
+# 65
+A comedian got Sid Meier's name onto the box
+In 1987 the firm feared that buyers of flight simulators would not notice the game Pirates! The actor Robin Williams is said to have suggested at a dinner that Meier should be promoted like a star.
+Since then his name has stood on Civilization too. Meier defined a game as a series of interesting decisions.
+Имя Сида Мейера на коробках игр, говорят, посоветовал комик
+В 1987 году фирма боялась, что любители авиасимуляторов не заметят игру Pirates! За ужином актёр Робин Уильямс будто бы предложил рекламировать Мейера как звезду.
+С тех пор его имя стоит и на Civilization. А игру Мейер определял как ряд интересных решений.
+# 66
+No Man's Sky has 18 quintillion planets
+That is a number with twenty digits. The worlds are not stored but calculated by formulas when somebody comes near.
+If each were visited for a second, it would take over 500 billion years. The idea is old: Elite of 1984 put eight galaxies into 32 kilobytes in this way.
+В игре No Man’s Sky 18 квинтиллионов планет
+Это число из двадцати цифр. Планеты не хранятся в памяти, а вычисляются по формулам, когда кто-то подлетает.
+Если тратить на каждую по секунде, уйдёт больше 500 миллиардов лет. А сама мысль стара: ещё Elite 1984 года так уместила восемь галактик в 32 килобайта.
+# 67
+Rogue drew its dungeon with letters
+In 1980 students in California used an @ for the hero, and capital letters were monsters. The rooms were made anew by chance each time, and whoever died had to start again.
+Hundreds of games follow this pattern and are called roguelikes, among them Hades and Slay the Spire.
+Подземелье в игре Rogue было нарисовано буквами
+В 1980 году калифорнийские студенты обозначили героя знаком @, а чудовищ — заглавными буквами. Комнаты каждый раз складывались случайно, а погибший начинал заново.
+По этому образцу сделаны сотни игр, например Hades и Slay the Spire, и зовут их «рогалики».
+# 68
+In text games the player had to guess the right words
+Will Crowther wrote Adventure in the mid-1970s for his daughters after the divorce, on the model of a real cave in Kentucky. One typed commands such as go north or take lamp.
+Zork followed, with a grue lurking in the dark. Such games could be sold for almost every kind of computer.
+В первых приключенческих играх были одни слова
+Уилл Краудер написал Adventure в середине 1970-х для дочерей, по образцу настоящей пещеры в Кентукки. Игрок печатал: «иди на север», «возьми лампу».
+Потом появилась Zork, где в темноте подстерегает грю. Картинок не было, зато такие игры шли почти на любом компьютере.
+# 69
+A woman created the first adventure game with pictures at the kitchen table
+In 1980 Roberta Williams designed Mystery House, and her husband Ken wrote the program. There were 70 simple line drawings.
+The couple packed the disks in plastic bags. Their company Sierra became one of the largest, with King's Quest above all.
+Первую приключенческую игру с картинками придумали за кухонным столом
+В 1980 году Роберта Уильямс сочинила «Таинственный дом», а программу написал её муж Кен. В игре было 70 простых рисунков из линий.
+Диски супруги раскладывали по пластиковым пакетам. Их фирма «Сьерра» стала одной из крупнейших в жанре.
+# 70
+The Oregon Trail was made by a young teacher in two weeks
+In 1971 Don Rawitsch wanted to interest pupils in Minneapolis in a journey with ox carts. They typed commands on a teleprinter, for there was no screen.
+Millions of American schoolchildren played later versions. You have died of dysentery became a saying.
+Игру «Орегонская тропа» молодой учитель сделал за две недели
+В 1971 году Дон Равич хотел увлечь школьников Миннеаполиса рассказом о путешествии на воловьих повозках. Команды печатали на телетайпе: экрана не было.
+В более поздние версии играли миллионы американских детей. А фраза «Вы умерли от дизентерии» стала поговоркой.
+# 71
+Pac-Man was played in the streets of New York
+In 2004 students in New York dressed up as Pac-Man and the ghosts and ran through the district round Washington Square. Helpers with telephones reported every corner.
+In 2015 Google turned city maps into the game for a few days, and one could be chased through one's own street.
+В Pac-Man играли на улицах Нью-Йорка
+В 2004 году студенты нарядились Пакманом и призраками и бегали по кварталам у Вашингтон-сквер. Помощники по телефону сообщали о каждом перекрёстке.
+А в 2015-м «Гугл» на несколько дней превратил карты городов в эту игру, и от призраков можно было удирать по собственной улице.
+# 72
+Game music had to manage with three or four voices
+The chip of the first Nintendo could play five sounds at once, noise included. Koji Kondo wrote the Super Mario theme so that it would match the jumps.
+In 2023 it was the first game music to enter the recording registry of the Library of Congress. In 1986 orchestras began to play such pieces in concert halls in Japan.
+Музыке первых игр хватало нескольких голосов
+Чип первой приставки «Нинтендо» играл сразу пять звуков, считая шум. Кодзи Кондо сочинил тему Super Mario так, чтобы она ложилась на прыжки.
+В 2023 году она первой из игровых мелодий вошла в реестр звукозаписей Библиотеки Конгресса. А в Японии такую музыку играют в концертных залах с 1980-х.
+# 73
+A game song won a Grammy
+Baba Yetu by Christopher Tin was written for Civilization IV. The text is the Lord's Prayer in Swahili.
+In 2011 it received the prize, six years after the game had come out, since it had been on an album. Austin Wintory's music for Journey was nominated in 2013 for a whole soundtrack.
+Песня из видеоигры получила «Грэмми»
+«Баба Йету» Кристофер Тин написал для Civilization IV. Слова — это «Отче наш» на суахили.
+Премию песня получила в 2011 году, через шесть лет после выхода игры, когда попала на альбом. А саундтрек Остина Уинтори к игре Journey в 2013 году был номинирован целиком.
+# 74
+In Journey one meets strangers but cannot talk to them
+One can only make musical sounds and walk together through the desert. Names appear at the very end.
+Jenova Chen wanted people on the internet to feel something other than rivalry. The studio received letters from players who had said goodbye to dying relatives with the game.
+В Journey встречаешь незнакомцев, но поговорить с ними нельзя
+Можно лишь издавать мелодичные звуки и вместе идти через пустыню. Имена спутников появляются в самом конце.
+Дженова Чэнь хотел, чтобы в сети люди чувствовали не только соперничество. В студию писали игроки, которым игра помогла пережить потерю близких.
+# 75
+Museums collect video games
+In 2012 the Museum of Modern Art in New York took 14 of them, among them Pac-Man, Tetris and The Sims. They are kept together with their program code where possible.
+In Berlin there was a computer game museum as early as 1997. Old discs and cartridges decay, and most of the early games can no longer be bought.
+Музеи собирают видеоигры
+В 2012 году нью-йоркский Музей современного искусства взял сразу 14, среди них Pac-Man, «Тетрис» и The Sims. По возможности их хранят вместе с программным кодом.
+В Берлине музей компьютерных игр открылся ещё в 1997 году. А старые диски и картриджи портятся, и большую часть ранних игр уже не купить.
+# 76
+An unopened Super Mario was sold for over a million dollars
+In 2021 a sealed cartridge of Super Mario 64 brought 1.56 million at an auction. A few weeks later two million were announced for Super Mario Bros.
+Experts wondered about the sudden jump in prices. A copy of the same game without its box costs about as much as a pizza or two.
+Запечатанную Super Mario продали больше чем за миллион долларов
+В 2021 году картридж Super Mario 64 в заводской упаковке ушёл с аукциона за 1,56 миллиона. А через несколько недель за Super Mario Bros. объявили два миллиона.
+Знатоки удивлялись такому скачку цен. Та же игра без коробки стоит как одна-две пиццы.
+# 77
+Two people must play It Takes Two together
+The story is about parents turned into dolls who have to co-operate. There is no way of playing it alone, but only one of the two needs to buy it.
+In 2021 it was chosen game of the year. Its director Josef Fares had made films before, and he once escaped as a child from Beirut to Sweden with his family.
+В It Takes Two можно играть только вдвоём
+Это история о родителях, превратившихся в кукол и вынужденных действовать сообща. В одиночку пройти её нельзя, зато купить игру достаточно одному.
+В 2021 году её назвали игрой года. Автор, Йозеф Фарес, раньше снимал кино, а в детстве с семьёй уехал из Бейрута в Швецию.
+# 78
+Portal began as a student project
+Students of DigiPen made Narbacular Drop, in which one jumps through holes in the wall. In 2005 they showed it at Valve, and Gabe Newell hired the whole team on the spot.
+The game came out in 2007. The cake promised by the computer GLaDOS is a lie, and this sentence went round the world.
+Portal началась со студенческой работы
+Студенты института «ДиджиПен» сделали Narbacular Drop, где прыгают сквозь дыры в стенах. В 2005 году они показали её в «Валв», и Гейб Ньюэлл тут же нанял всю команду.
+Portal вышла в 2007 году. А фраза «Торт — это ложь» о награде, обещанной компьютером, разошлась по всему свету.
+# 79
+A stolen game had to be finished under pressure
+In 2003 somebody broke into the computers of Valve and put the unfinished Half-Life 2 on the internet. It turned out to be a young German who admired the firm and wanted a job there.
+He was invited to a telephone interview, which was recorded. The game appeared in 2004 and was praised above all for its lifelike physics.
+Незаконченную Half-Life 2 украл поклонник
+В 2003 году кто-то проник в компьютеры «Валв», и игра оказалась в интернете. Это был молодой немец, восхищавшийся фирмой и мечтавший там работать.
+Его пригласили на телефонное собеседование, которое записали. А игра вышла в 2004 году, и хвалили её прежде всего за правдоподобную физику.
+# 80
+Assassin's Creed helped people to look at old Paris
+For the part of 2014 Caroline Miousse worked for about two years on the cathedral of Notre-Dame. After the fire of 2019 the company gave the game away for a week and donated half a million euros.
+The virtual church is not exact enough for rebuilding; laser scans were used for that. Later parts have a mode in which one strolls about without fighting.
+В Assassin’s Creed можно погулять по собору Парижской Богоматери
+Для части 2014 года Каролин Мьюсс около двух лет строила его модель. После пожара 2019 года компания неделю раздавала игру бесплатно и пожертвовала полмиллиона евро.
+Для настоящей реставрации модель недостаточно точна: там пригодились лазерные снимки. А в более поздних частях есть режим прогулок без сражений.
+# 81
+Players of Red Dead Redemption 2 recognise real animals better
+In 2021 British researchers showed people photographs of American wild animals. Those who had played the game named about three more species out of 15 than the others.
+About 200 kinds live in its world of 1899. Rockstar had not meant it as teaching, which perhaps made it work so well.
+Игроки в Red Dead Redemption 2 лучше узнают настоящих зверей
+В 2021 году британские исследователи показали людям фотографии американских животных. Игравшие назвали из 15 видов примерно на три больше остальных.
+В игровом мире 1899 года живёт около 200 видов. Учить этому никто не собирался — быть может, потому и вышло так хорошо.
+# 82
+A robot helped to sell the first Nintendo in America
+After the crash of 1983 American shops wanted no more games consoles. So in 1985 Nintendo sold its machine as a toy with the little robot R.O.B.
+Only two games worked with it. But the shops took the grey box, which looked like a video recorder, and by 1990 it stood in almost a third of American homes.
+Продать первую приставку «Нинтендо» в Америке помог робот
+После обвала 1983 года магазины и слышать не хотели о приставках. Поэтому в 1985-м «Нинтендо» продавала свою как игрушку с маленьким роботом R.O.B.
+С ним работали всего две игры. Зато серую коробку, похожую на видеомагнитофон, взяли, и к 1990 году она стояла почти в каждом третьем американском доме.
+# 83
+Blowing into cartridges did not help
+When a game would not start, children all over the world blew the dust out. In fact it was enough to put it in again, because the contacts then met better.
+Breath contains moisture and can make metal corrode. Nintendo itself later printed a warning on the back.
+Дуть в картридж было бесполезно
+Когда игра не запускалась, дети по всему миру выдували пыль. На деле помогало просто вставить её ещё раз: контакты ложились лучше.
+А в дыхании есть влага, от которой металл окисляется. Позже «Нинтендо» сама печатала на картриджах предупреждение.
+# 84
+In Russia and China consoles had cousins of their own
+Dendy, a copy of Nintendo's machine from Taiwan, was sold in Russia from 1992, with an elephant in a cap as its mascot. Over a million found buyers.
+China forbade consoles from 2000 to 2015. So games for computers and later telephones became especially popular there.
+В России «Нинтендо» знали под именем «Денди»
+Тайваньскую копию японской приставки продавали с 1992 года, а талисманом был слонёнок в кепке. Разошлось их больше миллиона.
+В Китае приставки были запрещены с 2000 по 2015 год. Поэтому там особенно полюбили компьютерные, а потом и телефонные игры.
+# 85
+Soviet arcades had games of their own
+Morskoi Boi, in which one shoots at ships through a periscope, cost 15 kopecks. The machines were built from the 1970s in factories that otherwise made military equipment.
+Some 90 kinds are known, many copied from abroad. In Moscow and St Petersburg there are museums where one can still play with old coins.
+В Советском Союзе были свои игровые автоматы
+«Морской бой», где в перископ целишься по кораблям, стоил 15 копеек. С 1970-х автоматы делали заводы, обычно выпускавшие военную технику.
+Известно около 90 видов, многие повторяли зарубежные. В Москве и Петербурге есть музеи, где на них можно сыграть старыми монетами.
+# 86
+A wolf caught eggs in the most popular Soviet pocket game
+Nu, Pogodi! appeared in 1984 and was modelled on a Nintendo game with Mickey Mouse. The wolf from the cartoon had to be moved to four places.
+Schoolchildren whispered that a film would be shown for 1,000 points. In truth the counter simply started again from zero.
+В самой популярной советской карманной игре волк ловил яйца
+«Ну, погоди!» появилась в 1984 году по образцу игры «Нинтендо» с Микки Маусом. Волка нужно было ставить в одно из четырёх мест.
+Школьники шептались, что за 1000 очков покажут мультфильм. На самом деле счётчик просто начинал с нуля.
+# 87
+The author of Tetris at first earned nothing from it
+Alexey Pajitnov programmed the game in Moscow in 1984, and the rights belonged to the state. In 1989 several Western firms argued about them at the same time.
+In 1996 the rights came back to him, and he founded a company with Henk Rogers. By then the Game Boy version alone had sold tens of millions of copies.
+Автор «Тетриса» долго ничего на нём не зарабатывал
+Алексей Пажитнов написал игру в Москве в 1984 году, а права принадлежали государству. В 1989-м за них спорили сразу несколько западных фирм.
+В 1996 году права вернулись к нему, и вместе с Хенком Роджерсом он основал компанию. К тому времени одна только версия для Game Boy разошлась десятками миллионов копий.
+# 88
+Action games sharpen the eyes
+In several studies by Daphne Bavelier players of fast games distinguished shades of grey better and kept track of more objects at once. Even beginners improved after some weeks of practice.
+They do not become cleverer in general by it. Brain training programs too mainly make people better at the exercises themselves.
+Быстрые игры обостряют зрение
+В исследованиях Дафны Бавелье любители таких игр лучше различали оттенки серого и следили сразу за большим числом предметов. Даже новички улучшали результат за несколько недель.
+Умнее вообще от этого не становятся. Да и программы «для тренировки мозга» учат в основном самим своим упражнениям.
+# 89
+Cats watched the game Stray
+In 2022 one could walk through a city of robots as a ginger cat, scratch at doors and push things off shelves. One button is only for miaowing.
+Owners filmed their own cats staring at the screen or attacking it. The model was Murtaugh, a tomcat found under a car by the studio's founders, and the company gave part of the proceeds to animal shelters.
+За игрой Stray увлечённо следили настоящие кошки
+В 2022 году можно было рыжим котом пройти по городу роботов, драть двери и сбрасывать вещи с полок. Одна кнопка служит только для мяуканья.
+Хозяева снимали, как их кошки не сводят глаз с экрана или нападают на него. А образцом был Мёрто, бездомный кот, которого основатели студии нашли под машиной.
+# 90
+Untitled Goose Game began as a joke in a chat
+In 2016 somebody at a small studio in Melbourne sent a picture of a goose and wrote: Let's make a game about this. In 2019 it came out, and one steals a gardener's keys and his sandwich.
+The piano music by Debussy was cut into hundreds of pieces so that it follows the goose. It won one of the most important prizes of the year.
+Игра про вредного гуся началась с шутки в чате
+В 2016 году кто-то в маленькой мельбурнской студии прислал фото гуся: «Давайте сделаем игру про него». Untitled Goose Game вышла в 2019-м, и в ней гусь ворует у садовника ключи и бутерброд.
+Фортепианную музыку Дебюсси нарезали на сотни кусочков, чтобы она следовала за гусем.
+# 91
+Hundreds of thousands of people mapped nerve cells in a game
+In EyeWire, begun in 2012 by Sebastian Seung, one colours the branches of cells in the eye of a mouse. Computers alone lost the thread too often.
+The players thus helped to explain how the retina notices the direction of movement. Other games sort galaxies or look for exoplanets.
+Сотни тысяч человек за игрой чертили карту нервных клеток
+В EyeWire, начатой Себастьяном Сеунгом в 2012 году, нужно раскрашивать отростки клеток в глазу мыши. Компьютер в одиночку то и дело терял нить.
+Так игроки помогли понять, как сетчатка замечает направление движения. А в других играх сортируют галактики и ищут далёкие планеты.
+# 92
+The loading screen game was protected by a patent
+Namco let people play a little shooting game in 1995 while Ridge Racer was loading. Until 2015 the company held a patent on such extra games.
+So for twenty years others showed only tips and pictures. By the time it ran out, loading had become much shorter.
+Мини-игры на экране загрузки долго охранял патент
+В 1995 году, пока грузилась Ridge Racer, «Намко» давала поиграть в маленькую стрелялку. До 2015 года патент на такие игры был у неё.
+Поэтому двадцать лет остальные показывали лишь советы и картинки. А когда он истёк, загрузка стала гораздо короче.
+# 93
+A bad translation made a game immortal
+All your base are belong to us, says the villain in the European version of Zero Wing of 1991. In Japanese it was a normal sentence.
+Around 2000 it became one of the first great jokes of the internet, with songs and posters. Another example is A winner is you from Pro Wrestling.
+Плохой перевод сделал игру бессмертной
+«All your base are belong to us», — нескладно объявляет злодей в европейской версии Zero Wing 1991 года, что-то вроде «Все ваши база принадлежать нам». По-японски фраза была обычной.
+Около 2000 года она стала одной из первых больших шуток интернета, с песнями и плакатами.
+# 94
+The most boring game in the world is a bus drive
+In Desert Bus, planned in 1995 by the magicians Penn and Teller, one drives for eight hours in real time through an empty desert. The bus pulls slightly to the right, so one cannot let go.
+For arriving one gets a single point. Since 2007 people have played it for charity and collected more than ten million dollars.
+Самая скучная в мире игра — это поездка на автобусе
+В Desert Bus, задуманной в 1995 году фокусниками Пенном и Теллером, восемь часов в реальном времени едешь по пустыне. Автобус чуть тянет вправо, и бросить руль нельзя.
+За прибытие дают одно очко. С 2007 года в неё играют ради благотворительности и собрали больше десяти миллионов долларов.
+# 95
+Characters blink and breathe so that they seem alive
+Even when nobody touches the controls, they shift their weight or look at the clock. Sonic taps his foot impatiently and in one game jumps off the edge.
+Such idle movements were known from Major Havoc of 1983. They cost memory but tell the player: I am waiting for you.
+Герои игр моргают и дышат, чтобы казаться живыми
+Даже когда никто не трогает кнопок, они переминаются или смотрят на часы. Соник нетерпеливо топает ногой, а в одной игре прыгает с края экрана.
+Такие движения известны ещё с начала 1980-х. Памяти они требуют, зато говорят игроку: я тебя жду.
+# 96
+The best games are neither too easy nor too hard
+Then one forgets time, and the psychologist Mihaly Csikszentmihalyi called this state flow. It also occurs with climbing, chess and playing music.
+Designers therefore let the difficulty rise in waves, with a rest after every peak.
+Лучшие игры не слишком лёгкие и не слишком трудные
+Тогда забываешь о времени, и психолог Михай Чиксентмихайи назвал такое состояние потоком. Бывает оно и у альпинистов, шахматистов, музыкантов.
+Поэтому хорошие разработчики поднимают трудность волнами: после каждого сложного места игрока ждёт передышка, а потом следующая вершина.
+# 97
+The arcade game Polybius probably never existed
+According to the legend it stood in Portland in 1981, caused nightmares and was visited by men in black. No machine and no newspaper report of the time has ever been found.
+The story first appeared on the internet around the turn of the century. In real life several players had fallen ill in Portland that year, one after 28 hours of Asteroids.
+Зловещего автомата «Полибиус», скорее всего, не было
+По легенде, он стоял в Портленде в 1981 году, вызывал кошмары, а навещали его люди в чёрном. Но не нашли ни автомата, ни единой заметки того времени.
+История появилась в интернете на рубеже веков. А в Портленде в том году игрокам и правда становилось плохо, одному — после 28 часов за Asteroids.
+# 98
+A Japanese grandmother became a gaming star after the age of 80
+Hamako Mori was born in 1930 and began to play around 1981, out of curiosity about what the children were doing. In 2020 she entered the Guinness book as the oldest video game YouTuber, at 90.
+She liked Skyrim and Grand Theft Auto. In Sweden and Japan there are teams of pensioners who compete in Counter-Strike and other games.
+Японская бабушка прославилась играми, когда ей было за 80
+Хамако Мори родилась в 1930 году, а играть начала около 1981-го: стало любопытно, чем заняты дети. В 2020 году, в 90 лет, она попала в Книгу Гиннесса как старейшая среди видеоблогеров-игроков.
+Любила она и Skyrim, и GTA. А в Швеции есть команда пенсионеров, выступавшая на турнирах по Counter-Strike.
+# 99
+Games can be a medicine
+In 2020 an American authority approved a video game for children with attention problems for the first time. In EndeavorRx one steers through obstacles and has to react to certain signals.
+The effect in studies was measurable but modest. In SnowWorld patients with burns throw snowballs during the change of dressings and feel less pain.
+Видеоигру впервые одобрили как лечение
+В 2020 году американское ведомство разрешило прописывать игру детям с дефицитом внимания. В EndeavorRx нужно лететь мимо препятствий и отвечать на определённые сигналы.
+Польза в исследованиях была заметной, но скромной. А в SnowWorld пациенты с ожогами во время перевязки бросают снежки и чувствуют меньше боли.
+# 100
+One of the first computer opponents played noughts and crosses
+In 1952 Alexander Douglas at Cambridge wrote OXO for his thesis on the computer EDSAC. The player dialled the square with a telephone disc.
+The machine could not be beaten. A year earlier in London a computer named Nimrod had already played the game of nim against visitors to an exhibition.
+Один из первых компьютерных соперников играл в крестики-нолики
+В 1952 году Александр Дуглас в Кембридже написал для диссертации программу OXO на компьютере EDSAC. Клетку игрок набирал на телефонном диске.
+Обыграть машину было нельзя. А годом раньше на лондонской выставке компьютер «Нимрод» играл с посетителями в ним.

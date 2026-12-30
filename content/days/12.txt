@@ -1,0 +1,191 @@
+# 12-01
+b|1792|Nikolai Lobachevsky|mathematician who created a new geometry|Николай Лобачевский|математик, создавший новую геометрию
+b|1935|Woody Allen|American director of Annie Hall (some sources say 30 November)|Вуди Аллен|американский режиссёр «Энни Холл» (по другим данным, 30 ноября)
+b|1945|Bette Midler|American singer and actress|Бетт Мидлер|американская певица и актриса
+e|1913|The first underground railway in South America opened in Buenos Aires.|В Буэнос-Айресе открылось первое в Южной Америке метро.
+e|1990|Workers from Britain and France met under the sea in the Channel Tunnel.|Британские и французские рабочие встретились под морем в тоннеле под Ла-Маншем.
+# 12-02
+b|1859|Georges Seurat|French painter who worked in dots|Жорж Сёра|французский художник, писавший точками
+b|1923|Maria Callas|Greek soprano born in New York|Мария Каллас|греческая певица, родившаяся в Нью-Йорке
+b|1981|Britney Spears|American singer|Бритни Спирс|американская певица
+e|1942|In Chicago, under the stand of a sports field, the first nuclear reactor was started.|В Чикаго под трибуной стадиона запустили первый ядерный реактор.
+e|1993|A shuttle set off to give the Hubble telescope new optics. Until then its pictures had been blurred.|Шаттл отправился исправить оптику телескопа «Хаббл». До того его снимки были размытыми.
+# 12-03
+b|1857|Joseph Conrad|Polish-born English author of Heart of Darkness|Джозеф Конрад|английский писатель польского происхождения, автор «Сердца тьмы»
+b|1930|Jean-Luc Godard|director of Breathless|Жан-Люк Годар|режиссёр «На последнем дыхании»
+b|1948|Ozzy Osbourne|English singer of Black Sabbath|Оззи Осборн|английский певец, солист Black Sabbath
+e|1967|Christiaan Barnard transplanted a human heart for the first time, in Cape Town.|Кристиан Барнард в Кейптауне впервые пересадил человеку сердце.
+e|1992|The first text message was sent to a phone. It said Merry Christmas.|На телефон отправили первое СМС. В нём было написано: «Счастливого Рождества».
+# 12-04
+b|1795|Thomas Carlyle|Scottish writer|Томас Карлейль|шотландский писатель
+b|1875|Rainer Maria Rilke|Austrian poet|Райнер Мария Рильке|австрийский поэт
+e|1872|The ship Mary Celeste was found drifting in the Atlantic with nobody on board. The reason is still unknown.|В Атлантике нашли судно «Мария Целеста» без единого человека на борту. Причина неизвестна до сих пор.
+e|1998|The second part of the International Space Station was launched, to be joined to the first.|Запустили вторую часть Международной космической станции, чтобы соединить её с первой.
+# 12-05
+b|1803|Fyodor Tyutchev|Russian poet|Фёдор Тютчев|русский поэт
+b|1901|Walt Disney|American creator of Mickey Mouse, with Ub Iwerks|Уолт Дисней|американский создатель Микки-Мауса (вместе с Абом Айверксом)
+b|1901|Werner Heisenberg|physicist of the uncertainty principle|Вернер Гейзенберг|физик, автор принципа неопределённости
+e|1766|James Christie held his first auction in London. The firm still bears his name.|Джеймс Кристи провёл в Лондоне первый аукцион. Дом носит его имя до сих пор.
+e|1958|The Queen dialled a call from Bristol to Edinburgh herself. Until then an operator had to connect distant calls in Britain.|Королева сама набрала номер и позвонила из Бристоля в Эдинбург. Раньше в Британии дальние звонки соединяла телефонистка.
+# 12-06
+b|1778|Joseph Louis Gay-Lussac|chemist who studied the air from a balloon|Жозеф Луи Гей-Люссак|химик, изучавший воздух с воздушного шара
+b|1942|Peter Handke|Austrian writer, winner of the Nobel Prize|Петер Хандке|австрийский писатель, нобелевский лауреат
+b|1947|Geoffrey Hinton|scientist of artificial neural networks, Nobel laureate|Джеффри Хинтон|создатель искусственных нейросетей, нобелевский лауреат
+e|1912|The painted bust of Nefertiti was found in the workshop of an Egyptian sculptor.|В мастерской египетского скульптора нашли раскрашенный бюст Нефертити.
+e|1882|Venus crossed the face of the Sun. The next time was only in 2004.|Венера прошла по диску Солнца. Следующий раз был только в 2004 году.
+# 12-07
+b|1598|Gian Lorenzo Bernini|Italian sculptor and architect of Rome|Джованни Лоренцо Бернини|итальянский скульптор и архитектор Рима
+b|1863|Pietro Mascagni|Italian composer of Cavalleria rusticana|Пьетро Масканьи|итальянский композитор, автор «Сельской чести»
+b|1928|Noam Chomsky|American linguist|Ноам Хомский|американский лингвист
+e|1972|Apollo 17 took off. On the way its crew photographed the whole Earth, the Blue Marble.|Стартовал «Аполлон-17». По пути экипаж снял всю Землю целиком — «Синий мрамор».
+e|1995|The Galileo spacecraft reached Jupiter. A capsule it had released in July plunged into the clouds.|«Галилео» прибыл к Юпитеру. Зонд, который он отпустил ещё в июле, вошёл в облака планеты.
+# 12-08
+b|1865|Jean Sibelius|Finnish composer of Finlandia|Ян Сибелиус|финский композитор, автор «Финляндии»
+b|1886|Diego Rivera|Mexican painter of murals|Диего Ривера|мексиканский художник-монументалист
+b|1943|Jim Morrison|American singer of The Doors|Джим Моррисон|американский певец, солист The Doors
+e|1660|An actress played Desdemona on a London stage. Before that women's parts there were played by boys.|На лондонской сцене Дездемону сыграла актриса. До того женские роли там исполняли юноши.
+e|2010|The Dragon became the first private spacecraft to return safely from orbit.|«Дрэгон» стал первым частным кораблём, благополучно вернувшимся с орбиты.
+# 12-09
+b|1608|John Milton|English poet of Paradise Lost|Джон Мильтон|английский поэт, автор «Потерянного рая»
+b|1906|Grace Hopper|American pioneer of programming languages|Грейс Хоппер|американская создательница первых языков программирования
+b|1934|Judi Dench|English actress|Джуди Денч|английская актриса
+e|1868|Traffic lights with gas lamps were set up in London. Within weeks one exploded.|В Лондоне поставили светофор с газовыми фонарями. Через несколько недель он взорвался.
+e|1968|Douglas Engelbart showed the mouse, video calls and joint editing of text, all in one demonstration.|Дуглас Энгельбарт на одном показе представил мышь, видеосвязь и совместную правку текста.
+# 12-10
+b|1815|Ada Lovelace|mathematician, often called the first programmer|Ада Лавлейс|математик, которую часто называют первым программистом
+b|1821|Nikolay Nekrasov|Russian poet|Николай Некрасов|русский поэт
+b|1830|Emily Dickinson|American poet, hardly printed in her lifetime|Эмили Дикинсон|американская поэтесса, почти не издававшаяся при жизни
+e|1901|The first Nobel Prizes were awarded. Wilhelm Röntgen received the one for physics.|Вручили первые Нобелевские премии. По физике её получил Вильгельм Рентген.
+e|1768|The first part of the Encyclopaedia Britannica went on sale in Edinburgh.|В Эдинбурге поступил в продажу первый выпуск «Британской энциклопедии».
+e|1799|France made the metre its official measure of length.|Франция сделала метр официальной мерой длины.
+# 12-11
+b|1803|Hector Berlioz|French composer of the Symphonie fantastique|Гектор Берлиоз|французский композитор, автор «Фантастической симфонии»
+b|1843|Robert Koch|doctor who found the causes of tuberculosis and cholera|Роберт Кох|врач, нашедший возбудителей туберкулёза и холеры
+b|1918|Aleksandr Solzhenitsyn|Russian writer, winner of the Nobel Prize|Александр Солженицын|писатель, нобелевский лауреат
+e|1972|Apollo 17 landed on the Moon. Nobody has landed there since that flight.|«Аполлон-17» сел на Луну. С того полёта люди на неё не садились.
+e|2009|The game Angry Birds was released.|Вышла игра Angry Birds.
+# 12-12
+b|1821|Gustave Flaubert|French author of Madame Bovary|Гюстав Флобер|французский писатель, автор «Госпожи Бовари»
+b|1863|Edvard Munch|Norwegian painter of The Scream|Эдвард Мунк|норвежский художник, автор «Крика»
+b|1915|Frank Sinatra|American singer and actor|Фрэнк Синатра|американский певец и актёр
+e|1901|Guglielmo Marconi said he had heard the letter S sent by radio across the Atlantic.|Гульельмо Маркони сообщил, что услышал букву S, переданную по радио через Атлантику.
+e|2024|Gukesh Dommaraju of India became the youngest undisputed world chess champion at the age of 18.|Индиец Гукеш Доммараджу в 18 лет стал самым молодым абсолютным чемпионом мира по шахматам.
+# 12-13
+b|1797|Heinrich Heine|German poet|Генрих Гейне|немецкий поэт
+b|1929|Christopher Plummer|Canadian actor, star of The Sound of Music|Кристофер Пламмер|канадский актёр, звезда «Звуков музыки»
+b|1989|Taylor Swift|American singer|Тейлор Свифт|американская певица
+e|1642|Abel Tasman became the first European known to have seen New Zealand.|Абель Тасман первым из известных европейцев увидел Новую Зеландию.
+e|1972|Eugene Cernan and Harrison Schmitt began the last walk on the Moon so far.|Юджин Сернан и Харрисон Шмитт вышли на последнюю на сегодня прогулку по Луне.
+# 12-14
+b|1546|Tycho Brahe|Danish astronomer with a metal nose|Тихо Браге|датский астроном с металлическим носом
+b|1895|Paul Éluard|French poet|Поль Элюар|французский поэт
+b|1922|Nikolay Basov|physicist, one of the fathers of the laser|Николай Басов|физик, один из отцов лазера
+e|1911|Roald Amundsen and four companions became the first to reach the South Pole.|Руаль Амундсен и четверо его спутников первыми достигли Южного полюса.
+e|1962|Mariner 2 flew past Venus, the first successful visit to another planet.|«Маринер-2» пролетел мимо Венеры. Это первая удачная встреча с другой планетой.
+e|2004|The Millau Viaduct in France was inaugurated. One of its masts is higher than the Eiffel Tower.|Во Франции торжественно открыли виадук Мийо. Одна из его опор выше Эйфелевой башни.
+# 12-15
+b|1832|Gustave Eiffel|French engineer of the tower|Гюстав Эйфель|французский инженер, создатель башни
+b|1852|Henri Becquerel|physicist who discovered radioactivity|Анри Беккерель|физик, открывший радиоактивность
+b|1859|Ludwik Zamenhof|eye doctor who created Esperanto|Людвик Заменгоф|глазной врач, создатель эсперанто
+e|1970|Venera 7 made the first soft landing on another planet and sent signals from Venus.|«Венера-7» впервые мягко села на другую планету и передала сигналы с Венеры.
+e|2001|The Leaning Tower of Pisa opened again after eleven years of work to make it safe.|Пизанская башня вновь открылась после одиннадцати лет укрепления.
+# 12-16
+b|1866|Wassily Kandinsky|pioneer of abstract painting|Василий Кандинский|один из первых абстракционистов
+b|1775|Jane Austen|English author of Pride and Prejudice|Джейн Остин|английская писательница, автор «Гордости и предубеждения»
+b|1917|Arthur C. Clarke|English author of 2001: A Space Odyssey|Артур Кларк|английский писатель, автор «Космической одиссеи 2001 года»
+b|1928|Philip K. Dick|American author of the book behind Blade Runner|Филип Дик|американский писатель, по книге которого снят «Бегущий по лезвию»
+e|1707|Mount Fuji began to erupt. It has been quiet since that eruption.|Началось извержение Фудзи. С тех пор вулкан молчит.
+e|1947|In Bell Laboratories the first transistor worked.|В лаборатории Белла заработал первый транзистор.
+# 12-17
+b|1778|Humphry Davy|chemist who discovered sodium and potassium|Гемфри Дэви|химик, открывший натрий и калий
+b|1908|Willard Libby|chemist who dated finds with radiocarbon|Уиллард Либби|химик, придумавший радиоуглеродный метод
+b|1975|Milla Jovovich|actress, star of The Fifth Element|Милла Йовович|актриса, звезда «Пятого элемента»
+e|1790|The great Aztec sun stone was dug up under a square in Mexico City.|Под площадью в Мехико выкопали большой ацтекский Камень Солнца.
+e|1903|The Wright brothers flew an aeroplane. The first flight lasted 12 seconds.|Братья Райт поднялись в воздух на самолёте. Первый полёт длился 12 секунд.
+# 12-18
+b|1856|J. J. Thomson|physicist who discovered the electron|Джозеф Джон Томсон|физик, открывший электрон
+b|1879|Paul Klee|Swiss-German painter|Пауль Клее|швейцарско-немецкий художник
+b|1946|Steven Spielberg|American director of Jurassic Park|Стивен Спилберг|американский режиссёр «Парка юрского периода»
+e|1892|Tchaikovsky's The Nutcracker had its premiere in Saint Petersburg.|В Петербурге прошла премьера «Щелкунчика» Чайковского.
+e|2022|Argentina beat France on penalties in the World Cup final after 3–3.|Аргентина победила Францию по пенальти в финале чемпионата мира после счёта 3:3.
+# 12-19
+b|1852|Albert Michelson|physicist who measured the speed of light|Альберт Майкельсон|физик, измерявший скорость света
+b|1915|Édith Piaf|French singer of La Vie en rose|Эдит Пиаф|французская певица, исполнительница La Vie en rose
+b|1980|Jake Gyllenhaal|American actor|Джейк Джилленхол|американский актёр
+e|1843|Charles Dickens's A Christmas Carol was published. The first 6,000 copies were sold by Christmas.|Вышла «Рождественская песнь» Чарльза Диккенса. Первые 6000 экземпляров разошлись к Рождеству.
+e|1972|Apollo 17 returned to Earth from the last flight of people to the Moon in the twentieth century.|«Аполлон-17» вернулся на Землю из последнего в двадцатом веке полёта людей к Луне.
+e|2013|The Gaia telescope was launched. It has mapped almost two billion stars.|Запустили телескоп «Гайя». Он нанёс на карту почти два миллиарда звёзд.
+# 12-20
+b|1901|Robert Van de Graaff|physicist of the generator that makes hair stand on end|Роберт Ван де Грааф|физик, создатель генератора, от которого волосы встают дыбом
+b|1998|Kylian Mbappé|French footballer, world champion of 2018|Килиан Мбаппе|французский футболист, чемпион мира 2018 года
+e|1946|The film It's a Wonderful Life had its premiere in New York.|В Нью-Йорке прошла премьера фильма «Эта прекрасная жизнь».
+e|1951|The reactor EBR-I in Idaho lit four bulbs with its electricity. It was one of the first nuclear power plants.|Реактор EBR-I в Айдахо зажёг своим электричеством четыре лампочки. Это была одна из первых атомных электростанций.
+# 12-21
+b|1917|Heinrich Böll|German writer, winner of the Nobel Prize|Генрих Бёлль|немецкий писатель, нобелевский лауреат
+b|1937|Jane Fonda|American actress with two Oscars|Джейн Фонда|американская актриса, два «Оскара»
+b|1948|Samuel L. Jackson|American actor, star of Pulp Fiction|Сэмюэл Л. Джексон|американский актёр, звезда «Криминального чтива»
+e|1913|The first crossword puzzle was printed in a New York newspaper. It had the shape of a diamond.|Нью-йоркская газета напечатала первый кроссворд. Он был в форме ромба.
+e|1937|Snow White and the Seven Dwarfs had its premiere in Los Angeles.|В Лос-Анджелесе прошла премьера «Белоснежки и семи гномов».
+e|1968|Apollo 8 took off with the first people to fly to the Moon.|Стартовал «Аполлон-8» с первыми людьми, полетевшими к Луне.
+# 12-22
+b|1639|Jean Racine|baptised on this day; French playwright of Phèdre|Жан Расин|крещён в этот день; французский драматург, автор «Федры»
+b|1858|Giacomo Puccini|Italian composer of Tosca|Джакомо Пуччини|итальянский композитор, автор «Тоски»
+b|1887|Srinivasa Ramanujan|Indian mathematician who taught himself|Сриниваса Рамануджан|индийский математик-самоучка
+e|1808|Beethoven's Fifth and Sixth Symphonies were first performed on the same evening, in a cold hall. It lasted four hours.|Пятую и Шестую симфонии Бетховена впервые исполнили в один вечер, в холодном зале. Концерт длился четыре часа.
+e|1938|A coelacanth was found in a fisherman's catch in South Africa. The fish had been thought extinct for millions of years.|В Южной Африке в улове рыбаков нашли латимерию. Считалось, что эти рыбы вымерли миллионы лет назад.
+# 12-23
+b|1790|Jean-François Champollion|French scholar who read the hieroglyphs|Жан-Франсуа Шампольон|французский учёный, прочитавший иероглифы
+b|1896|Giuseppe Tomasi di Lampedusa|Italian author of The Leopard|Джузеппе Томази ди Лампедуза|итальянский писатель, автор «Леопарда»
+b|1967|Carla Bruni|singer and model|Карла Бруни|певица и модель
+e|1954|Surgeons in Boston transplanted a kidney from one twin to the other. It was the first lasting success.|Хирурги в Бостоне пересадили почку от одного близнеца другому. Это был первый долгий успех.
+e|1986|The aeroplane Voyager landed after flying round the world without a stop or refuelling. It had taken nine days.|Самолёт «Вояджер» сел, облетев мир без посадок и дозаправки. Полёт занял девять дней.
+# 12-24
+b|1798|Adam Mickiewicz|Polish poet, author of Pan Tadeusz|Адам Мицкевич|польский поэт, автор «Пана Тадеуша»
+b|1818|James Prescott Joule|brewer and physicist; the unit of energy bears his name|Джеймс Джоуль|пивовар и физик, чьим именем названа единица энергии
+b|1868|Emanuel Lasker|world chess champion for 27 years|Эмануил Ласкер|чемпион мира по шахматам в течение 27 лет
+e|1818|Silent Night was sung for the first time, in the Austrian village of Oberndorf, to a guitar.|В австрийском селе Оберндорф под гитару впервые спели «Тихую ночь».
+e|1968|From orbit round the Moon the crew of Apollo 8 photographed the Earth rising.|С орбиты Луны экипаж «Аполлона-8» снял восход Земли.
+# 12-25
+b|1642|Isaac Newton|by the calendar then used in England; physicist|Исаак Ньютон|по календарю тогдашней Англии; физик
+b|1899|Humphrey Bogart|American actor, star of Casablanca|Хамфри Богарт|американский актёр, звезда «Касабланки»
+b|1906|Ernst Ruska|physicist who built the first electron microscope|Эрнст Руска|физик, создатель первого электронного микроскопа
+e|1758|Johann Palitzsch, a farmer, saw Halley's Comet. It had come back as foretold.|Крестьянин Иоганн Палич увидел комету Галлея. Она вернулась, как и было предсказано.
+e|1990|The first web browser and server were working and could talk to each other over the internet.|Первые веб-браузер и сервер заработали и смогли общаться друг с другом через интернет.
+e|2021|The James Webb Space Telescope was launched.|Запустили космический телескоп «Джеймс Уэбб».
+# 12-26
+b|1791|Charles Babbage|English designer of mechanical computers|Чарльз Бэббидж|английский создатель механических вычислительных машин
+b|1891|Henry Miller|American author of Tropic of Cancer|Генри Миллер|американский писатель, автор «Тропика Рака»
+b|1963|Lars Ulrich|drummer of Metallica|Ларс Ульрих|барабанщик Metallica
+e|1898|Marie and Pierre Curie announced that they had discovered radium.|Мария и Пьер Кюри объявили об открытии радия.
+e|1860|Sheffield and Hallam played the first match between two football clubs that still exist.|«Шеффилд» и «Халлам» сыграли первый матч между двумя футбольными клубами. Оба существуют до сих пор.
+# 12-27
+b|1571|Johannes Kepler|astronomer who found the laws of planetary motion|Иоганн Кеплер|астроном, открывший законы движения планет
+b|1822|Louis Pasteur|scientist who showed that microbes cause disease|Луи Пастер|учёный, показавший, что болезни вызывают микробы
+b|1901|Marlene Dietrich|actress and singer born in Berlin|Марлен Дитрих|актриса и певица родом из Берлина
+e|1831|Charles Darwin set out on the Beagle. He was seasick for much of the five years.|Чарльз Дарвин отправился в путь на «Бигле». Все пять лет его мучила морская болезнь.
+e|1904|Peter Pan was played for the first time in London.|В Лондоне впервые сыграли «Питера Пэна».
+# 12-28
+b|1903|John von Neumann|mathematician and pioneer of computers|Джон фон Нейман|математик, один из создателей компьютера
+b|1934|Maggie Smith|English actress, Professor McGonagall|Мэгги Смит|английская актриса, профессор Макгонагалл
+b|1954|Denzel Washington|American actor with two Oscars|Дензел Вашингтон|американский актёр, два «Оскара»
+e|1895|The Lumière brothers held their first paid film show in a Paris café. About 33 people bought tickets.|Братья Люмьер устроили в парижском кафе первый платный киносеанс. Билеты купили около 33 человек.
+e|1612|Galileo drew Neptune in his notes but took it for a star. It was discovered only in 1846.|Галилей зарисовал Нептун, но принял его за звезду. Открыли планету лишь в 1846 году.
+# 12-29
+b|1800|Charles Goodyear|American inventor of vulcanised rubber|Чарльз Гудьир|американский изобретатель вулканизированной резины
+b|1876|Pablo Casals|Spanish cellist|Пабло Казальс|испанский виолончелист
+b|1972|Jude Law|English actor, Watson in Sherlock Holmes|Джуд Лоу|английский актёр, Ватсон в «Шерлоке Холмсе»
+e|1959|Richard Feynman gave a talk about writing with single atoms. It foretold nanotechnology.|Ричард Фейнман прочёл лекцию о том, как писать отдельными атомами. Он предсказал нанотехнологии.
+e|1916|James Joyce's A Portrait of the Artist as a Young Man was published as a book.|Книгой вышел «Портрет художника в юности» Джеймса Джойса.
+# 12-30
+b|1865|Rudyard Kipling|English author of The Jungle Book, Nobel laureate|Редьярд Киплинг|английский писатель, автор «Книги джунглей», нобелевский лауреат
+b|1946|Patti Smith|American singer and poet|Патти Смит|американская певица и поэтесса
+b|1975|Tiger Woods|American golfer|Тайгер Вудс|американский гольфист
+b|1984|LeBron James|basketball player, the leading scorer of the NBA|Леброн Джеймс|баскетболист, лучший бомбардир в истории НБА
+e|1902|Robert Scott, Ernest Shackleton and Edward Wilson got farther south than anyone before them and had to turn back.|Роберт Скотт, Эрнест Шеклтон и Эдвард Уилсон зашли на юг дальше всех до них и были вынуждены повернуть назад.
+e|1927|The first underground railway in Asia opened in Tokyo.|В Токио открылось первое в Азии метро.
+# 12-31
+b|1869|Henri Matisse|French painter of bright colours|Анри Матисс|французский художник ярких красок
+b|1937|Anthony Hopkins|Welsh actor, star of The Silence of the Lambs|Энтони Хопкинс|валлийский актёр, звезда «Молчания ягнят»
+b|1943|Ben Kingsley|English actor, star of Gandhi|Бен Кингсли|английский актёр, звезда «Ганди»
+e|1879|Thomas Edison lit his laboratory and the street with electric lamps and invited the public to look.|Томас Эдисон осветил электрическими лампами лабораторию и улицу и пригласил публику посмотреть.
+e|1759|Arthur Guinness signed a lease on a Dublin brewery for 9,000 years.|Артур Гиннесс арендовал дублинскую пивоварню на 9000 лет.

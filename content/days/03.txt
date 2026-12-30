@@ -1,0 +1,194 @@
+# 03-01
+b|1810|Frédéric Chopin|Polish composer who wrote almost only for the piano|Фредерик Шопен|польский композитор, писавший почти только для фортепиано
+b|1892|Ryūnosuke Akutagawa|Japanese master of the short story, author of Rashōmon|Рюноскэ Акутагава|японский мастер рассказа, автор «Расёмона»
+b|1969|Javier Bardem|Spanish actor, winner of an Oscar|Хавьер Бардем|испанский актёр, лауреат «Оскара»
+e|1872|Yellowstone in the United States became the first national park in the world.|Йеллоустон в США стал первым в мире национальным парком.
+e|1896|Henri Becquerel found that uranium salts leave marks on a photographic plate even in the dark. He had discovered radioactivity.|Анри Беккерель обнаружил, что соли урана засвечивают фотопластинку даже в темноте. Так открыли радиоактивность.
+# 03-02
+b|1824|Bedřich Smetana|Czech composer of The Moldau|Бедржих Сметана|чешский композитор, автор «Влтавы»
+b|1904|Dr. Seuss|American author of The Cat in the Hat|Доктор Сьюз|американский писатель, автор «Кота в шляпе»
+b|1968|Daniel Craig|English actor, one of the James Bonds|Дэниел Крейг|английский актёр, один из Джеймсов Бондов
+e|1962|The basketball player Wilt Chamberlain scored 100 points in one game. Nobody in the NBA has done it since.|Баскетболист Уилт Чемберлен набрал за игру 100 очков. В НБА этого не повторил никто.
+e|1969|Concorde took off for its first test flight in Toulouse.|В Тулузе в первый испытательный полёт поднялся «Конкорд».
+e|1972|Pioneer 10 set off for Jupiter. It carries a plaque with a drawing of a man and a woman.|К Юпитеру отправился «Пионер-10». На его борту пластинка с рисунком мужчины и женщины.
+# 03-03
+b|1845|Georg Cantor|mathematician who showed that some infinities are larger than others|Георг Кантор|математик, показавший, что бесконечности бывают разной величины
+b|1847|Alexander Graham Bell|inventor of the telephone and teacher of the deaf|Александр Белл|изобретатель телефона и учитель глухих
+b|1953|Zico|Brazilian footballer|Зико|бразильский футболист
+e|1585|The Teatro Olimpico in Vicenza opened. Its wooden stage set from that time still stands.|В Виченце открылся театр «Олимпико». Его деревянные декорации тех времён стоят до сих пор.
+e|1875|Carmen by Georges Bizet had its premiere in Paris and was received coolly. The composer died three months later.|В Париже прошла премьера «Кармен» Жоржа Бизе. Приняли её холодно, а через три месяца композитор умер.
+e|2005|Steve Fossett finished the first solo flight round the world without a stop or refuelling. It took 67 hours.|Стив Фоссетт завершил первый одиночный полёт вокруг света без посадок и дозаправки. Он занял 67 часов.
+# 03-04
+b|1678|Antonio Vivaldi|Italian composer of The Four Seasons|Антонио Вивальди|итальянский композитор, автор «Времён года»
+b|1932|Miriam Makeba|South African singer, known as Mama Africa|Мириам Макеба|южноафриканская певица, «Мама Африка»
+b|1965|Khaled Hosseini|author of The Kite Runner|Халед Хоссейни|писатель, автор «Бегущего за ветром»
+e|1675|John Flamsteed became the first Astronomer Royal of England. He had to buy his instruments himself.|Джон Флемстид стал первым королевским астрономом Англии. Инструменты ему пришлось покупать самому.
+e|1877|Swan Lake was danced for the first time, at the Bolshoi Theatre in Moscow. The first version had little success.|В Большом театре впервые станцевали «Лебединое озеро». Первая постановка особого успеха не имела.
+e|1986|The Soviet probe Vega 1 began to send pictures of the nucleus of Halley's Comet.|Советская станция «Вега-1» начала передавать снимки ядра кометы Галлея.
+# 03-05
+b|1512|Gerardus Mercator|mapmaker whose projection is still used|Герард Меркатор|картограф, чьей проекцией пользуются до сих пор
+b|1922|Pier Paolo Pasolini|Italian poet and film director|Пьер Паоло Пазолини|итальянский поэт и режиссёр
+b|1934|Daniel Kahneman|psychologist, author of Thinking, Fast and Slow|Даниэль Канеман|психолог, автор книги «Думай медленно… решай быстро»
+e|1872|George Westinghouse patented the air brake, which made it possible to stop long trains safely.|Джордж Вестингауз запатентовал пневматический тормоз. Он позволил безопасно останавливать длинные поезда.
+e|1982|Venera 14 landed on Venus and worked for 57 minutes in heat of about 465 degrees.|«Венера-14» села на Венеру и проработала 57 минут при жаре около 465 градусов.
+# 03-06
+b|1475|Michelangelo|sculptor and painter of the Sistine Chapel|Микеланджело|скульптор, расписавший Сикстинскую капеллу
+b|1787|Joseph von Fraunhofer|glassmaker who found dark lines in sunlight|Йозеф Фраунгофер|стекольщик, нашедший тёмные линии в солнечном свете
+b|1927|Gabriel García Márquez|Colombian author of One Hundred Years of Solitude|Габриэль Гарсиа Маркес|колумбийский писатель, автор «Ста лет одиночества»
+e|1853|Verdi's La traviata was a failure on its first night in Venice. A year later it was a triumph.|«Травиата» Верди на премьере в Венеции провалилась. Через год её ждал триумф.
+e|1869|Dmitri Mendeleev's periodic table was presented to the Russian Chemical Society.|Русскому химическому обществу представили периодическую таблицу Менделеева.
+# 03-07
+b|1792|John Herschel|astronomer and pioneer of photography|Джон Гершель|астроном и один из первых фотографов
+b|1872|Piet Mondrian|Dutch painter of coloured rectangles|Пит Мондриан|голландский художник цветных прямоугольников
+b|1875|Maurice Ravel|French composer of Boléro|Морис Равель|французский композитор, автор «Болеро»
+e|1876|Alexander Graham Bell received the patent for the telephone. He had just turned 29.|Александр Белл получил патент на телефон. Ему только что исполнилось 29 лет.
+e|2009|The Kepler space telescope was launched. It found more than 2,600 planets near other stars.|Запустили космический телескоп «Кеплер». Он нашёл больше 2600 планет у других звёзд.
+# 03-08
+b|1714|Carl Philipp Emanuel Bach|composer, son of Johann Sebastian|Карл Филипп Эммануил Бах|композитор, сын Иоганна Себастьяна
+b|1859|Kenneth Grahame|author of The Wind in the Willows|Кеннет Грэм|автор «Ветра в ивах»
+b|1879|Otto Hahn|German chemist, Nobel laureate|Отто Ган|немецкий химик, нобелевский лауреат
+e|1618|Johannes Kepler found the law that links the size of a planet's orbit with the length of its year.|Иоганн Кеплер нашёл закон, связывающий размер орбиты планеты с длиной её года.
+e|1979|Linda Morabito noticed a cloud over Jupiter's moon Io in a Voyager picture. It was a volcano, the first seen erupting on another world.|Линда Морабито заметила на снимке «Вояджера» облако над Ио, спутником Юпитера. Это был вулкан — первый, замеченный за работой на другом небесном теле.
+# 03-09
+b|1814|Taras Shevchenko|Ukrainian poet and painter|Тарас Шевченко|украинский поэт и художник
+b|1934|Yuri Gagarin|the first person in space|Юрий Гагарин|первый человек в космосе
+b|1943|Bobby Fischer|American world chess champion|Бобби Фишер|американский чемпион мира по шахматам
+e|1842|Verdi's opera Nabucco had its premiere in Milan and made him famous.|В Милане прошла премьера «Набукко», и Верди стал знаменит.
+e|1959|The Barbie doll was shown for the first time, at a toy fair in New York. She wore a striped swimsuit.|На ярмарке игрушек в Нью-Йорке впервые показали куклу Барби — в полосатом купальнике.
+# 03-10
+b|1940|Chuck Norris|American actor and karate champion|Чак Норрис|американский актёр и чемпион по карате
+b|1958|Sharon Stone|American actress, star of Casino|Шэрон Стоун|американская актриса, звезда «Казино»
+e|1876|Bell said into his telephone: Mr Watson, come here, I want to see you. His assistant in the next room heard every word.|Белл сказал в телефон: «Мистер Ватсон, идите сюда, вы мне нужны». Помощник в соседней комнате расслышал каждое слово.
+e|1977|Astronomers in a flying observatory discovered the rings of Uranus while the planet passed in front of a star.|Астрономы на летающей обсерватории открыли кольца Урана, когда планета проходила перед звездой.
+e|2006|The Mars Reconnaissance Orbiter arrived at Mars. Its camera can see objects the size of a table.|К Марсу прибыл аппарат «Марс Реконессанс Орбитер». Его камера различает предметы размером со стол.
+# 03-11
+b|1811|Urbain Le Verrier|astronomer who found Neptune by calculation|Урбен Леверье|астроном, вычисливший, где искать Нептун
+b|1818|Marius Petipa|choreographer who shaped classical ballet|Мариус Петипа|хореограф, создатель классического балета
+b|1921|Astor Piazzolla|Argentine composer who created the new tango|Астор Пьяццолла|аргентинский композитор, создатель нового танго
+b|1952|Douglas Adams|author of The Hitchhiker's Guide to the Galaxy|Дуглас Адамс|автор «Автостопом по галактике»
+e|1702|The Daily Courant, the first daily newspaper in England, came out. It was a single sheet.|Вышла «Дейли курант» — первая ежедневная газета Англии. Это был один листок.
+e|1851|Verdi's Rigoletto was first performed in Venice. The famous tune was kept secret from the public until then.|В Венеции впервые исполнили «Риголетто» Верди. Знаменитую мелодию до премьеры держали в секрете.
+# 03-12
+b|1824|Gustav Kirchhoff|physicist who studied circuits and light|Густав Кирхгоф|физик, изучавший электрические цепи и свет
+b|1863|Vladimir Vernadsky|scientist who developed the idea of the biosphere|Владимир Вернадский|учёный, создавший учение о биосфере
+b|1922|Jack Kerouac|American author of On the Road|Джек Керуак|американский писатель, автор романа «В дороге»
+e|1894|Coca-Cola was sold in bottles for the first time, by a shopkeeper in Vicksburg.|Кока-колу впервые продали в бутылках — это придумал лавочник из Виксберга.
+e|1989|Tim Berners-Lee gave his boss at CERN a proposal for what became the World Wide Web. The answer was: vague, but exciting.|Тим Бернерс-Ли подал начальнику в ЦЕРНе проект будущей Всемирной паутины. Тот написал: «Расплывчато, но захватывающе».
+# 03-13
+b|1855|Percival Lowell|astronomer who believed in canals on Mars|Персиваль Лоуэлл|астроном, веривший в каналы на Марсе
+b|1900|Giorgos Seferis|Greek poet, winner of the Nobel Prize|Йоргос Сеферис|греческий поэт, нобелевский лауреат
+e|1781|William Herschel discovered Uranus from his garden in Bath. At first he thought it was a comet.|Уильям Гершель открыл Уран из своего сада в Бате. Сначала он решил, что это комета.
+e|1930|The discovery of Pluto was announced to the world.|Миру объявили об открытии Плутона.
+e|1988|In Japan the Seikan Tunnel opened. It runs 100 metres beneath the sea bed.|В Японии открылся тоннель Сэйкан. Он проходит на 100 метров ниже морского дна.
+# 03-14
+b|1854|Paul Ehrlich|doctor who sought medicines that hit only the germ|Пауль Эрлих|врач, искавший лекарства, бьющие только по микробу
+b|1879|Albert Einstein|physicist who created the theory of relativity|Альберт Эйнштейн|физик, создатель теории относительности
+b|1997|Simone Biles|American gymnast with the most world medals|Симона Байлз|американская гимнастка, рекордсменка по медалям чемпионатов мира
+e|1988|Pi Day was celebrated for the first time, in a San Francisco museum. The date can be written 3.14.|В музее Сан-Франциско впервые отметили День числа пи: дату можно записать как 3.14.
+e|1942|Anne Miller, dying of an infection in an American hospital, was saved by penicillin. She lived to the age of 90.|Энн Миллер умирала от инфекции в американской больнице, но её спас пенициллин. Она дожила до 90 лет.
+# 03-15
+b|1830|Paul Heyse|German writer, winner of the Nobel Prize|Пауль Хейзе|немецкий писатель, нобелевский лауреат
+b|1854|Emil von Behring|doctor who found a treatment for diphtheria|Эмиль фон Беринг|врач, нашедший средство от дифтерии
+b|1975|Eva Longoria|American actress, star of Desperate Housewives|Ева Лонгория|американская актриса, звезда «Отчаянных домохозяек»
+e|1877|The first official test match in cricket began in Melbourne: Australia against England.|В Мельбурне начался первый официальный тестовый матч по крикету: Австралия — Англия.
+e|1985|The first .com address was registered, symbolics.com.|Зарегистрировали первый адрес в зоне .com — symbolics.com.
+# 03-16
+b|1789|Georg Ohm|physicist who found the law of electrical resistance|Георг Ом|физик, открывший закон электрического сопротивления
+b|1941|Bernardo Bertolucci|Italian director of The Last Emperor|Бернардо Бертолуччи|итальянский режиссёр «Последнего императора»
+b|1953|Isabelle Huppert|French actress|Изабель Юппер|французская актриса
+e|1872|The Wanderers won the first final of the FA Cup, the oldest football competition.|Клуб «Уондерерс» выиграл первый финал Кубка Англии — старейшего футбольного турнира.
+e|1926|Robert Goddard launched the first rocket with liquid fuel. It flew for two and a half seconds and landed in a cabbage field.|Роберт Годдард запустил первую ракету на жидком топливе. Она летела две с половиной секунды и упала на капустное поле.
+# 03-17
+b|1834|Gottlieb Daimler|engineer who built fast petrol engines|Готлиб Даймлер|инженер, создатель быстрых бензиновых моторов
+b|1919|Nat King Cole|American singer of Unforgettable|Нэт Кинг Коул|американский певец, исполнитель Unforgettable
+b|1938|Rudolf Nureyev|one of the greatest ballet dancers|Рудольф Нуреев|один из величайших танцовщиков балета
+e|1845|Stephen Perry patented the rubber band in London.|Стивен Перри запатентовал в Лондоне резинку для бумаг.
+e|1958|Vanguard 1 was launched, the first satellite with solar cells. It is still circling the Earth.|Запустили «Авангард-1» — первый спутник на солнечных батареях. Он до сих пор летает вокруг Земли.
+# 03-18
+b|1844|Nikolai Rimsky-Korsakov|Russian composer of Flight of the Bumblebee|Николай Римский-Корсаков|композитор, автор «Полёта шмеля»
+b|1858|Rudolf Diesel|inventor of the engine that bears his name|Рудольф Дизель|изобретатель двигателя, названного его именем
+b|1959|Luc Besson|French director of The Fifth Element|Люк Бессон|французский режиссёр «Пятого элемента»
+e|1965|Alexei Leonov became the first person to walk in space.|Алексей Леонов первым вышел в открытый космос.
+e|1990|Two thieves dressed as policemen took works by Rembrandt, Vermeer and others from a museum in Boston. They have never been found.|Двое воров в полицейской форме унесли из бостонского музея работы Рембрандта, Вермеера и других. Их так и не нашли.
+# 03-19
+b|1821|Richard Burton|explorer who is said to have known 29 languages|Ричард Бёртон|путешественник, знавший, как считается, 29 языков
+b|1900|Frédéric Joliot-Curie|French physicist, Nobel laureate|Фредерик Жолио-Кюри|французский физик, нобелевский лауреат
+b|1943|Mario Molina|chemist who warned of the danger to the ozone layer|Марио Молина|химик, предупредивший об угрозе озоновому слою
+e|1932|The Sydney Harbour Bridge was opened.|В Сиднее открыли мост Харбор-Бридж.
+e|2008|A burst in a galaxy billions of light years away was so bright that for a moment it could be seen with the naked eye.|Вспышка в галактике за миллиарды световых лет была такой яркой, что на миг её можно было увидеть невооружённым глазом.
+# 03-20
+b|1828|Henrik Ibsen|Norwegian playwright of A Doll's House|Генрик Ибсен|норвежский драматург, автор «Кукольного дома»
+b|1904|B. F. Skinner|psychologist who taught pigeons to play ping-pong|Беррес Скиннер|психолог, научивший голубей играть в пинг-понг
+b|1976|Chester Bennington|singer of Linkin Park|Честер Беннингтон|солист Linkin Park
+e|1916|Einstein's great paper on the general theory of relativity reached the journal that was to print it.|Большая статья Эйнштейна об общей теории относительности поступила в журнал.
+e|2010|The volcano Eyjafjallajökull in Iceland began to erupt. In April its ash stopped air traffic over Europe.|В Исландии началось извержение вулкана Эйяфьядлайёкюдль. В апреле его пепел остановил полёты над Европой.
+# 03-21
+b|1685|Johann Sebastian Bach|by the old calendar; composer of the Brandenburg Concertos|Иоганн Себастьян Бах|по старому стилю; автор «Бранденбургских концертов»
+b|1839|Modest Mussorgsky|Russian composer of Pictures at an Exhibition|Модест Мусоргский|композитор, автор «Картинок с выставки»
+b|1960|Ayrton Senna|Brazilian racing driver, three times champion|Айртон Сенна|бразильский гонщик, трёхкратный чемпион
+e|1952|The Moondog Coronation Ball in Cleveland, called the first rock concert, was stopped because far too many people came.|В Кливленде прошёл «Мундог-бал» — его называют первым рок-концертом. Его прервали: пришло слишком много народу.
+e|1999|Bertrand Piccard and Brian Jones finished the first flight round the world in a balloon without a stop.|Бертран Пикар и Брайан Джонс завершили первый беспосадочный полёт вокруг света на воздушном шаре.
+e|2006|Jack Dorsey sent the first message on Twitter.|Джек Дорси отправил первое сообщение в «Твиттере».
+# 03-22
+b|1599|Anthony van Dyck|Flemish portrait painter|Антонис ван Дейк|фламандский портретист
+b|1868|Robert Millikan|physicist who measured the charge of the electron|Роберт Милликен|физик, измеривший заряд электрона
+b|1931|William Shatner|Captain Kirk in Star Trek, in space at 90|Уильям Шетнер|капитан Кирк из «Звёздного пути», побывавший в космосе в 90 лет
+e|1895|The Lumière brothers showed a film to an audience of invited guests in Paris, months before their first paid show.|Братья Люмьер показали в Париже фильм приглашённым гостям — за месяцы до первого платного сеанса.
+e|1995|Valeri Polyakov returned after 437 days in space and walked from the capsule to a chair by himself.|Валерий Поляков вернулся после 437 суток в космосе и сам дошёл от капсулы до кресла.
+# 03-23
+b|1749|Pierre-Simon Laplace|French mathematician and astronomer|Пьер-Симон Лаплас|французский математик и астроном
+b|1882|Emmy Noether|mathematician who linked symmetry with the laws of nature|Эмми Нётер|математик, связавшая симметрию с законами природы
+b|1910|Akira Kurosawa|Japanese director of Seven Samurai|Акира Куросава|японский режиссёр «Семи самураев»
+e|1857|The first passenger lift by Elisha Otis went into service in a New York shop.|В нью-йоркском магазине заработал первый пассажирский лифт Элиши Отиса.
+e|2001|The space station Mir ended its 15 years in orbit and fell into the Pacific as planned.|Станция «Мир» завершила 15 лет на орбите и была сведена в Тихий океан.
+# 03-24
+b|1834|William Morris|English designer of wallpapers and fabrics|Уильям Моррис|английский дизайнер обоев и тканей
+b|1874|Harry Houdini|magician who could escape from anything|Гарри Гудини|фокусник, умевший выбраться откуда угодно
+b|1930|Steve McQueen|American actor, star of The Great Escape|Стив Маккуин|американский актёр, звезда «Большого побега»
+e|1882|Robert Koch announced in Berlin that he had found the bacterium that causes tuberculosis.|Роберт Кох объявил в Берлине, что нашёл бактерию, вызывающую туберкулёз.
+e|1896|Alexander Popov demonstrated wireless signals in Saint Petersburg. By tradition the words sent were Heinrich Hertz.|Александр Попов показал в Петербурге беспроводную передачу. По преданию, он передал слова «Генрих Герц».
+# 03-25
+b|1881|Béla Bartók|Hungarian composer who collected folk songs|Бела Барток|венгерский композитор, собиратель народных песен
+b|1914|Norman Borlaug|scientist whose wheat fed hundreds of millions|Норман Борлоуг|учёный, чья пшеница накормила сотни миллионов людей
+b|1942|Aretha Franklin|American singer, the queen of soul|Арета Франклин|американская певица, королева соула
+b|1947|Elton John|English singer and pianist|Элтон Джон|английский певец и пианист
+e|1655|Christiaan Huygens discovered Titan, the largest moon of Saturn.|Христиан Гюйгенс открыл Титан — крупнейший спутник Сатурна.
+e|1807|A railway in Wales became the first to carry fare-paying passengers. The carriages were drawn by horses.|Железная дорога в Уэльсе первой повезла пассажиров за плату. Вагоны тянули лошади.
+e|1995|Ward Cunningham put the first wiki online. He took the name from a bus at Honolulu airport.|Уорд Каннингем открыл первую вики. Название он взял у автобуса в аэропорту Гонолулу.
+# 03-26
+b|1874|Robert Frost|American poet of The Road Not Taken|Роберт Фрост|американский поэт, автор «Другой дороги»
+b|1911|Tennessee Williams|American playwright of A Streetcar Named Desire|Теннесси Уильямс|американский драматург, автор «Трамвая „Желание“»
+b|1985|Keira Knightley|English actress, star of Pride and Prejudice|Кира Найтли|английская актриса, звезда «Гордости и предубеждения»
+e|1827|Ludwig van Beethoven died in Vienna during a thunderstorm. Many thousands came to his funeral.|В Вене во время грозы умер Людвиг ван Бетховен. На похороны пришли многие тысячи людей.
+e|1934|A driving test became part of the law in Britain. Until then anybody could simply drive off.|В Британии ввели экзамен по вождению. До этого любой мог просто сесть и поехать.
+# 03-27
+b|1845|Wilhelm Röntgen|physicist who discovered X-rays|Вильгельм Рентген|физик, открывший рентгеновские лучи
+b|1886|Ludwig Mies van der Rohe|architect who said that less is more|Людвиг Мис ван дер Роэ|архитектор, говоривший «меньше — значит больше»
+b|1963|Quentin Tarantino|American director of Pulp Fiction|Квентин Тарантино|американский режиссёр «Криминального чтива»
+e|1871|The first international rugby match was played in Edinburgh. Scotland beat England.|В Эдинбурге сыграли первый международный матч по регби. Шотландия победила Англию.
+e|1899|Guglielmo Marconi sent a wireless signal across the English Channel.|Гульельмо Маркони передал беспроводной сигнал через Ла-Манш.
+# 03-28
+b|1592|John Amos Comenius|Czech teacher who made the first picture textbook for children|Ян Амос Коменский|чешский педагог, создавший учебник с картинками для детей
+b|1868|Maxim Gorky|Russian writer, author of The Lower Depths|Максим Горький|писатель, автор пьесы «На дне»
+b|1936|Mario Vargas Llosa|Peruvian writer, winner of the Nobel Prize|Марио Варгас Льоса|перуанский писатель, нобелевский лауреат
+e|1802|Heinrich Olbers, a doctor who watched the sky at night, discovered the asteroid Pallas.|Генрих Ольберс, врач, по ночам наблюдавший небо, открыл астероид Палладу.
+e|1842|The Vienna Philharmonic gave its first concert.|Венский филармонический оркестр дал первый концерт.
+e|1910|Henri Fabre took off from water near Marseille in the first seaplane.|Анри Фабр взлетел с воды близ Марселя на первом гидросамолёте.
+# 03-29
+b|1902|William Walton|English composer|Уильям Уолтон|английский композитор
+b|1943|Vangelis|Greek composer of the music for Chariots of Fire and Blade Runner|Вангелис|греческий композитор, автор музыки к «Огненным колесницам» и «Бегущему по лезвию»
+e|1974|Mariner 10 became the first spacecraft to fly past Mercury.|«Маринер-10» первым из аппаратов пролетел мимо Меркурия.
+e|1974|Farmers digging a well near Xi'an in China came upon the terracotta army.|Крестьяне, рывшие колодец близ Сианя, наткнулись на терракотовую армию.
+# 03-30
+b|1746|Francisco Goya|Spanish painter and printmaker|Франсиско Гойя|испанский художник и гравёр
+b|1844|Paul Verlaine|French poet|Поль Верлен|французский поэт
+b|1853|Vincent van Gogh|Dutch painter of The Starry Night|Винсент Ван Гог|голландский художник, автор «Звёздной ночи»
+e|1842|Crawford Long in Georgia removed a tumour from a patient asleep under ether. He told the medical world only years later.|Кроуфорд Лонг в Джорджии удалил опухоль пациенту, усыплённому эфиром. Врачам он рассказал об этом лишь годы спустя.
+e|1858|Hymen Lipman patented a pencil with a rubber on the end.|Хаймен Липман запатентовал карандаш с ластиком на конце.
+e|2017|SpaceX launched an orbital rocket stage that had already flown and landed once.|SpaceX запустила ступень орбитальной ракеты, которая уже раз слетала и вернулась.
+# 03-31
+b|1596|René Descartes|philosopher who said: I think, therefore I am|Рене Декарт|философ, сказавший: «Мыслю, следовательно, существую»
+b|1732|Joseph Haydn|Austrian composer of more than 100 symphonies|Йозеф Гайдн|австрийский композитор, автор более 100 симфоний
+b|1890|Lawrence Bragg|physicist, Nobel laureate at 25|Лоренс Брэгг|физик, нобелевский лауреат в 25 лет
+e|1889|The Eiffel Tower was finished. Gustave Eiffel climbed the 1,710 steps and raised a flag at the top.|Достроили Эйфелеву башню. Гюстав Эйфель поднялся по 1710 ступеням и поднял наверху флаг.
+e|1901|Dvořák's opera Rusalka had its premiere in Prague.|В Праге прошла премьера оперы Дворжака «Русалка».

@@ -1,0 +1,700 @@
+# 1
+Clocks run faster on a mountain than at sea level
+General relativity says that time passes more slowly where gravity is stronger. A clock at sea level sits deeper in Earth's gravity than one on a summit, so it ticks very slightly slower.
+The difference is tiny but measurable. Modern atomic clocks can detect it over a height change of less than a metre, and GPS satellites must correct for it to give accurate positions.
+В горах часы идут быстрее, чем на уровне моря
+Согласно общей теории относительности, время течёт медленнее там, где сильнее гравитация. Часы на уровне моря находятся глубже в поле тяготения Земли, чем часы на вершине, поэтому идут чуть-чуть медленнее.
+Разница ничтожна, но её можно измерить. Современные атомные часы замечают её при перепаде высоты меньше метра, а спутники GPS обязаны её учитывать, чтобы точно определять координаты.
+# 2
+Glass is not a slow-moving liquid
+Old window panes are often thicker at the bottom, which led to a popular story that glass flows over centuries. In fact, glass at room temperature is a rigid solid whose atoms are arranged without a regular pattern.
+The uneven panes come from how they were made. Early methods produced sheets of varying thickness, and glaziers often set the heavier edge at the bottom. Calculations show that any flow would be far too small to see, even over billions of years.
+Стекло не является медленно текущей жидкостью
+Старые оконные стёкла часто толще внизу, и отсюда пошла история, будто стекло веками стекает. На самом деле при комнатной температуре это жёсткое твёрдое тело, просто его атомы расположены без строгого порядка.
+Неровность объясняется способом изготовления. Раньше листы получались разной толщины, и стекольщики часто ставили их тяжёлым краем вниз. Расчёты показывают, что даже за миллиарды лет стекло не потекло бы заметно для глаза.
+# 3
+Hot water can sometimes freeze faster than cold
+In 1963 Tanzanian schoolboy Erasto Mpemba noticed that his hot ice cream mixture froze before cooler ones. He later published the observation together with physicist Denis Osborne, and it is now called the Mpemba effect.
+It does not always happen, and careful experiments have given conflicting results. Evaporation, dissolved gases, convection and frost under the container have all been suggested as causes. There is still no single accepted explanation.
+Горячая вода иногда замерзает быстрее холодной
+В 1963 году школьник из Танзании Эрасто Мпемба заметил, что горячая смесь для мороженого застыла у него раньше, чем более холодные. Позже он опубликовал наблюдение вместе с физиком Деннисом Осборном, и теперь его называют эффектом Мпембы.
+Происходит это не всегда, а тщательные опыты давали противоречивые результаты. Среди причин называли испарение, растворённые газы, конвекцию и иней под сосудом. Единого общепринятого объяснения до сих пор нет.
+# 4
+Atoms are almost entirely empty space
+The nucleus holds more than 99.9 percent of an atom's mass but is tens of thousands of times smaller than the atom itself. If an atom were the size of a stadium, the nucleus would be like a pea in the middle.
+You still cannot walk through walls. Electrons are not tiny planets but spread-out clouds, and when two objects meet, electric repulsion and the rules of quantum physics keep their electrons from overlapping.
+Атомы почти целиком состоят из пустоты
+В ядре сосредоточено больше 99,9 процента массы атома, но оно в десятки тысяч раз меньше самого атома. Будь атом размером со стадион, ядро было бы горошиной в его центре.
+Пройти сквозь стену всё равно не получится. Электроны — не крошечные планеты, а размытые облака, и при встрече двух предметов электрическое отталкивание и законы квантовой физики не дают этим облакам наложиться друг на друга.
+# 5
+A hammer and a feather fall at the same speed without air
+On Earth a feather drifts down slowly only because of air resistance. Gravity itself accelerates all objects equally, whatever their mass. Galileo argued for this in the seventeenth century.
+Astronaut David Scott showed it on the Moon in 1971 during Apollo 15. He dropped a hammer and a falcon feather together in front of a television camera, and with no air around them both hit the ground at the same moment.
+Без воздуха молоток и перо падают одинаково быстро
+На Земле перо опускается медленно только из-за сопротивления воздуха. Сама гравитация ускоряет все предметы одинаково, какой бы ни была их масса. Это доказывал ещё Галилей в семнадцатом веке.
+В 1971 году астронавт «Аполлона-15» Дэвид Скотт показал это на Луне. Перед телекамерой он одновременно отпустил молоток и соколиное перо, и без воздуха они коснулись поверхности в один миг.
+# 6
+Sound travels more than four times faster in water than in air
+In air at room temperature sound moves at about 343 metres per second, in water at roughly 1,480, and in steel at more than 5,000. What matters is how strongly a material resists being squeezed compared with its density.
+Under water this makes it hard to tell where a noise comes from. We locate sounds partly by the tiny delay between our two ears, and in water that delay becomes too short for the brain to use well.
+В воде звук распространяется вчетверо быстрее, чем в воздухе
+В воздухе при комнатной температуре скорость звука около 343 метров в секунду, в воде примерно 1480, а в стали больше 5000. Важно, насколько сильно вещество сопротивляется сжатию по сравнению со своей плотностью.
+Поэтому под водой трудно понять, откуда идёт звук. Мы определяем направление отчасти по крошечной задержке между двумя ушами, а в воде она становится слишком короткой, чтобы мозг мог ею как следует воспользоваться.
+# 7
+Nothing can be colder than minus 273.15 °C
+Temperature reflects the energy of moving particles, and absolute zero is the point where that energy reaches its minimum. Even there particles do not stop completely, because quantum physics does not allow it.
+Absolute zero can be approached but never reached. Laboratories have cooled small clouds of atoms to less than a billionth of a degree above it. In nature, one of the coldest known places is the Boomerang Nebula, at about one degree.
+Ничто не может быть холоднее −273,15 °C
+Температура отражает энергию движения частиц, и при абсолютном нуле эта энергия минимальна. Полностью частицы не замирают даже там: этого не допускает квантовая физика.
+К абсолютному нулю можно приблизиться, но достичь его нельзя. В лабораториях небольшие облака атомов охлаждали до температуры, которая выше него меньше чем на миллиардную долю градуса. В природе одно из самых холодных известных мест — туманность Бумеранг, там примерно на градус теплее.
+# 8
+A rainbow is really a full circle
+Sunlight entering raindrops is bent, reflected from the back and bent again as it leaves. The drops that send colour to your eye all lie at an angle of about 42 degrees around the point opposite the Sun, which forms a circle.
+From the ground the horizon hides the lower part, so we see an arc. From an aeroplane or a high mountain the whole ring can sometimes be seen. Everyone sees their own rainbow, made by different drops.
+Радуга на самом деле — полный круг
+Солнечный свет, входя в каплю дождя, преломляется, отражается от задней стенки и снова преломляется на выходе. Капли, от которых цвет попадает в глаз, лежат под углом около 42 градусов вокруг точки напротив Солнца, а это окружность.
+С земли нижнюю часть закрывает горизонт, и мы видим дугу. С самолёта или высокой горы иногда видно всё кольцо. При этом у каждого человека своя радуга, её создают разные капли.
+# 9
+Friction is not the only reason ice is slippery
+Many textbooks say that a skater's weight melts the ice, but the pressure is far too small to do that on a cold day. The surface of ice is special in itself: its outermost molecules are loosely bound and move easily.
+Michael Faraday suggested in the nineteenth century that ice has a thin liquid-like film. Modern experiments support this, and heat from friction adds to the effect. Ice is most slippery at around minus 7 °C, and in severe frost it becomes much less so.
+Лёд скользкий не только из-за трения
+Во многих учебниках написано, что лёд плавится под весом конькобежца, но в мороз такого давления совершенно недостаточно. Особенна сама поверхность льда: крайние молекулы связаны слабо и легко перемещаются.
+Ещё в девятнадцатом веке Майкл Фарадей предположил, что лёд покрыт тонкой плёнкой, похожей на жидкость. Современные опыты это подтверждают, а тепло от трения усиливает эффект. Сильнее всего лёд скользит примерно при −7 °C, а в сильный мороз гораздо хуже.
+# 10
+Light can push objects
+Light has no mass, but it carries momentum, so it presses on everything it hits. On Earth the force is far too weak to feel. Sunlight pushes on a square metre with only a few millionths of a newton.
+In space that is enough to matter. The Japanese probe IKAROS, launched in 2010, used a thin sail to be pushed by sunlight, and engineers must take this pressure into account when planning long flights of ordinary spacecraft.
+Свет может толкать предметы
+У света нет массы, но есть импульс, поэтому он давит на всё, на что падает. На Земле эту силу не почувствовать: на квадратный метр солнечный свет давит всего с силой в несколько миллионных долей ньютона.
+В космосе этого уже достаточно. Японский зонд IKAROS, запущенный в 2010 году, двигался под давлением солнечного света с помощью тонкого паруса. Инженерам приходится учитывать это давление и при расчёте дальних полётов обычных аппаратов.
+# 11
+Newton saw seven colours partly because of music
+In 1666 he let sunlight fall through a glass prism in a dark room and spread it into a coloured band. A second prism put the colours together again to white.
+There are no borders between them. Newton at first named five and later added orange and indigo, so that there were as many as notes in the scale.
+Семь цветов Ньютон увидел отчасти из-за музыки
+В 1666 году он пропустил солнечный луч через стеклянную призму в тёмной комнате и получил цветную полосу. Вторая призма снова сложила цвета в белый.
+Границ между ними нет. Сначала Ньютон назвал пять, а потом добавил оранжевый и индиго, чтобы их стало столько же, сколько нот в гамме.
+# 12
+Nothing can travel faster than light in a vacuum
+The speed of light in empty space is exactly 299,792,458 metres per second. It is exact because since 1983 the metre itself has been defined by it.
+The more an object's speed approaches this limit, the more energy each further push requires. To bring anything that has mass right up to the speed of light would take an infinite amount.
+Ничто не может двигаться быстрее света в вакууме
+Скорость света в пустоте равна ровно 299 792 458 метрам в секунду. Число точное, потому что с 1983 года сам метр определяют через неё.
+Чем ближе скорость тела к этому пределу, тем больше энергии нужно на каждое следующее ускорение. Чтобы разогнать до скорости света хоть что-нибудь, имеющее массу, потребовалась бы бесконечная энергия.
+# 13
+In water, some particles do outrun light
+Light slows down to about three quarters of its top speed in water. A fast electron can move through water quicker than that, without ever breaking the universal limit set by light in a vacuum.
+When this happens, the water gives off a blue glow, a kind of optical version of a sonic boom. It is called Cherenkov radiation and can be seen in the pools of nuclear reactors.
+В воде некоторые частицы всё же обгоняют свет
+В воде свет замедляется примерно до трёх четвертей своей предельной скорости. Быстрый электрон может двигаться в ней быстрее, не нарушая главного запрета — на скорость света в вакууме.
+Тогда вода начинает светиться голубым: это своего рода световой аналог хлопка сверхзвукового самолёта. Явление называют излучением Черенкова, и его можно увидеть в бассейнах ядерных реакторов.
+# 14
+The crack of a whip is a small sonic boom
+As a whip is swung, a loop runs along it towards the thin end and gets faster and faster. By the time it reaches the tip, it moves quicker than sound.
+The sharp crack is the shock wave made as the sound barrier is broken. High-speed photography has been used to study this since the early twentieth century.
+Щелчок кнута — это маленький сверхзвуковой хлопок
+Когда кнутом взмахивают, петля бежит по нему к тонкому концу и всё время ускоряется. Добравшись до кончика, она движется уже быстрее звука.
+Резкий щелчок — это ударная волна, которая возникает при преодолении звукового барьера. С помощью скоростной съёмки это явление изучают с начала XX века.
+# 15
+You cannot see colour in very dim light
+The eye has two kinds of light-sensitive cells. Cones distinguish colours but need plenty of light, while rods work in near darkness but give only shades of grey.
+At dusk the eye gradually hands over from cones to rods. Rods respond poorly to red, so red flowers turn almost black in the evening while blue and green ones still look relatively bright.
+При очень слабом свете мы не различаем цвета
+В глазу два вида светочувствительных клеток. Колбочки различают цвета, но им нужно много света, а палочки работают почти в темноте, зато показывают лишь оттенки серого.
+В сумерках глаз постепенно переходит с колбочек на палочки. На красный свет палочки почти не реагируют, поэтому вечером красные цветы кажутся почти чёрными, а синие и зелёные ещё остаются сравнительно яркими.
+# 16
+The sky is blue because air scatters short waves best
+Sunlight contains all the colours of the rainbow. Molecules of air redirect short blue waves far more strongly than long red ones, so blue light reaches our eyes from every part of the sky.
+Violet is scattered even more, but the Sun gives off less of it and our eyes are less sensitive to it. In the evening light has to cross much more air, the blue is lost on the way, and the sunset looks red.
+Небо голубое, потому что воздух лучше всего рассеивает короткие волны
+В солнечном свете есть все цвета радуги. Молекулы воздуха отклоняют короткие синие волны гораздо сильнее, чем длинные красные, и голубой свет приходит к нам со всех сторон неба.
+Фиолетовый рассеивается ещё сильнее, но Солнце излучает его меньше, и глаз к нему менее чувствителен. Вечером свету приходится пройти сквозь толщу воздуха, синий теряется по дороге, и закат выглядит красным.
+# 17
+A magnet cut in half becomes two magnets
+Snapping a bar magnet does not separate its north pole from its south pole. Each piece instantly has both poles, and the same thing happens however many times you repeat it.
+Magnetism comes from the electrons inside atoms, each of which behaves like a tiny magnet with two poles. Physicists have searched for a particle with a single pole for decades, so far without success.
+Разрезанный пополам магнит превращается в два магнита
+Если сломать брусок магнита, северный полюс не отделится от южного. У каждого куска сразу окажутся оба полюса, и так будет, сколько ни ломай.
+Магнетизм создают электроны в атомах, а каждый из них похож на крошечный магнит с двумя полюсами. Частицу с одним-единственным полюсом физики ищут десятилетиями, но пока безуспешно.
+# 18
+Heating a magnet can destroy its magnetism
+In a magnet, countless atomic magnets point the same way. Heat makes atoms jiggle, and above a certain temperature the order breaks down completely.
+It is named the Curie temperature after Pierre Curie. For iron it is about 770 °C, so glowing hot iron no longer sticks to a magnet.
+Сильный нагрев лишает магнит его свойств
+В магните бесчисленные атомные магнитики смотрят в одну сторону. Нагрев заставляет атомы дрожать, и выше определённой температуры порядок полностью разрушается.
+Эту температуру называют точкой Кюри в честь Пьера Кюри. Для железа она составляет около 770 °C, поэтому раскалённое железо к магниту уже не притягивается.
+# 19
+The same amount of water can boil at very different temperatures
+Water boils when its vapour can push back the pressure of the air above it. On a mountain, where the air is thinner, that happens earlier: on top of Everest water would boil at about 70 °C.
+A pressure cooker does the opposite. By holding steam in, it raises the boiling point to around 120 °C, and food cooks much faster.
+Вода может закипать при очень разной температуре
+Вода кипит, когда её пар способен пересилить давление воздуха. В горах, где воздух разрежен, это происходит раньше: на вершине Эвереста вода закипела бы примерно при 70 °C.
+Скороварка действует наоборот. Удерживая пар, она поднимает температуру кипения примерно до 120 °C, и еда готовится намного быстрее.
+# 20
+Drops of water dance on a very hot pan
+On a moderately hot pan a drop sizzles and vanishes at once. On a much hotter one, above roughly 200 °C, it skates about and can survive for a minute or more.
+The bottom of the drop turns to steam instantly, and this cushion holds up the rest. The effect is named after Johann Leidenfrost, who described it in 1756.
+На очень горячей сковороде капли воды танцуют
+На просто горячей сковороде капля шипит и сразу исчезает. На гораздо более горячей, примерно выше 200 °C, она скользит по поверхности и может продержаться минуту и дольше.
+Низ капли мгновенно превращается в пар, и эта подушка удерживает остальную воду. Явление называют эффектом Лейденфроста по имени Иоганна Лейденфроста, описавшего его в 1756 году.
+# 21
+Metal feels colder than wood at the same temperature
+Things that have been in one room for a long time are all equally warm. Even so, a metal spoon seems much colder than a wooden one.
+Skin does not sense temperature itself so much as how fast it is losing heat. Metal carries warmth away from the hand quickly, while wood does it slowly.
+Металл кажется холоднее дерева при одинаковой температуре
+Все предметы, долго пролежавшие в одной комнате, нагреты одинаково. И всё же металлическая ложка кажется гораздо холоднее деревянной.
+Кожа чувствует не столько саму температуру, сколько то, как быстро она теряет тепло. Металл отводит тепло от руки быстро, а дерево — медленно.
+# 22
+Snow keeps things warm
+Fresh snow is mostly air, often 90 percent or more. Trapped air conducts heat poorly, so a layer of snow works like a down blanket.
+Under half a metre of it, the soil can stay close to 0 °C in a severe frost, which protects roots and small animals. An igloo works on the same principle: it can be tens of degrees warmer inside than out.
+Снег сохраняет тепло
+Свежий снег почти целиком состоит из воздуха, нередко на 90 процентов и больше. Запертый в нём воздух плохо проводит тепло, и слой снега работает как пуховое одеяло.
+Под полуметровым покровом почва даже в сильный мороз может оставаться около 0 °C, и это спасает корни и мелких зверьков. На том же основан иглу: внутри может быть на десятки градусов теплее, чем снаружи.
+# 23
+A figure skater speeds up by pulling in their arms
+When a spinning skater draws their arms close, they turn faster without pushing off again. The product of their spin and how widely their mass is spread must stay the same.
+This is conservation of angular momentum. The same law makes a collapsing star spin up, and it governs how a cat twists in the air to land on its feet.
+Фигурист вращается быстрее, прижимая руки к телу
+Когда вращающийся фигурист прижимает руки, он ускоряется, ни от чего не отталкиваясь. Чем ближе масса к оси вращения, тем быстрее должно быть вращение.
+Это закон сохранения момента импульса. Из-за него раскручивается сжимающаяся звезда, и он же помогает кошке извернуться в воздухе и приземлиться на лапы.
+# 24
+The lower end of a falling slinky waits in the air
+Hold the spring at the top so that it hangs stretched out, and let go. The top falls, while the bottom stays where it is until the rest arrives.
+The lower coils are held up by the tension above them. That it has gone reaches them only as a wave, which takes about a third of a second.
+Нижний конец падающей пружинки ждёт в воздухе
+Возьмите пружинку-слинки за верх, чтобы она повисла растянутой, и отпустите. Верх падает, а низ висит на месте, пока до него не дойдёт остальное.
+Нижние витки держит натяжение верхних. О том, что его больше нет, они узнают лишь с волной, а та бежит около трети секунды.
+# 25
+A spinning ball curves because it pushes air aside
+A football struck off-centre spins as it flies. The spin drags air round with it and turns the stream behind the ball to one side, and the ball is pushed the opposite way.
+This is the Magnus effect, named after the German physicist Gustav Magnus. It also shapes the flight of tennis, golf and table tennis balls.
+Кручёный мяч летит по дуге, потому что отклоняет воздух
+Футбольный мяч, по которому ударили не по центру, в полёте вращается. Вращение увлекает за собой воздух и отклоняет поток за мячом в сторону, а сам мяч толкает в противоположную.
+Это эффект Магнуса, названный в честь немецкого физика Генриха Густава Магнуса. От него зависит полёт мячей и в теннисе, гольфе и настольном теннисе.
+# 26
+Golf balls have dimples to fly farther
+A smooth golf ball would travel only about half as far as a dimpled one. Players noticed long ago that old, scuffed balls flew better than new ones.
+The dimples stir up a thin layer of air next to the ball, and this helps the flow cling to the surface for longer. The wake behind the ball becomes narrower and the drag smaller.
+Ямки на мяче для гольфа помогают ему лететь дальше
+Гладкий мяч для гольфа пролетел бы примерно вдвое меньше, чем мяч с ямками. Игроки давно заметили, что старые поцарапанные мячи летят лучше новых.
+Ямки завихряют тонкий слой воздуха у поверхности, и поток дольше прилегает к мячу. След за мячом становится уже, а сопротивление — меньше.
+# 27
+Two books with interleaved pages are almost impossible to pull apart
+Interleave the pages of two thick books one by one and try to separate them by the spines. Two people cannot do it, and in demonstrations such books have held the weight of a car.
+Friction between a single pair of pages is tiny. But pulling makes the pages press harder on each other, and with hundreds of layers the effect grows enormously.
+Две книги с переложенными страницами почти невозможно растащить
+Переложите страницы двух толстых книг одну через одну и попробуйте разнять их за корешки. Двоим это не под силу, а в показательных опытах такие книги удерживали вес автомобиля.
+Трение между двумя страницами ничтожно. Но когда книги тянут, страницы сильнее прижимаются друг к другу, и при сотнях слоёв эффект вырастает многократно.
+# 28
+Cornflour and water can be liquid and solid at once
+Stir it slowly and the mixture flows like cream. Strike it and it hardens instantly, so people can even run across a pool filled with it.
+Under sudden force the starch grains jam against each other before the water can get them out of the way. Ketchup behaves in the opposite way: shaking makes it runnier.
+Смесь крахмала с водой бывает и жидкой, и твёрдой
+Если мешать её медленно, она течёт, как сливки. Если ударить — мгновенно твердеет, поэтому по бассейну с такой смесью можно даже пробежать.
+При резком ударе зёрна крахмала застревают, упираясь друг в друга: вода не успевает вытечь из промежутков. Кетчуп ведёт себя наоборот: если его встряхнуть, он становится жиже.
+# 29
+A pitch dripping experiment has been running since 1927
+Pitch, a black tar-like substance, looks solid and shatters under a hammer. In 1927 Thomas Parnell in Brisbane poured some into a funnel to show his students that it actually flows.
+A drop falls roughly once in a decade, and only nine had fallen by 2014. For many years nobody managed to witness the moment itself.
+Опыт с капающей смолой идёт с 1927 года
+Битумная смола кажется твёрдой и разлетается под ударом молотка. В 1927 году Томас Парнелл в Брисбене поместил её в воронку, чтобы показать студентам, что на самом деле она течёт.
+Капля падает примерно раз в десять лет, и к 2014 году их набралось всего девять. Долгие годы никому не удавалось увидеть сам момент падения.
+# 30
+A spin shows whether an egg is boiled
+A hard-boiled one turns fast and evenly. A raw one wobbles and soon slows down, because the liquid inside does not turn with the shell at once.
+Stop both briefly with a finger and let go. The boiled egg remains lying still, while the raw one starts to turn again: its inside had never stopped.
+Варёное яйцо можно узнать, если его раскрутить
+Сваренное вкрутую крутится быстро и ровно. Сырое качается и быстро останавливается: жидкость внутри не сразу следует за скорлупой.
+Остановите оба на миг пальцем и отпустите. Варёное останется лежать, а сырое снова начнёт вращаться: внутри оно и не останавливалось.
+# 31
+Two teams of horses could not pull apart two empty half-spheres
+In the 1650s Otto von Guericke, mayor of Magdeburg, joined two copper bowls and pumped the air out from between them. Teams of horses pulled from both sides and could not separate them.
+Nothing was holding the bowls together except the atmosphere pressing from outside. As soon as air was let back in, they came apart by hand.
+Две упряжки лошадей не смогли разнять две пустые полусферы
+В 1650-х годах бургомистр Магдебурга Отто фон Герике соединил две медные чаши и откачал воздух между ними. Лошади тянули с двух сторон и не могли их разъединить.
+Чаши удерживала вместе только атмосфера, давившая снаружи. Стоило впустить воздух, и они легко разнимались руками.
+# 32
+No pump can suck water up higher than about ten metres
+A suction pump does not pull water. It lowers the pressure in the pipe, and the atmosphere pushes the water up from below.
+Atmospheric pressure can support a column of water only about 10.3 metres high. This limit puzzled well builders in the seventeenth century and led to the invention of the barometer.
+Никакой насос не засосёт воду выше примерно десяти метров
+Всасывающий насос не тянет воду. Он понижает давление в трубе, а наверх воду выталкивает атмосфера.
+Но атмосферное давление способно удержать столб воды высотой лишь около 10,3 метра. В XVII веке этот предел озадачил строителей колодцев и привёл к изобретению барометра.
+# 33
+A bicycle can stay upright without a rider
+Give a riderless bicycle a push, and at the right speed it will roll along on its own, correcting itself when it starts to lean. It steers into the fall and brings its wheels back underneath.
+It was long explained by the spinning wheels and the angle of the fork. In 2011 researchers built a bike in which both effects were cancelled, and it still balanced, so the full explanation is more subtle.
+Велосипед может ехать ровно и без седока
+Толкните велосипед без седока, и на подходящей скорости он покатится сам, выправляясь при каждом наклоне. Он поворачивает руль в сторону падения и подводит колёса обратно под себя.
+Долгое время это объясняли вращением колёс и наклоном вилки. В 2011 году исследователи построили велосипед, в котором оба эффекта были скомпенсированы, а он всё равно держал равновесие. Значит, полное объяснение тоньше.
+# 34
+Sound cannot exist where there is nothing to vibrate
+Sound is a wave of squeezing and stretching that passes from one particle to the next. Take away the air, and there is nothing to hand the wave on.
+A classic demonstration puts a ringing bell in a glass jar and pumps the air out. The hammer can still be seen striking, but the sound fades until it is almost gone.
+Звука нет там, где нечему колебаться
+Звук — это волна сжатий и разрежений, которая передаётся от частицы к частице. Уберите воздух, и передавать её станет некому.
+В классическом опыте звенящий звонок помещают в стеклянный колпак и откачивают воздух. Видно, что молоточек по-прежнему бьёт, но звук слабеет, пока почти не исчезнет.
+# 35
+A voice can break a wine glass
+Every glass has a tone of its own, which one hears when tapping it. If a singer hits exactly this note loudly enough, the rim swings more and more until it cracks.
+In 2005 the singer Jaime Vendera did it on television without a microphone. Thin crystal with tiny scratches breaks most easily.
+Голосом можно разбить бокал
+У каждого бокала есть свой тон, его слышно, если по стеклу щёлкнуть. Если певец громко возьмёт точно эту ноту, край раскачивается всё сильнее, пока не треснет.
+В 2005 году певец Джейми Вендера сделал это на телевидении без микрофона. Легче всего бьётся тонкий хрусталь с мелкими царапинками.
+# 36
+A siren changes pitch as it drives past
+While an ambulance approaches, each sound wave starts a little closer to you than the one before, so the waves bunch up and the tone is higher. Once it has passed, they stretch out and the tone drops.
+Christian Doppler described the effect in 1842. In 1845 it was tested in the Netherlands with musicians playing trumpets on a moving train.
+Проезжая мимо, сирена меняет высоту звука
+Пока скорая приближается, каждая следующая звуковая волна стартует чуть ближе к вам, волны сгущаются, и звук становится выше. Когда машина проехала, волны растягиваются, и тон падает.
+Этот эффект описал в 1842 году Кристиан Доплер. В 1845-м его проверили в Нидерландах: музыканты играли на трубах в движущемся поезде.
+# 37
+Noise can be cancelled by more noise
+Sound is a wave, so if a second wave has its peaks exactly where the first has its dips, the two cancel each other. The result is quiet, although two sounds are being played.
+Noise-cancelling headphones do this many thousands of times a second. They work best on steady low sounds, such as the hum of an aircraft, and less well on sudden ones.
+Шум можно погасить другим шумом
+Звук — это волна, и если гребни второй волны точно приходятся на впадины первой, они гасят друг друга. Получается тишина, хотя звучат сразу два звука.
+Наушники с шумоподавлением делают это тысячи раз в секунду. Лучше всего они справляются с ровными низкими звуками, вроде гула самолёта, а с резкими — хуже.
+# 38
+The quietest rooms on Earth are uncomfortable to sit in
+Anechoic chambers are lined with foam or fibreglass wedges that swallow almost every reflection. A few laboratories have measured levels below zero decibels, quieter than what a typical ear can detect.
+Visitors begin to notice their own heartbeat, breathing and swallowing. Many also feel unsteady, because we normally use faint echoes to sense the space around us.
+В самых тихих комнатах на Земле находиться неуютно
+Стены безэховых камер покрыты клиньями из поролона или стекловолокна, которые поглощают почти все отражения. В нескольких лабораториях измерили уровень ниже нуля децибел: тише, чем способно уловить обычное ухо.
+Посетители начинают слышать собственное сердце, дыхание и глотание. Многие ещё и теряют уверенность в равновесии: обычно пространство вокруг мы ощущаем в том числе по слабому эху.
+# 39
+Two slits showed that light behaves like a wave
+In the early 1800s Thomas Young let light pass through two narrow openings. Instead of two bright lines, a whole row of light and dark stripes appeared on the screen.
+Stripes like these form when waves overlap, reinforcing each other in some places and cancelling in others. The experiment convinced many scientists that light behaves as a wave.
+Две щели доказали, что свет ведёт себя как волна
+В начале XIX века Томас Юнг пропустил свет через два узких отверстия. Вместо двух ярких линий на экране появился целый ряд светлых и тёмных полос.
+Такие полосы возникают, когда волны накладываются, в одних местах усиливая друг друга, а в других гася. Опыт убедил многих учёных, что свет ведёт себя как волна.
+# 40
+Single electrons can interfere with themselves
+Fire electrons one by one at a barrier with two slits, and each leaves a single dot on the screen. After thousands of dots, a pattern of stripes appears, as though every electron had been a wave passing through both openings.
+If a detector records which slit each one took, the stripes vanish. This experiment is at the heart of quantum mechanics, and physicists still discuss how to interpret it.
+Одиночный электрон может интерферировать сам с собой
+Если выпускать электроны по одному в преграду с двумя щелями, каждый оставит на экране одну точку. Но после тысяч точек проступят полосы, как будто каждый электрон был волной и прошёл сразу через обе щели.
+Если же датчик отмечает, через какую щель прошёл электрон, полосы пропадают. Этот опыт лежит в самом сердце квантовой механики, и о его толковании физики спорят до сих пор.
+# 41
+Schrödinger's cat was meant to show that something was wrong
+In 1935 Erwin Schrödinger imagined a cat in a sealed box with a device that might or might not release poison, depending on a single atom. Taken literally, quantum theory seemed to say the cat was both alive and dead until someone looked.
+He called the case quite ridiculous. The point was to show how strange it is to apply the rules of atoms to everyday things, and no real cat was involved.
+Кот Шрёдингера должен был показать, что в теории что-то не так
+В 1935 году Эрвин Шрёдингер придумал кота в закрытом ящике с устройством, которое может выпустить яд, а может и не выпустить, в зависимости от одного-единственного атома. Если понимать квантовую теорию буквально, кот был бы и жив, и мёртв, пока никто не заглянул.
+Сам Шрёдингер называл этот случай довольно нелепым. Он хотел показать, как странно переносить законы атомов на обычные предметы, и никакого настоящего кота не было.
+# 42
+Your phone's chips depend on particles passing through walls
+In quantum physics a particle that lacks the energy to climb over a barrier can sometimes turn up on the other side anyway. This is called tunnelling.
+Flash memory in phones and memory cards uses it to store data, moving electrons through a thin insulating layer. Tunnelling also helps atomic nuclei to fuse in the Sun, which would otherwise be too cool for it.
+Память телефона работает благодаря частицам, проходящим сквозь стены
+В квантовой физике частица, которой не хватает энергии перебраться через барьер, иногда всё равно оказывается по другую сторону. Это называют туннелированием.
+Флеш-память в телефонах и картах использует его для записи данных: электроны проходят сквозь тонкий слой изолятора. Туннелирование помогает и ядрам атомов сливаться в недрах Солнца, которое иначе было бы для этого слишком холодным.
+# 43
+Navigation satellites have to correct for Einstein
+Clocks on navigation satellites tick differently from ours. Because they move fast, they lose about 7 microseconds a day, and because gravity is weaker up there, they gain about 45.
+The difference, around 38 microseconds a day, is built into the system. Without the correction, errors in position would grow by roughly ten kilometres every day.
+Навигационным спутникам приходится учитывать теорию Эйнштейна
+Часы на навигационных спутниках идут не так, как наши. Из-за большой скорости они отстают примерно на 7 микросекунд в сутки, а из-за более слабого притяжения уходят вперёд примерно на 45.
+Разница, около 38 микросекунд в сутки, заложена в систему заранее. Без этой поправки ошибка в координатах росла бы примерно на десять километров каждый день.
+# 44
+An eclipse made Einstein famous
+Einstein's general theory of relativity predicted that the Sun's gravity should bend the light of stars passing close by. This can be seen only during a total eclipse, when the stars near the Sun become visible.
+In May 1919 British expeditions photographed the sky from Brazil and from the island of Príncipe. The shift matched his prediction, and newspapers around the world made him a celebrity.
+Эйнштейна прославило затмение
+Общая теория относительности Эйнштейна предсказывала, что притяжение Солнца должно искривлять свет проходящих рядом звёзд. Заметить это можно только при полном затмении, когда звёзды возле Солнца становятся видны.
+В мае 1919 года британские экспедиции сфотографировали небо в Бразилии и на острове Принсипи. Сдвиг совпал с предсказанием, и газеты всего мира сделали учёного знаменитостью.
+# 45
+Einstein did not receive the Nobel Prize for relativity
+The prize for 1921 was awarded to him for his services to theoretical physics and especially for explaining the photoelectric effect. Relativity still seemed too controversial to the committee.
+The photoelectric effect is the way light knocks electrons out of metal. Einstein showed that light arrives in separate portions of energy, an idea that became one of the foundations of quantum physics.
+Нобелевскую премию Эйнштейн получил не за теорию относительности
+Премию за 1921 год ему присудили за заслуги перед теоретической физикой и особенно за объяснение фотоэффекта. Теория относительности всё ещё казалась комитету слишком спорной.
+Фотоэффект — это выбивание электронов из металла светом. Эйнштейн показал, что свет приходит отдельными порциями энергии, и эта мысль стала одной из основ квантовой физики.
+# 46
+Gravitational waves stretch space by less than the width of a proton
+In September 2015 the two LIGO detectors in the United States felt a ripple in space itself. It came from two black holes that merged more than a billion light years away.
+The four-kilometre arms of the detectors changed length by about a thousandth of the width of a proton. Einstein had predicted such waves in 1916 but doubted that they could ever be measured.
+Гравитационные волны растягивают пространство меньше чем на размер протона
+В сентябре 2015 года два детектора LIGO в США уловили рябь самого пространства. Она пришла от двух чёрных дыр, слившихся на расстоянии более миллиарда световых лет.
+Четырёхкилометровые плечи детекторов изменили длину примерно на тысячную долю размера протона. Эйнштейн предсказал такие волны в 1916 году, но сомневался, что их удастся измерить.
+# 47
+Marie Curie is the only person with Nobel Prizes in two sciences
+In 1903 she shared the physics prize with Pierre Curie and Henri Becquerel for work on radioactivity. In 1911 she received the chemistry prize for discovering the elements polonium and radium.
+Her notebooks are still radioactive. They are kept in lead-lined boxes at the National Library of France, and visitors must take precautions to look at them.
+Мария Кюри — единственная, у кого есть Нобелевские премии по двум наукам
+В 1903 году она разделила премию по физике с Пьером Кюри и Анри Беккерелем за исследования радиоактивности. В 1911-м получила премию по химии за открытие полония и радия.
+Её тетради радиоактивны до сих пор. Они хранятся в освинцованных ящиках в Национальной библиотеке Франции, и посмотреть их можно только с мерами предосторожности.
+# 48
+X-rays were discovered by accident
+In November 1895 Wilhelm Röntgen noticed a screen glowing across his laboratory while he was working with a covered electric tube. Some invisible rays were passing through the cardboard.
+He called them X, as mathematicians call an unknown quantity. One of the first images showed the bones of his wife's hand with her ring, and in 1901 he received the first Nobel Prize in Physics.
+Рентгеновские лучи открыли случайно
+В ноябре 1895 года Вильгельм Рентген, работая с закрытой картоном электрической трубкой, заметил, что экран в другом конце лаборатории светится. Какие-то невидимые лучи проходили сквозь картон.
+Он назвал их X-лучами, как математики обозначают неизвестное. На одном из первых снимков были кости руки его жены с кольцом, а в 1901 году Рентген получил первую Нобелевскую премию по физике.
+# 49
+Sticky tape can produce X-rays
+When adhesive tape is peeled quickly, electric charges separate and tiny sparks jump. In ordinary air this gives a faint glow that can be seen in the dark.
+In 2008 researchers in Los Angeles unrolled tape in a vacuum and recorded X-rays strong enough to take a picture of a finger bone. In normal air this does not happen, so tape at home is harmless.
+Обычный скотч способен испускать рентгеновские лучи
+Если быстро отрывать клейкую ленту, электрические заряды разделяются и проскакивают крошечные искры. В обычном воздухе это даёт слабое свечение, заметное в темноте.
+В 2008 году исследователи в Лос-Анджелесе разматывали скотч в вакууме и зафиксировали рентгеновское излучение, которого хватило на снимок кости пальца. В обычном воздухе этого не происходит, так что дома скотч безвреден.
+# 50
+Superconductors carry current with no resistance at all
+In 1911 Heike Kamerlingh Onnes cooled mercury to about minus 269 °C, and its electrical resistance suddenly disappeared. A current started in a superconducting ring can keep flowing for years without a battery.
+The strong magnets in MRI scanners rely on this and are cooled with liquid helium. Materials that would superconduct at room temperature and normal pressure are still being sought.
+Сверхпроводники проводят ток совсем без сопротивления
+В 1911 году Хейке Камерлинг-Оннес охладил ртуть примерно до минус 269 °C, и её электрическое сопротивление внезапно исчезло. Ток, запущенный в сверхпроводящем кольце, может течь годами без батареи.
+На этом основаны мощные магниты томографов, которые охлаждают жидким гелием. Материалы, сверхпроводящие при комнатной температуре и обычном давлении, всё ещё ищут.
+# 51
+Very cold helium can climb out of its cup
+Below about minus 271 °C liquid helium becomes a superfluid and flows without any friction. It creeps as a thin film up the walls of a container, over the edge, and drips off the bottom.
+It can also slip through pores too small for ordinary liquids. Pyotr Kapitsa received a Nobel Prize in 1978 for research into low temperatures, including this discovery.
+Очень холодный гелий сам выбирается из стакана
+Ниже примерно минус 271 °C жидкий гелий становится сверхтекучим и течёт без всякого трения. Тонкой плёнкой он ползёт вверх по стенкам сосуда, переваливает через край и капает со дна.
+Он просачивается и сквозь поры, слишком узкие для обычных жидкостей. За исследования низких температур, включая это открытие, Пётр Капица получил в 1978 году Нобелевскую премию.
+# 52
+Frogs have been made to float in a magnetic field
+Water and living tissue are very weakly pushed away by magnets. In 1997 a team including Andre Geim used an extremely strong magnet to hold a small frog in mid-air, and it came to no harm.
+The work won a humorous Ig Nobel Prize in 2000. Ten years later Geim shared the real Nobel Prize for research on graphene, and he remains the only person to hold both.
+Лягушку заставили парить в магнитном поле
+Вода и живые ткани очень слабо отталкиваются от магнита. В 1997 году группа, в которую входил Андрей Гейм, с помощью чрезвычайно сильного магнита подвесила в воздухе маленькую лягушку, и та не пострадала.
+В 2000 году за эту работу дали шуточную Шнобелевскую премию. Через десять лет Гейм разделил уже настоящую Нобелевскую за исследования графена и до сих пор остаётся единственным обладателем обеих.
+# 53
+Graphene was isolated with ordinary sticky tape
+Graphite is made of stacked sheets of carbon, each a single atom thick. In 2004 Andre Geim and Konstantin Novoselov in Manchester used sticky tape to split flakes of it again and again until only one layer was left.
+That layer is graphene. It is stronger than steel of the same thickness, conducts electricity superbly and is nearly transparent.
+Графен получили с помощью обычного скотча
+Графит сложен из листов углерода толщиной в один атом. В 2004 году Андрей Гейм и Константин Новосёлов в Манчестере скотчем расщепляли его чешуйки снова и снова, пока не остался один слой.
+Этот слой и есть графен. Он прочнее стали той же толщины, прекрасно проводит электричество и почти прозрачен.
+# 54
+Small pushes can build a big swing if the timing is right
+A swing rises high from small pushes if each comes at the right moment. Every object has a natural rhythm like this, and matching it is called resonance.
+The same effect lets a singer shatter a thin glass by holding the exact note at which it rings, if the sound is loud enough. Engineers design bridges and buildings so that wind and footsteps do not find their rhythm.
+Слабые толчки раскачивают качели, если попадать в ритм
+Качели взлетают высоко даже от лёгких толчков, если каждый приходится вовремя. Собственный ритм есть у любого предмета, а совпадение с ним называют резонансом.
+Поэтому певец может разбить тонкий бокал, удерживая ту самую ноту, на которой он звенит, если звук достаточно громкий. Инженеры же рассчитывают мосты и здания так, чтобы ветер и шаги не попали в их ритм.
+# 55
+London's Millennium Bridge had to close two days after opening
+When crowds crossed the new footbridge in June 2000, it began to sway from side to side. People adjusted their steps to the movement, and in doing so they pushed it even harder.
+Nobody was marching on purpose; the walkers fell into step because of the swaying. Engineers installed dampers, and the bridge reopened in 2002 without the wobble.
+Лондонский мост Миллениум закрыли через два дня после открытия
+Когда в июне 2000 года по новому пешеходному мосту пошли толпы, он начал раскачиваться из стороны в сторону. Люди подстраивали шаг под движение и тем самым раскачивали его ещё сильнее.
+Никто не шагал в ногу нарочно: ритм задавало само качание. Инженеры установили гасители колебаний, и в 2002 году мост открыли снова, уже неподвижный.
+# 56
+Pendulum clocks hung together end up in step
+In 1665 Christiaan Huygens was ill in bed and noticed that two pendulum clocks on the same support always swung in opposite directions. When he disturbed them, they returned to that pattern within about half an hour.
+Tiny movements of the shared beam linked them. Similar synchronisation is found in flashing fireflies, heart cells and power grids.
+Часы с маятником, висящие рядом, подстраиваются друг под друга
+В 1665 году Христиан Гюйгенс, лёжа больным в постели, заметил, что два маятника на общей опоре всегда качаются навстречу друг другу. Если их сбить, примерно через полчаса они возвращались к тому же рисунку.
+Связывали их крошечные движения общей балки. Похожая синхронизация встречается у мерцающих светлячков, клеток сердца и в электросетях.
+# 57
+A mirror does not swap left and right
+Raise your right hand, and the hand on the right side of the mirror goes up too. Up stays up, right stays right. What a mirror reverses is front and back.
+It seems to swap the sides because we picture the reflection as a person who has walked round and turned to face us. Text looks reversed for the same reason: we turned the page over to show it.
+Зеркало не меняет местами право и лево
+Поднимите правую руку, и в зеркале поднимется рука с той же, правой стороны. Верх остаётся верхом, право — правом. На самом деле зеркало меняет местами перёд и зад.
+Кажется, будто стороны переставлены, потому что мы представляем отражение человеком, который обошёл зеркало и повернулся к нам лицом. С текстом то же самое: чтобы показать его зеркалу, мы сами развернули страницу.
+# 58
+A mirage is a real image of the sky
+On a hot day a road ahead can look wet. Air just above the asphalt is hotter and thinner than the air higher up, and light from the sky bends as it passes through it, curving up into our eyes.
+The brain assumes light travels in straight lines, so it places a patch of sky on the ground, where it looks like water. A mirage is not imagined, and it can be photographed.
+Мираж — это настоящее изображение неба
+В жаркий день дорога впереди кажется мокрой. Воздух у самого асфальта горячее и разреженнее, чем выше, и свет неба, проходя через него, изгибается вверх, к нашим глазам.
+Мозг считает, что свет идёт по прямой, поэтому помещает кусочек неба на землю, и он выглядит как вода. Мираж не чудится: его можно сфотографировать.
+# 59
+A glass of water shows that light changes direction
+A straw in a glass looks broken at the surface. Light travels more slowly in water than in air, and when it crosses the boundary at an angle, it bends.
+The same bending makes a pool look shallower than it really is. Lenses in glasses, cameras and our own eyes all depend on it.
+Соломинка в стакане показывает, что свет меняет направление
+Соломинка в стакане воды кажется сломанной у поверхности. В воде свет движется медленнее, чем в воздухе, и, пересекая границу под углом, преломляется.
+По той же причине бассейн кажется мельче, чем есть на самом деле. На преломлении основана работа линз в очках, фотоаппаратах и в наших собственных глазах.
+# 60
+Glass fibres carry the internet as flashes of light
+Light entering a thin glass fibre at a shallow angle keeps bouncing off its inner surface and cannot escape. It can follow the bends of a cable for many kilometres.
+Most traffic between continents runs through such cables on the ocean floor, not through satellites. Charles Kao, who showed in the 1960s that very pure glass would make this possible, received a Nobel Prize in 2009.
+Интернет передаётся вспышками света по стеклянным волокнам
+Свет, вошедший в тонкое стеклянное волокно под малым углом, раз за разом отражается от его стенок и не может выйти наружу. Так он проходит по изгибам кабеля много километров.
+Большая часть данных между континентами идёт по таким кабелям на дне океана, а не через спутники. Чарльз Као, который в 1960-х показал, что для этого нужно очень чистое стекло, получил в 2009 году Нобелевскую премию.
+# 61
+Laser light is unusual because its waves march in step
+An ordinary lamp sends out light of many colours in all directions. In a laser, light passing through a material makes excited atoms release identical light, so all the waves have one colour and move together.
+Einstein described the principle in 1917, and Theodore Maiman built the first working laser in 1960. It was jokingly called a solution looking for a problem; now lasers read discs, cut steel and correct eyesight.
+Свет лазера необычен тем, что его волны идут в ногу
+Обычная лампа посылает свет разных цветов во все стороны. В лазере свет, проходя через вещество, заставляет возбуждённые атомы испускать точно такой же свет, и все волны одного цвета движутся согласованно.
+Сам принцип описал в 1917 году Эйнштейн, а первый работающий лазер построил в 1960-м Теодор Мейман. В шутку его называли решением, которое ищет задачу, а теперь лазеры читают диски, режут сталь и исправляют зрение.
+# 62
+Soap bubbles have colour without any dye
+The wall of a soap bubble is thinner than a thousandth of a millimetre. Light reflects from both its outer and inner surfaces, and the two reflections strengthen some colours and weaken others.
+The colour depends on the thickness, so it shifts as the liquid drains downwards. Just before a bubble bursts, its top can become so thin that it looks black.
+Мыльные пузыри цветные, хотя в них нет краски
+Стенка мыльного пузыря тоньше тысячной доли миллиметра. Свет отражается и от внешней, и от внутренней её поверхности, и два отражения одни цвета усиливают, а другие ослабляют.
+Цвет зависит от толщины, поэтому меняется по мере того, как жидкость стекает вниз. Перед тем как лопнуть, верхушка пузыря может стать такой тонкой, что выглядит чёрной.
+# 63
+A bubble is round because that shape needs the least surface
+Surface tension pulls a soap film tight, as if it were a stretched skin. For a given amount of air, the shape with the smallest possible surface is a sphere.
+When bubbles crowd together, they share flat or gently curved walls that always meet in threes at angles of 120 degrees. Architects have used soap films to find light and efficient forms for roofs.
+Пузырь круглый, потому что у шара самая маленькая поверхность
+Поверхностное натяжение стягивает мыльную плёнку, словно растянутую кожицу. При заданном количестве воздуха наименьшая поверхность получается у шара.
+Прижимаясь друг к другу, пузыри образуют общие стенки, которые всегда сходятся по три под углом 120 градусов. С помощью мыльных плёнок архитекторы искали лёгкие и экономные формы крыш.
+# 64
+A toy bird drinks for days without a battery
+Its wet felt head cools as the water evaporates. The vapour inside shrinks, and the liquid climbs from the belly into the neck until the bird tips over.
+In the water the pressure evens out, the liquid runs back and it sits up again. It is not a perpetual motion machine: it lives on the warmth and dryness of the air.
+Игрушечная птичка пьёт целыми днями без батарейки
+Её мокрая войлочная голова остывает, пока испаряется вода. Пар внутри сжимается, жидкость поднимается из брюшка по шее, и птичка клюёт.
+У воды давление выравнивается, жидкость стекает, и птичка выпрямляется. Это не вечный двигатель: она живёт за счёт тепла и сухости воздуха.
+# 65
+A steel ship floats because most of it is air
+A lump of steel sinks at once, but a hull made of the same steel encloses a huge volume. The ship sinks into the water only until the water it pushes aside weighs as much as the ship itself.
+This is the principle of Archimedes, more than 2,200 years old. In salty, denser water the same ship rides slightly higher than in a river.
+Стальной корабль не тонет, потому что почти весь состоит из воздуха
+Кусок стали сразу идёт ко дну, но корпус из той же стали охватывает огромный объём. Корабль погружается лишь до тех пор, пока вытесненная вода не станет весить столько же, сколько он сам.
+Это закон Архимеда, которому больше 2200 лет. В солёной, более плотной воде то же судно сидит чуть выше, чем в реке.
+# 66
+Melting sea ice barely raises the level of the sea
+Floating ice already pushes aside as much water as it will become when it melts. Let an ice cube melt in a full glass, and the glass will not overflow.
+Ice lying on land is another matter. When glaciers and the ice sheets of Greenland and Antarctica melt, new water flows into the ocean and its level rises.
+Тающий морской лёд почти не поднимает уровень океана
+Плавающий лёд уже вытесняет столько воды, сколько получится из него после таяния. Дайте кубику льда растаять в полном стакане, и вода не перельётся через край.
+Другое дело — лёд на суше. Когда тают ледники и ледяные щиты Гренландии и Антарктиды, в океан поступает новая вода, и его уровень растёт.
+# 67
+The Archimedes bath story was written down 200 years later
+Everyone knows the tale of Archimedes leaping from the bath with a cry of Eureka and running through the streets. It comes from the Roman architect Vitruvius, who lived about two centuries after him.
+Archimedes' own works do not mention it. Even Galileo doubted the method in the story, because the difference in water level for a crown would have been hard to measure.
+Историю об Архимеде в ванне записали спустя 200 лет
+Все знают, как Архимед с криком «Эврика!» выскочил из ванны и побежал по улицам. Рассказал об этом римский архитектор Витрувий, живший примерно на два века позже.
+В сочинениях самого Архимеда ничего подобного нет. В описанном способе сомневался ещё Галилей: разницу в уровне воды для короны было бы трудно измерить.
+# 68
+The apple probably did not hit Newton on the head
+Newton himself told friends in old age that watching an apple fall had set him thinking about gravity. William Stukeley wrote the story down after a talk with him in 1726.
+There is no mention of a blow to the head; that was added by later storytellers. An apple tree at his family home, Woolsthorpe Manor, is said to be the very one and still bears fruit.
+Яблоко, скорее всего, не падало Ньютону на голову
+О том, что падающее яблоко навело его на мысли о тяготении, Ньютон в старости сам рассказывал друзьям. Уильям Стьюкли записал эту историю после беседы с ним в 1726 году.
+Об ударе по голове там ни слова: это добавили позднейшие рассказчики. А яблоня в родовом поместье Ньютона, Вулсторпе, которую считают той самой, плодоносит до сих пор.
+# 69
+Galileo may never have dropped balls from the Leaning Tower
+The famous experiment is described only by his pupil Vincenzo Viviani, many years later. Many historians think Galileo described it as a thought experiment, or that it was less of a show than legend suggests.
+What he certainly did was roll balls down sloping boards. That slowed the motion enough to time it with a water clock and find the law by which falling bodies speed up.
+Галилей, возможно, и не бросал шары с Пизанской башни
+О знаменитом опыте много лет спустя рассказал только его ученик Винченцо Вивиани. Многие историки полагают, что для Галилея это был мысленный эксперимент или что всё прошло куда скромнее, чем в легенде.
+Зато он точно катал шары по наклонным доскам. Так движение замедлялось настолько, что его можно было измерить водяными часами и найти закон, по которому ускоряются падающие тела.
+# 70
+You weigh slightly less at the equator
+Earth's spin throws things outwards a little, and this effect is greatest at the equator. The planet also bulges there, so the surface is farther from its centre.
+Together, these make weight at the equator about half a percent smaller than at the poles. A person who weighs 70 kilograms would see a difference of some 350 grams on a spring scale.
+На экваторе вы весите чуть меньше
+Вращение Земли слегка отбрасывает предметы наружу, и на экваторе это сильнее всего. К тому же планета там немного вздута, и поверхность дальше от её центра.
+В сумме вес на экваторе примерно на полпроцента меньше, чем на полюсах. Для человека весом 70 килограммов разница на пружинных весах составила бы граммов 350.
+# 71
+A pendulum can prove that Earth is turning
+In 1851 Léon Foucault hung a 28-kilogram ball from the dome of the Panthéon in Paris on a wire 67 metres long. Hour by hour, the direction of its swing slowly turned.
+The pendulum kept swinging in the same way while the floor rotated beneath it. For the first time people could see Earth's rotation indoors, without looking at the sky.
+Маятник может доказать, что Земля вращается
+В 1851 году Леон Фуко подвесил под куполом парижского Пантеона 28-килограммовый шар на проволоке длиной 67 метров. Час за часом направление качаний медленно поворачивалось.
+Маятник продолжал качаться по-прежнему, а под ним поворачивался пол. Впервые вращение Земли можно было увидеть в помещении, не глядя на небо.
+# 72
+The way a sink drains has little to do with the hemisphere
+It is often said that water swirls one way north of the equator and the other way south of it. For great storms this is true, but in a sink the effect of Earth's rotation is far too weak.
+The direction there depends on the shape of the basin and on how the water was moving beforehand. Scientists have managed to see the effect of rotation only in large, carefully calmed tanks.
+Вода в раковине закручивается не из-за полушария
+Часто говорят, что к северу от экватора вода в сливе крутится в одну сторону, а к югу — в другую. Для огромных циклонов это верно, но в раковине влияние вращения Земли слишком слабо.
+Направление там зависит от формы чаши и от того, как вода двигалась до этого. Увидеть влияние вращения учёным удалось лишь в больших баках с тщательно успокоенной водой.
+# 73
+Everything around you gives off invisible light
+Any object that is not at absolute zero radiates. At ordinary temperatures this is infrared light, which our eyes cannot see but thermal cameras can.
+When an object gets hotter, its radiation shifts towards shorter waves. From about 500 °C it begins to glow a dull red, and this is why embers and heating elements shine.
+Всё вокруг испускает невидимый свет
+Любой предмет, если его температура выше абсолютного нуля, излучает. При обычных температурах это инфракрасный свет: глаз его не видит, а тепловизор видит.
+С нагревом излучение смещается к более коротким волнам. Примерно от 500 °C предмет начинает светиться тёмно-красным, поэтому светятся угли и спираль плитки.
+# 74
+A thermos keeps tea hot with the help of empty space
+Between the double walls of a vacuum flask the air has been pumped out. With almost no particles there, heat has nothing to travel through.
+A shiny coating reflects heat that would escape as radiation. James Dewar invented the flask in 1892 to store very cold liquids, and only later did it become a container for tea.
+Термос хранит тепло благодаря пустоте
+Из промежутка между двойными стенками термоса откачан воздух. Частиц там почти нет, и теплу не через что пройти.
+Блестящее покрытие отражает тепло, уходящее в виде излучения. Джеймс Дьюар придумал такой сосуд в 1892 году для хранения очень холодных жидкостей, и лишь потом в него стали наливать чай.
+# 75
+Perpetual motion machines are not even considered for patents
+For centuries inventors have designed wheels and pumps that were supposed to run for ever. All of them stop, because friction always turns some of the energy into heat and nothing replaces it.
+The Paris Academy of Sciences announced in 1775 that it would no longer examine such proposals. Patent offices today usually ask for a working model or reject them outright.
+Вечные двигатели не рассматривают даже патентные бюро
+Столетиями изобретатели придумывали колёса и насосы, которые должны были работать вечно. Все они останавливаются: трение превращает часть энергии в тепло, а восполнить её нечем.
+Парижская академия наук ещё в 1775 году объявила, что больше не будет разбирать такие проекты. Сегодня патентные ведомства обычно требуют действующую модель или сразу отказывают.
+# 76
+Time runs forward because disorder is easier than order
+A dropped cup shatters, but shards never leap together into a cup. The laws that govern single particles hardly forbid it, yet there are vastly more ways to be broken than to be whole.
+Physicists call the measure of this disorder entropy, and in a closed system it practically never falls. The formula for it is carved on the tombstone of Ludwig Boltzmann in Vienna.
+Время идёт вперёд, потому что беспорядок получается проще порядка
+Уроненная чашка разбивается, но осколки никогда не собираются обратно. Законы движения отдельных частиц этого почти не запрещают, просто вариантов быть разбитой несравнимо больше, чем быть целой.
+Меру такого беспорядка физики называют энтропией, и в замкнутой системе она практически никогда не убывает. Формула энтропии высечена на надгробии Людвига Больцмана в Вене.
+# 77
+Pollen grains helped to prove that atoms exist
+In 1827 the botanist Robert Brown looked through a microscope at tiny particles from pollen floating in water. They jittered endlessly, though nothing alive was moving them.
+In 1905 Einstein showed that they were being knocked about by molecules of water. Jean Perrin's measurements confirmed his formula and convinced the last doubters that atoms are real.
+Пыльца помогла доказать, что атомы существуют
+В 1827 году ботаник Роберт Броун разглядывал в микроскоп мельчайшие частицы из пыльцы, плавающие в воде. Они непрерывно дрожали, хотя ничто живое их не двигало.
+В 1905 году Эйнштейн показал, что их толкают молекулы воды. Измерения Жана Перрена подтвердили его формулу и убедили последних скептиков, что атомы реальны.
+# 78
+The nucleus was discovered when particles bounced off gold foil
+In 1909 Ernest Rutherford's assistants fired particles at very thin gold foil. Most went straight through, but a few came flying back.
+Rutherford said it was as if a cannon shell had bounced off a sheet of tissue paper. He concluded that nearly all the mass of an atom sits in a tiny, dense core, and published this in 1911.
+Атомное ядро открыли, когда частицы отскочили от золотой фольги
+В 1909 году помощники Эрнеста Резерфорда обстреливали частицами тончайшую золотую фольгу. Большинство пролетало насквозь, но некоторые отлетали назад.
+Резерфорд говорил, что это как если бы пушечный снаряд отскочил от листа папиросной бумаги. Он сделал вывод, что почти вся масса атома сосредоточена в крошечном плотном ядре, и опубликовал его в 1911 году.
+# 79
+Trillions of neutrinos pass through you every second
+Neutrinos are particles produced in enormous numbers by the Sun. They hardly ever interact with matter, so they fly through people, walls and the whole Earth without noticing them.
+To catch even a few, scientists build giant detectors deep underground. Super-Kamiokande in Japan holds 50,000 tonnes of ultra-pure water watched by thousands of light sensors.
+Каждую секунду сквозь вас пролетают триллионы нейтрино
+Нейтрино — частицы, которые в огромных количествах рождаются на Солнце. С веществом они почти не взаимодействуют, поэтому пролетают сквозь людей, стены и всю Землю, не замечая их.
+Чтобы поймать хотя бы несколько, глубоко под землёй строят гигантские детекторы. В японском Супер-Камиоканде 50 000 тонн сверхчистой воды, за которой следят тысячи датчиков света.
+# 80
+The Higgs boson was predicted 48 years before it was found
+In 1964 Peter Higgs and several other physicists proposed a field that fills all space and gives many elementary particles their mass. If it exists, there should also be a particle connected with it.
+It was finally detected at the Large Hadron Collider near Geneva, as announced on 4 July 2012. Higgs, who was in the audience, was seen wiping away a tear.
+Бозон Хиггса предсказали за 48 лет до открытия
+В 1964 году Питер Хиггс и ещё несколько физиков предположили, что всё пространство заполняет поле, которое придаёт массу многим элементарным частицам. Если оно есть, должна быть и связанная с ним частица.
+Наконец её обнаружили на Большом адронном коллайдере под Женевой, о чём объявили 4 июля 2012 года. Хиггс сидел в зале и, как заметили журналисты, смахнул слезу.
+# 81
+The largest machine in the world is a ring 27 kilometres long
+The Large Hadron Collider lies about 100 metres underground on the border of France and Switzerland. Protons race around it more than 11,000 times per second and collide almost at the speed of light.
+Its magnets are cooled to minus 271 °C, colder than outer space. The World Wide Web was also born at the same laboratory, CERN, as a way for scientists to share information.
+Самая большая машина в мире — это кольцо длиной 27 километров
+Большой адронный коллайдер проложен примерно в 100 метрах под землёй на границе Франции и Швейцарии. Протоны обегают его больше 11 000 раз в секунду и сталкиваются почти на скорости света.
+Магниты охлаждены до минус 271 °C: это холоднее открытого космоса. В той же лаборатории, ЦЕРНе, родилась и Всемирная паутина — как способ обмениваться данными между учёными.
+# 82
+Antimatter is real, and hospitals use it
+For every kind of particle there is an antiparticle with the opposite charge. When the two meet, they vanish and turn into energy.
+Paul Dirac predicted this in 1928, and the positron, the antiparticle of the electron, was found in 1932. PET scanners in hospitals use positrons from a weakly radioactive tracer to show where in the body cells are most active.
+Антивещество существует, и его применяют в больницах
+Для каждого вида частиц есть античастица с противоположным зарядом. Встретившись, они исчезают и превращаются в энергию.
+Поль Дирак предсказал это в 1928 году, а позитрон — античастицу электрона — нашли в 1932-м. ПЭТ-сканеры в больницах используют позитроны слабо радиоактивного вещества, чтобы увидеть, где клетки тела работают активнее всего.
+# 83
+A chain of beads can jump out of its pot
+If one pulls the end of a long bead chain over the edge of a jar, it runs out by itself. While doing so it rises in an arch above the rim, as if by magic.
+Steve Mould made it known in a video in 2013. Two physicists in Cambridge explained that the pot gives each piece a small push as it is lifted.
+Цепочка из бусин сама выпрыгивает из банки
+Если перекинуть конец длинной цепочки через край, она побежит наружу сама. И при этом поднимается над банкой аркой, как по волшебству.
+В 2013 году это показал в ролике Стив Моулд. Физики из Кембриджа объяснили, что банка чуть подталкивает каждое звено, когда оно отрывается.
+# 84
+The kilogram is no longer a piece of metal
+For 130 years the kilogram was defined by a cylinder of platinum and iridium kept in a vault near Paris. Over time its copies drifted from it by some 50 millionths of a gram, and nobody could say which had changed.
+Since May 2019 the kilogram has been based on the Planck constant, a fixed number of nature. In principle, any well-equipped laboratory can now reproduce it.
+Килограмм больше не кусок металла
+130 лет килограмм определяли по цилиндру из платины и иридия, хранившемуся в сейфе под Парижем. Со временем копии разошлись с ним примерно на 50 миллионных долей грамма, и никто не мог сказать, что именно изменилось.
+С мая 2019 года килограмм основан на постоянной Планка — неизменной величине, заданной природой. Теперь его в принципе может воспроизвести любая хорошо оснащённая лаборатория.
+# 85
+The best clocks would lose less than a second in billions of years
+Atomic clocks count the vibrations of light absorbed by atoms. Since 1967 a second has been defined as 9,192,631,770 cycles of radiation connected with caesium.
+Newer optical clocks are hundreds of times more precise still. They are so sensitive that they can detect time running faster when a clock is raised by a centimetre or less.
+Лучшие часы ошиблись бы меньше чем на секунду за миллиарды лет
+Атомные часы отсчитывают колебания излучения, которое поглощают атомы. С 1967 года секунда равна 9 192 631 770 периодам излучения, связанного с цезием.
+Новые оптические часы ещё в сотни раз точнее. Они так чувствительны, что замечают, как ускоряется ход времени, если поднять их на сантиметр или даже меньше.
+# 86
+Two notes that are almost the same make the sound throb
+Play two notes that are almost the same, and you will hear the loudness throb. The waves drift in and out of step, by turns adding up and cancelling each other.
+The number of beats per second equals the difference between the two pitches. Musicians listen for the beating to slow down and disappear when tuning a guitar or a piano.
+Два почти одинаковых звука начинают пульсировать
+Сыграйте две почти одинаковые ноты, и вы услышите, как громкость пульсирует. Волны то совпадают, то расходятся и поочерёдно усиливают и гасят друг друга.
+Число биений в секунду равно разнице частот двух звуков. Настраивая гитару или фортепиано, музыканты слушают, как биения замедляются и исчезают.
+# 87
+Static shocks can reach thousands of volts
+Walking across a carpet in dry air can charge the body to several thousand volts. A spark to a door handle starts to be felt at roughly 3,000.
+It is harmless because very little charge flows, and only for an instant. In damp air charge leaks away more easily, which is why such shocks are most common in winter, in heated rooms.
+Напряжение при ударе статическим электричеством достигает тысяч вольт
+Пройдя по ковру в сухом воздухе, можно зарядиться до нескольких тысяч вольт. Искра, проскочившая к дверной ручке, начинает ощущаться примерно с 3000.
+Она безвредна: заряд очень мал и проходит за мгновение. Во влажном воздухе заряд стекает легче, поэтому чаще всего бьёт током зимой, в отапливаемых комнатах.
+# 88
+The speed of light can be measured with a bar of chocolate
+Take the turntable out of the microwave oven and warm the bar for a short time. It melts first in spots about six centimetres apart.
+That is half a wavelength. Twice the distance multiplied by the frequency on the back of the oven, 2.45 billion a second, gives nearly 300,000 kilometres a second.
+Скорость света можно измерить плиткой шоколада
+Выньте из микроволновки тарелку и недолго погрейте плитку. Плавиться она начнёт пятнами, сантиметрах в шести друг от друга.
+Это половина длины волны. Удвойте расстояние, умножьте на частоту с задней стенки печи, 2,45 миллиарда в секунду, и выйдет почти 300 000 километров в секунду.
+# 89
+Electrons in a wire move more slowly than a snail
+A lamp lights up almost the moment the switch is pressed, yet the electrons themselves drift along the wire at well under a millimetre per second in typical household wiring.
+What travels fast is the electric field, which reaches the whole circuit at a large fraction of the speed of light and starts all the electrons moving at once. A full water pipe works in a similar way: open the tap, and water flows at the far end immediately.
+Электроны в проводе движутся медленнее улитки
+Лампа загорается почти в тот же миг, когда нажат выключатель. Но сами электроны в обычной домашней проводке ползут со скоростью заметно меньше миллиметра в секунду.
+Быстро распространяется электрическое поле: почти со скоростью света оно охватывает всю цепь и приводит в движение сразу все электроны. Похоже ведёт себя полная труба: откройте кран, и вода польётся сразу.
+# 90
+Birds can sit on a power line because both feet are on one wire
+Electricity flows when there is a difference in voltage. Both of the bird's feet are on the same wire, so the difference between them is tiny, and the current keeps to the metal.
+If the bird touched two wires at once, or a wire and a grounded pole, it would be killed. Large birds of prey are at risk because of their wide wings, so special guards are fitted on some lines.
+Птица спокойно сидит на проводе, потому что обе её лапки на одном проводе
+Ток течёт там, где есть разница напряжений. Обе лапки птицы стоят на одном проводе, разница между ними ничтожна, и ток идёт по металлу.
+Но если коснуться сразу двух проводов или провода и заземлённой опоры, птица погибнет. Крупным хищникам это грозит из-за широких крыльев, поэтому на некоторых линиях ставят защиту.
+# 91
+Heavy lorries wear out roads thousands of times more than cars
+Tests in the United States around 1960 showed that damage to a road grows roughly as the fourth power of the load on an axle. Double the load, and the wear increases about sixteen times.
+An axle carrying ten times more weight therefore does something like ten thousand times more harm. This is why lorries have many axles and are checked at weighing stations.
+Грузовики изнашивают дорогу в тысячи раз сильнее легковых машин
+Испытания, прошедшие в США около 1960 года, показали, что повреждение дороги растёт примерно как четвёртая степень нагрузки на ось. Удвойте нагрузку, и износ увеличится примерно в шестнадцать раз.
+Значит, ось с нагрузкой в десять раз больше вредит примерно в десять тысяч раз сильнее. Поэтому у грузовиков много осей и поэтому их проверяют на постах весового контроля.
+# 92
+Raindrops do not look like teardrops
+Small raindrops are almost perfect spheres, held together by surface tension. Larger ones are flattened from below by the air and look more like the top half of a burger bun.
+When a drop grows beyond about five or six millimetres, the air hollows it out like a parachute, and it breaks apart. That is why there are no giant raindrops.
+Капли дождя совсем не похожи на слёзы
+Маленькие капли дождя — почти идеальные шарики, которые держит поверхностное натяжение. Те, что крупнее, воздух сплющивает снизу, и они напоминают верхнюю половинку булочки для бургера.
+Когда капля вырастает больше пяти-шести миллиметров, воздух раздувает её, как парашют, и она распадается. Поэтому гигантских капель не бывает.
+# 93
+Your phone screen works because you conduct electricity
+A touchscreen has a grid of transparent electrodes under the glass with a weak electric field above it. A finger, being full of salty water, disturbs the field, and the phone calculates where.
+Ordinary gloves insulate the finger, so the screen does not respond. Gloves with conductive thread in the fingertips solve the problem.
+Экран телефона реагирует на палец, потому что мы проводим ток
+Под стеклом сенсорного экрана лежит сетка прозрачных электродов, над которой есть слабое электрическое поле. Палец, полный солёной воды, искажает это поле, и телефон вычисляет, в каком месте.
+Обычные перчатки изолируют палец, и экран не отвечает. Выручают перчатки с токопроводящей нитью в кончиках пальцев.
+# 94
+Three primary colours are enough to fool the eye
+A screen has only red, green and blue dots, yet it shows millions of colours. When red and green light arrive together, we see yellow, though there is no yellow light at all.
+This works because the eye itself has three types of cones. With paints the result is different: each one removes part of the light, so mixing them all gives dark brown instead of white.
+Чтобы обмануть глаз, хватает трёх цветов
+На экране есть только красные, зелёные и синие точки, а видим мы миллионы оттенков. Когда вместе приходят красный и зелёный свет, мы видим жёлтый, хотя жёлтого света там нет.
+Так получается потому, что в самом глазу три вида колбочек. С красками иначе: каждая отнимает часть света, поэтому смесь всех красок даёт не белый, а тёмно-бурый.
+# 95
+Magenta has no wavelength of its own
+Every colour of the rainbow corresponds to a certain wavelength of light, but there is no place for magenta among them. It lies between red and violet, which are at opposite ends of the spectrum.
+We see it when light contains red and blue but lacks green. The brain creates a separate colour for that combination, and in this sense magenta exists only in perception.
+У пурпурного цвета нет своей длины волны
+Каждому цвету радуги соответствует определённая длина световой волны, но пурпурному места среди них нет. Он находится между красным и фиолетовым, а они лежат на противоположных концах спектра.
+Мы видим его, когда в свете есть красный и синий, но не хватает зелёного. Мозг придумывает для такого сочетания отдельный цвет, и в этом смысле пурпурный существует только в восприятии.
+# 96
+A wing needs more than its curved top to fly
+A popular explanation says air above a wing must hurry to meet the air passing below. In fact there is no such rule, and the upper stream reaches the back edge first.
+A wing turns the flow of air downwards and is pushed up in return, while the pressure above it is lower than below. That is why aircraft can fly upside down if the wing is tilted correctly.
+Крылу мало выпуклого верха, чтобы лететь
+Популярное объяснение гласит, что воздух над крылом спешит, чтобы встретиться с воздухом под ним. На самом деле такого правила нет, и верхний поток приходит к задней кромке раньше.
+Крыло отклоняет воздух вниз, а в ответ его толкает вверх, и давление над ним ниже, чем под ним. Поэтому самолёт может лететь и вверх колёсами, если правильно наклонить крыло.
+# 97
+Buttered toast lands butter side down for a reason
+Toast sliding off a table begins to turn as it tips over the edge. From an ordinary table height it has time for only about half a turn, so the side that was on top hits the floor.
+Robert Matthews worked this out in 1995 and received an Ig Nobel Prize for it. From a table about three metres high the toast could complete a full turn and land the right way up.
+Бутерброд падает маслом вниз не просто так
+Соскальзывая со стола, бутерброд начинает переворачиваться через край. С обычной высоты он успевает сделать лишь около половины оборота, и на пол попадает та сторона, что была сверху.
+Роберт Мэтьюз рассчитал это в 1995 году и получил Шнобелевскую премию. Со стола высотой метра три бутерброд успел бы сделать полный оборот и упасть маслом вверх.
+# 98
+Popcorn jumps because it becomes a tiny steam engine
+A kernel of popcorn holds a little water inside a hard shell. At about 180 °C the steam pressure reaches roughly nine times that of the air outside, and the shell bursts.
+The softened starch puffs up and cools into foam. French researchers filmed the process in 2015 and found that a leg of starch pushes off the pan, so the kernel leaps like a gymnast.
+Попкорн подпрыгивает, как маленькая паровая машина
+В зерне кукурузы под твёрдой оболочкой есть немного воды. Примерно при 180 °C давление пара внутри становится раз в девять выше наружного, и оболочка лопается.
+Размягчённый крахмал вздувается и застывает пеной. В 2015 году французские исследователи сняли этот процесс и увидели, как «ножка» из крахмала отталкивается от сковороды, и зерно взлетает, словно гимнаст.
+# 99
+A little water holds a sandcastle together
+Dry sand runs apart, and so does sand with too much water. In between, tiny bridges of water form between the grains and pull them together like a skin.
+In 2012 physicists found that about one percent of water is the best. With it, a tower with a radius of 20 centimetres could in theory be two and a half metres high.
+Замок из песка держится на капле воды
+Сухой песок рассыпается, слишком мокрый расплывается. А между ними песчинки соединяют крошечные водяные мостики и стягивают их, как плёнка.
+В 2012 году физики выяснили, что лучше всего около одного процента воды. С ней башня радиусом 20 сантиметров в теории может быть высотой два с половиной метра.
+# 100
+Spilt coffee dries into rings because of its edges
+A drop of coffee does not dry evenly. Its edge stays fixed in place and evaporates fastest, so liquid flows out from the middle to replace what is lost and carries the coffee particles along.
+The dark ring is what they leave behind. Physicists explained this in 1997, and the knowledge helps in making printer inks and coatings that dry evenly.
+Пролитый кофе высыхает кольцом из-за своих краёв
+Капля кофе высыхает неравномерно. Её край закреплён на месте и испаряется быстрее всего, поэтому жидкость течёт из середины наружу и несёт с собой частички кофе.
+Они и оставляют тёмное кольцо. Физики объяснили это в 1997 году, и теперь это знание помогает делать чернила для принтеров и покрытия, которые сохнут ровно.

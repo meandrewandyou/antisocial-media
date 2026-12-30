@@ -1,0 +1,192 @@
+# 07-01
+b|1646|Gottfried Wilhelm Leibniz|philosopher and mathematician who used the integral sign|Готфрид Вильгельм Лейбниц|философ и математик, придумавший знак интеграла
+b|1804|George Sand|French novelist who wore men's clothes|Жорж Санд|французская писательница, носившая мужской костюм
+b|1961|Carl Lewis|American athlete with nine Olympic gold medals|Карл Льюис|американский легкоатлет, девять олимпийских золотых медалей
+e|1903|The first Tour de France started from a village near Paris with 60 riders.|Из деревни под Парижем стартовал первый «Тур де Франс». Участников было 60.
+e|1979|Sony began to sell the Walkman, a player for listening to music on the move.|Sony начала продавать «Уокмен» — плеер, чтобы слушать музыку на ходу.
+# 07-02
+b|1862|William Henry Bragg|physicist who shared the Nobel Prize with his son|Уильям Генри Брэгг|физик, разделивший Нобелевскую премию с сыном
+b|1877|Hermann Hesse|German author of Steppenwolf|Герман Гессе|немецкий писатель, автор «Степного волка»
+b|1923|Wisława Szymborska|Polish poet, winner of the Nobel Prize|Вислава Шимборская|польская поэтесса, нобелевский лауреат
+e|1900|Count Zeppelin's first airship flew over Lake Constance for about 18 minutes.|Первый дирижабль графа Цеппелина пролетел над Боденским озером. Полёт длился около 18 минут.
+e|2002|Steve Fossett became the first person to fly round the world alone in a balloon without a stop.|Стив Фоссетт первым в одиночку облетел мир на воздушном шаре без посадки.
+# 07-03
+b|1883|Franz Kafka|author of The Metamorphosis|Франц Кафка|писатель, автор «Превращения»
+b|1962|Tom Cruise|American actor who does his own stunts|Том Круз|американский актёр, сам исполняющий трюки
+b|1987|Sebastian Vettel|German racing driver, four times champion|Себастьян Феттель|немецкий гонщик, четырёхкратный чемпион
+e|1886|Karl Benz drove his three-wheeled car through the streets of Mannheim.|Карл Бенц проехал по улицам Мангейма на своём трёхколёсном автомобиле.
+e|1938|The English locomotive Mallard reached 203 kilometres an hour, still the record for steam.|Английский паровоз «Маллард» разогнался до 203 километров в час. Для паровозов это рекорд до сих пор.
+# 07-04
+b|1804|Nathaniel Hawthorne|American author of The Scarlet Letter|Натаниель Готорн|американский писатель, автор «Алой буквы»
+b|1868|Henrietta Swan Leavitt|astronomer who found a way to measure distances to stars|Генриетта Суон Ливитт|астроном, нашедшая способ измерять расстояния до звёзд
+b|1927|Gina Lollobrigida|Italian film star|Джина Лоллобриджида|итальянская кинозвезда
+e|1054|Chinese astronomers saw a new star, so bright that it shone by day. Its remains are the Crab Nebula.|Китайские астрономы увидели новую звезду, сиявшую даже днём. Её остаток — Крабовидная туманность.
+e|1862|On a boat trip Lewis Carroll told three sisters a story about a girl called Alice.|На лодочной прогулке Льюис Кэрролл рассказал трём сёстрам историю о девочке Алисе.
+e|2012|CERN announced the discovery of a particle that matched the Higgs boson.|ЦЕРН объявил об открытии частицы, похожей на бозон Хиггса.
+# 07-05
+b|1889|Jean Cocteau|French poet, artist and film director|Жан Кокто|французский поэт, художник и режиссёр
+b|1946|Gerard 't Hooft|Dutch physicist, Nobel laureate|Герард ’т Хоофт|голландский физик, нобелевский лауреат
+b|1958|Bill Watterson|American creator of Calvin and Hobbes|Билл Уоттерсон|американский автор комикса «Кельвин и Хоббс»
+e|1687|Newton's Principia, the book with the laws of motion and gravity, was published. Edmond Halley paid for the printing.|Вышли «Начала» Ньютона — книга с законами движения и тяготения. Печать оплатил Эдмунд Галлей.
+e|1996|The sheep Dolly was born near Edinburgh. She was cloned from a cell of an adult animal.|Близ Эдинбурга родилась овечка Долли, клонированная из клетки взрослого животного.
+# 07-06
+b|1887|Marc Chagall|painter of flying lovers|Марк Шагал|художник летающих влюблённых
+b|1907|Frida Kahlo|Mexican painter of self-portraits|Фрида Кало|мексиканская художница, мастер автопортрета
+b|1946|Sylvester Stallone|American actor who wrote Rocky|Сильвестр Сталлоне|американский актёр, написавший «Рокки»
+e|1885|Louis Pasteur gave the rabies vaccine to nine-year-old Joseph Meister, who had been bitten by a dog. The boy lived.|Луи Пастер привил от бешенства девятилетнего Жозефа Мейстера, покусанного собакой. Мальчик выжил.
+e|1957|John Lennon and Paul McCartney met at a church fair in Liverpool.|Джон Леннон и Пол Маккартни познакомились на церковном празднике в Ливерпуле.
+# 07-07
+b|1860|Gustav Mahler|Austrian composer and conductor|Густав Малер|австрийский композитор и дирижёр
+b|1901|Vittorio De Sica|Italian director of Bicycle Thieves|Витторио Де Сика|итальянский режиссёр «Похитителей велосипедов»
+b|1940|Ringo Starr|drummer of the Beatles|Ринго Старр|барабанщик «Битлз»
+e|1928|Bread that was sold already sliced went on sale for the first time, in the American town of Chillicothe.|В американском городке Чилликоти впервые поступил в продажу хлеб, уже нарезанный машиной.
+e|2003|The rover Opportunity set off for Mars. It was built for 90 days and worked for more than 14 years.|К Марсу отправился марсоход «Оппортьюнити». Рассчитанный на 90 дней, он проработал больше 14 лет.
+# 07-08
+b|1621|Jean de La Fontaine|French writer of fables|Жан де Лафонтен|французский баснописец
+b|1593|Artemisia Gentileschi|Italian baroque painter|Артемизия Джентилески|итальянская художница эпохи барокко
+b|1894|Pyotr Kapitsa|physicist who discovered superfluid helium|Пётр Капица|физик, открывший сверхтекучесть гелия
+e|1497|Vasco da Gama sailed from Lisbon to find the sea route to India.|Васко да Гама вышел из Лиссабона искать морской путь в Индию.
+e|2011|Atlantis set off on the last flight of a space shuttle.|«Атлантис» отправился в последний полёт космического шаттла.
+# 07-09
+b|1764|Ann Radcliffe|English author of Gothic novels|Анна Радклиф|английская писательница, автор готических романов
+b|1937|David Hockney|English painter of swimming pools|Дэвид Хокни|английский художник, писавший бассейны
+b|1956|Tom Hanks|American actor, star of Forrest Gump|Том Хэнкс|американский актёр, звезда «Форреста Гампа»
+e|1877|The first Wimbledon tennis tournament began. There were 22 players, all men.|Начался первый Уимблдонский турнир. Играли 22 человека, одни мужчины.
+e|1979|Voyager 2 flew past Jupiter, 570,000 kilometres above its clouds.|«Вояджер-2» пролетел мимо Юпитера, в 570 000 километров от его облаков.
+# 07-10
+b|1830|Camille Pissarro|one of the founders of Impressionism|Камиль Писсарро|один из основателей импрессионизма
+b|1856|Nikola Tesla|inventor of the alternating current motor|Никола Тесла|изобретатель двигателя переменного тока
+b|1871|Marcel Proust|French author of In Search of Lost Time|Марсель Пруст|французский писатель, автор «В поисках утраченного времени»
+e|1962|The satellite Telstar was launched. The next day it carried a first television picture, a flag, across the Atlantic.|Запустили спутник «Телстар». На следующий день он передал через Атлантику первую телевизионную картинку — флаг.
+e|2019|The last Volkswagen Beetle left the factory in Mexico.|С завода в Мексике сошёл последний «Фольксваген-жук».
+e|1893|Daniel Hale Williams operated on a man with a wound near the heart and stitched the sac around it. The patient lived for years.|Дэниел Хейл Уильямс прооперировал человека с раной у сердца и зашил околосердечную сумку. Пациент прожил ещё много лет.
+# 07-11
+b|1834|James McNeill Whistler|American painter of a famous portrait of his mother|Джеймс Уистлер|американский художник, автор знаменитого портрета матери
+b|1899|E. B. White|American author of Charlotte's Web|Элвин Брукс Уайт|американский писатель, автор «Паутины Шарлотты»
+b|1920|Yul Brynner|American actor born in Vladivostok, star of The Magnificent Seven|Юл Бриннер|американский актёр родом из Владивостока, звезда «Великолепной семёрки»
+e|1405|The Chinese admiral Zheng He set out on his first great voyage with a fleet of hundreds of ships.|Китайский адмирал Чжэн Хэ вышел в первое большое плавание с флотом из сотен судов.
+e|1893|Kōkichi Mikimoto in Japan opened an oyster and found a pearl that he had grown himself.|Кокити Микимото в Японии открыл устрицу и нашёл жемчужину, которую сам же и вырастил.
+e|1960|Harper Lee's To Kill a Mockingbird was published.|Вышел роман Харпер Ли «Убить пересмешника».
+# 07-12
+b|1817|Henry David Thoreau|American author of Walden|Генри Торо|американский писатель, автор «Уолдена»
+b|1884|Amedeo Modigliani|Italian painter of long-necked portraits|Амедео Модильяни|итальянский художник портретов с длинными шеями
+b|1904|Pablo Neruda|Chilean poet, winner of the Nobel Prize|Пабло Неруда|чилийский поэт, нобелевский лауреат
+e|1493|The Nuremberg Chronicle was published, with about 1,800 pictures. Many of the towns in it look the same.|Вышла «Нюрнбергская хроника» с 1800 картинками. Многие города в ней изображены одинаково.
+e|1998|France became football world champions for the first time, beating Brazil 3–0.|Франция впервые стала чемпионом мира по футболу, победив Бразилию 3:0.
+# 07-13
+b|1934|Wole Soyinka|Nigerian writer, winner of the Nobel Prize|Воле Шойинка|нигерийский писатель, нобелевский лауреат
+b|1942|Harrison Ford|American actor, Han Solo and Indiana Jones|Харрисон Форд|американский актёр, Хан Соло и Индиана Джонс
+b|1944|Ernő Rubik|Hungarian inventor of the famous cube|Эрнё Рубик|венгерский изобретатель знаменитого кубика
+e|1930|The first football World Cup began in Uruguay with 13 teams.|В Уругвае начался первый чемпионат мира по футболу. Участвовали 13 команд.
+e|1985|The Live Aid concerts in London and Philadelphia were shown on television in about 150 countries.|Концерты Live Aid в Лондоне и Филадельфии показали по телевидению примерно в 150 странах.
+# 07-14
+b|1743|Gavrila Derzhavin|Russian poet|Гавриил Державин|русский поэт
+b|1862|Gustav Klimt|Austrian painter of The Kiss|Густав Климт|австрийский художник, автор «Поцелуя»
+b|1918|Ingmar Bergman|Swedish director of The Seventh Seal|Ингмар Бергман|шведский режиссёр «Седьмой печати»
+e|1965|Mariner 4 took the first close-up pictures of Mars. Engineers coloured in the numbers by hand to see the image sooner.|«Маринер-4» снял Марс вблизи. Чтобы скорее увидеть картинку, инженеры раскрасили присланные цифры вручную.
+e|2015|New Horizons flew past Pluto and showed a bright plain in the shape of a heart.|«Новые горизонты» пролетели мимо Плутона и показали светлую равнину в форме сердца.
+# 07-15
+b|1606|Rembrandt|Dutch painter of The Night Watch|Рембрандт|голландский художник, автор «Ночного дозора»
+b|1892|Walter Benjamin|German thinker and critic|Вальтер Беньямин|немецкий философ и критик
+b|1943|Jocelyn Bell Burnell|astronomer who found the first pulsars|Джоселин Белл Бернелл|астроном, заметившая первые пульсары
+e|1799|A French officer found the Rosetta Stone in Egypt. With its help the hieroglyphs were later read.|Французский офицер нашёл в Египте Розеттский камень. Благодаря ему потом прочли иероглифы.
+e|1983|Nintendo began to sell its Famicom console in Japan.|Nintendo начала продавать в Японии приставку Famicom.
+# 07-16
+b|1796|Jean-Baptiste-Camille Corot|French landscape painter|Камиль Коро|французский пейзажист
+b|1872|Roald Amundsen|Norwegian explorer, first at the South Pole|Руаль Амундсен|норвежский путешественник, первым достигший Южного полюса
+b|1907|Barbara Stanwyck|American film actress|Барбара Стэнвик|американская киноактриса
+e|1951|J. D. Salinger's The Catcher in the Rye was published.|Вышел роман Джерома Сэлинджера «Над пропастью во ржи».
+e|1969|Apollo 11 set off for the Moon.|К Луне стартовал «Аполлон-11».
+e|1994|The first pieces of the comet Shoemaker–Levy 9 struck Jupiter. They left dark spots as large as the Earth.|Первые обломки кометы Шумейкеров — Леви 9 врезались в Юпитер. От ударов остались тёмные пятна размером с Землю.
+# 07-17
+b|1888|Shmuel Yosef Agnon|Israeli writer, winner of the Nobel Prize|Шмуэль Агнон|израильский писатель, нобелевский лауреат
+b|1894|Georges Lemaître|priest and physicist, father of the Big Bang theory|Жорж Леметр|священник и физик, отец теории Большого взрыва
+b|1935|Donald Sutherland|Canadian actor|Дональд Сазерленд|канадский актёр
+e|1850|Vega became the first star after the Sun to be photographed.|Вега стала первой звездой после Солнца, которую сфотографировали.
+e|1955|Disneyland opened in California with a show on live television. Much went wrong that day.|В Калифорнии открылся Диснейленд с прямой передачей по телевидению. Многое в тот день пошло не так.
+# 07-18
+b|1811|William Makepeace Thackeray|English author of Vanity Fair|Уильям Теккерей|английский писатель, автор «Ярмарки тщеславия»
+b|1853|Hendrik Lorentz|Dutch physicist, Nobel laureate|Хендрик Лоренц|голландский физик, нобелевский лауреат
+b|1967|Vin Diesel|American actor, star of The Fast and the Furious|Вин Дизель|американский актёр, звезда «Форсажа»
+e|1976|Nadia Comăneci, 14, received the first perfect 10 in Olympic gymnastics. The scoreboard could only show 1.00.|Надя Команечи, 14 лет, получила первую в олимпийской гимнастике десятку. Табло смогло показать только 1,00.
+e|1980|India launched a satellite with its own rocket for the first time.|Индия впервые запустила спутник собственной ракетой.
+# 07-19
+b|1834|Edgar Degas|French painter of ballet dancers|Эдгар Дега|французский художник балерин
+b|1893|Vladimir Mayakovsky|Russian poet of the avant-garde|Владимир Маяковский|поэт-авангардист
+b|1947|Brian May|guitarist of Queen and doctor of astrophysics|Брайан Мэй|гитарист Queen и доктор астрофизики
+e|1843|The steamship Great Britain was launched, the first ocean ship with both an iron hull and a propeller.|Спустили на воду «Грейт Бритн» — первый океанский пароход и с железным корпусом, и с винтом.
+e|1900|The first line of the Paris Metro opened.|Открылась первая линия парижского метро.
+# 07-20
+b|1822|Gregor Mendel|monk who discovered the laws of heredity with peas|Грегор Мендель|монах, открывший на горохе законы наследственности
+b|1919|Edmund Hillary|beekeeper from New Zealand, first on Everest|Эдмунд Хиллари|новозеландский пчеловод, первым взошедший на Эверест
+b|1947|Carlos Santana|guitarist born in Mexico|Карлос Сантана|гитарист родом из Мексики
+e|1969|Apollo 11 landed on the Moon, and Neil Armstrong stepped onto its surface.|«Аполлон-11» сел на Луну, и Нил Армстронг ступил на её поверхность.
+e|1976|Viking 1 landed on Mars and sent the first picture from its surface: its own foot on the sand.|«Викинг-1» сел на Марс и прислал первый снимок оттуда: собственную опору на песке.
+# 07-21
+b|1899|Ernest Hemingway|American author of The Old Man and the Sea|Эрнест Хемингуэй|американский писатель, автор «Старика и моря»
+b|1911|Marshall McLuhan|Canadian thinker who spoke of the global village|Маршалл Маклюэн|канадский мыслитель, говоривший о «глобальной деревне»
+b|1951|Robin Williams|American actor, star of Dead Poets Society|Робин Уильямс|американский актёр, звезда «Общества мёртвых поэтов»
+e|1983|At Vostok station in Antarctica minus 89.2 degrees was measured, the lowest air temperature ever recorded at a weather station.|На станции «Восток» в Антарктиде измерили минус 89,2 градуса — самую низкую температуру воздуха, отмеченную метеостанцией.
+e|2012|Erden Eruç came back to California. He had gone round the world alone by his own strength, rowing, cycling and walking.|Эрден Эруч вернулся в Калифорнию. Он в одиночку обогнул мир своими силами: на вёслах, на велосипеде и пешком.
+# 07-22
+b|1784|Friedrich Bessel|astronomer who first measured the distance to a star|Фридрих Бессель|астроном, измеривший расстояние до звезды
+b|1882|Edward Hopper|American painter of Nighthawks|Эдвард Хоппер|американский художник, автор «Полуночников»
+b|1955|Willem Dafoe|American actor|Уиллем Дефо|американский актёр
+e|1894|Cars raced from Paris to Rouen in what is often called the first motor competition.|Автомобили состязались на пути из Парижа в Руан. Этот пробег часто называют первыми автогонками.
+e|1933|Wiley Post landed in New York after the first solo flight round the world.|Уайли Пост сел в Нью-Йорке, завершив первый одиночный полёт вокруг света.
+e|1951|The dogs Dezik and Tsygan flew to the edge of space and both came back alive.|Собаки Дезик и Цыган слетали к границе космоса и обе вернулись живыми.
+# 07-23
+b|1888|Raymond Chandler|American author of the Philip Marlowe novels|Рэймонд Чандлер|американский писатель, создатель Филипа Марлоу
+b|1928|Vera Rubin|astronomer who found evidence of dark matter|Вера Рубин|астроном, нашедшая свидетельства тёмной материи
+b|1989|Daniel Radcliffe|English actor, Harry Potter|Дэниел Рэдклифф|английский актёр, Гарри Поттер
+e|1972|The first Landsat was launched. Satellites of this family have photographed the land ever since.|Запустили первый «Лэндсат». Спутники этого семейства с тех пор непрерывно снимают сушу.
+e|1995|Alan Hale and Thomas Bopp discovered the same comet on one night, independently of each other.|Алан Хейл и Томас Бопп в одну ночь независимо друг от друга открыли одну и ту же комету.
+# 07-24
+b|1802|Alexandre Dumas|French author of The Three Musketeers|Александр Дюма|французский писатель, автор «Трёх мушкетёров»
+b|1860|Alphonse Mucha|Czech artist of Art Nouveau posters|Альфонс Муха|чешский художник, мастер плакатов модерна
+b|1897|Amelia Earhart|American pilot|Амелия Эрхарт|американская лётчица
+e|1911|Hiram Bingham was led by local farmers to Machu Picchu. The world soon learned of the city.|Местные крестьяне привели Хайрама Бингема в Мачу-Пикчу. Вскоре о городе узнал весь мир.
+e|1987|Hulda Crooks climbed Mount Fuji at the age of 91.|Хульда Крукс поднялась на Фудзи в возрасте 91 года.
+# 07-25
+b|1905|Elias Canetti|writer, winner of the Nobel Prize|Элиас Канетти|писатель, нобелевский лауреат
+b|1920|Rosalind Franklin|chemist whose X-ray pictures helped explain DNA|Розалинд Франклин|химик, чьи рентгеновские снимки помогли понять ДНК
+b|1956|Frances Arnold|chemist who makes enzymes evolve|Фрэнсис Арнольд|химик, заставляющая ферменты эволюционировать
+e|1788|Mozart finished his Symphony No. 40.|Моцарт закончил Сороковую симфонию.
+e|1909|Louis Blériot flew across the English Channel in 37 minutes.|Луи Блерио за 37 минут перелетел Ла-Манш на аэроплане.
+e|1978|Louise Brown was born in England, the first person conceived outside the body.|В Англии родилась Луиза Браун — первый человек, зачатый в пробирке.
+# 07-26
+b|1856|George Bernard Shaw|Irish playwright of Pygmalion, Nobel laureate|Бернард Шоу|ирландский драматург, автор «Пигмалиона», нобелевский лауреат
+b|1875|Carl Jung|Swiss psychologist who wrote of introverts and extraverts|Карл Юнг|швейцарский психолог, писавший об интровертах и экстравертах
+b|1928|Stanley Kubrick|director of 2001: A Space Odyssey|Стэнли Кубрик|режиссёр «Космической одиссеи 2001 года»
+e|1887|Ludwik Zamenhof's first textbook of Esperanto came out in Warsaw.|В Варшаве вышел первый учебник эсперанто Людвика Заменгофа.
+e|2016|Solar Impulse 2 completed a flight round the world on the energy of the Sun alone.|«Солар Импульс 2» завершил облёт Земли на одной лишь энергии Солнца.
+# 07-27
+b|1824|Alexandre Dumas fils|French author of The Lady of the Camellias|Александр Дюма-сын|французский писатель, автор «Дамы с камелиями»
+b|1835|Giosuè Carducci|Italian poet, winner of the Nobel Prize|Джозуэ Кардуччи|итальянский поэт, нобелевский лауреат
+b|1853|Vladimir Korolenko|Russian writer, author of The Blind Musician|Владимир Короленко|писатель, автор «Слепого музыканта»
+e|1866|A lasting telegraph cable between Europe and America was completed. News now crossed the ocean in minutes.|Между Европой и Америкой протянули надёжный телеграфный кабель. Новости стали пересекать океан за минуты.
+e|1940|Bugs Bunny appeared in the cartoon A Wild Hare and first asked: What's up, Doc?|В мультфильме «Дикий заяц» появился Багз Банни и впервые спросил: «В чём дело, док?»
+# 07-28
+b|1866|Beatrix Potter|English author and illustrator of Peter Rabbit|Беатрис Поттер|английская писательница и художница, автор «Кролика Питера»
+b|1887|Marcel Duchamp|French artist who exhibited a urinal|Марсель Дюшан|французский художник, выставивший писсуар
+b|1915|Charles Townes|physicist, one of the fathers of the laser|Чарльз Таунс|физик, один из отцов лазера
+e|1851|A total solar eclipse was photographed in Königsberg. It was the first picture to show the Sun's corona.|В Кёнигсберге сфотографировали полное солнечное затмение. На этом снимке впервые видна солнечная корона.
+e|1939|The pieces of the Sutton Hoo helmet were dug up in England. It took years to put them together.|В Англии раскопали обломки шлема из Саттон-Ху. Собирали его потом годами.
+# 07-29
+b|1900|Eyvind Johnson|Swedish writer, winner of the Nobel Prize|Эйвинд Юнсон|шведский писатель, нобелевский лауреат
+b|1898|Isidor Isaac Rabi|physicist whose method led to MRI|Исидор Раби|физик, чей метод привёл к созданию МРТ
+b|1981|Fernando Alonso|Spanish racing driver, twice champion|Фернандо Алонсо|испанский гонщик, двукратный чемпион
+e|1907|Robert Baden-Powell was setting up a camp for boys on Brownsea Island. From it the scouts began.|Роберт Баден-Пауэлл устраивал лагерь для мальчиков на острове Браунси. С него начались скауты.
+e|2005|The discovery of Eris was announced. The question arose of what a planet really is.|Объявили об открытии Эриды. Встал вопрос, что же такое планета.
+# 07-30
+b|1818|Emily Brontë|English author of Wuthering Heights|Эмили Бронте|английская писательница, автор «Грозового перевала»
+b|1863|Henry Ford|American car maker|Генри Форд|американский автомобилестроитель
+b|1947|Arnold Schwarzenegger|actor and body builder from Austria|Арнольд Шварценеггер|актёр и культурист родом из Австрии
+e|762|The caliph al-Mansur founded Baghdad. The city was laid out as a perfect circle.|Халиф аль-Мансур основал Багдад. Город построили в форме круга.
+e|1930|Uruguay beat Argentina 4–2 in the first World Cup final. Each half was played with a different team's ball.|В первом финале чемпионата мира Уругвай победил Аргентину 4:2. Каждый тайм играли мячом одной из команд.
+# 07-31
+b|1914|Louis de Funès|French comic actor, star of the Fantômas films|Луи де Фюнес|французский комик, звезда «Фантомаса»
+b|1919|Primo Levi|Italian writer and chemist|Примо Леви|итальянский писатель и химик
+b|1965|J. K. Rowling|English author of Harry Potter|Джоан Роулинг|английская писательница, автор «Гарри Поттера»
+e|1964|Ranger 7 sent more than 4,000 pictures of the Moon in the minutes before it crashed there.|«Рейнджер-7» за минуты до падения на Луну передал больше 4000 её снимков.
+e|1971|David Scott and James Irwin became the first people to drive a car on the Moon.|Дэвид Скотт и Джеймс Ирвин первыми прокатились по Луне на автомобиле.
